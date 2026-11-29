@@ -3,7 +3,7 @@ path=pathlib.Path("news.json")
 data=json.loads(path.read_text()) if path.exists() else {"items":[]}
 items={x["url"]:x for x in data.get("items",[])}
 errors=[]
-for contest,query in [("RFB",'"Receita Federal" "concurso" "analista tributário"'),("SEFAZ-DF",'"SEFAZ DF" concurso auditor fiscal')]:
+for contest,query in [("RFB",'"Receita Federal" "concurso" "analista tributário"'),("SEFAZ-DF",'"SEFAZ DF" concurso auditor fiscal'),("SEFAZ-RS",'"SEFAZ RS" concurso auditor fiscal')]:
     url="https://news.google.com/rss/search?"+urllib.parse.urlencode({"q":query,"hl":"pt-BR","gl":"BR","ceid":"BR:pt-419"})
     try:
         req=urllib.request.Request(url,headers={"User-Agent":"RadarFiscal/1.0"})
@@ -16,7 +16,7 @@ for contest,query in [("RFB",'"Receita Federal" "concurso" "analista tributário
             except (ValueError,TypeError): date=""
             items[link]={"title":node.findtext("title","")[:500],"url":link,"source":node.findtext("source","Busca Google News"),"contest":contest,"published_at":date,"official":False}
     except Exception as e: errors.append(contest+": "+str(e))
-if len(errors)==2: sys.exit("Falha nas duas buscas: "+"; ".join(errors))
-data={"updated_at":datetime.datetime.now(datetime.timezone.utc).isoformat(),"errors":errors,"items":sorted(items.values(),key=lambda x:x.get("published_at",""),reverse=True)[:300]}
+if len(errors)==3: sys.exit("Falha nas três buscas: "+"; ".join(errors))
+data={"updated_at":datetime.datetime.now(datetime.timezone.utc).isoformat(),"errors":errors,"items":sorted(items.values(),key=lambda x:x.get("published_at",""),reverse=True)[:450]}
 path.write_text(json.dumps(data,ensure_ascii=False,indent=2)+"\n")
 print("Itens:",len(data["items"]),"Erros:",errors)
