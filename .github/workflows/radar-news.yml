@@ -1,0 +1,29 @@
+name: Atualizar notícias Radar Fiscal
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 */2 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: radar-news
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: concurso
+      - name: Coletar notícias
+        run: python3 scripts/collect_news.py
+      - name: Gravar histórico
+        run: |
+          git config user.name "radar-fiscal[bot]"
+          git config user.email "radar-fiscal[bot]@users.noreply.github.com"
+          git add news.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Atualiza notícias do Radar Fiscal"
+            git pull --rebase origin concurso
+            git push origin concurso
+          fi
