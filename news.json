@@ -1,7 +1,41 @@
 {
-  "updated_at": "2026-12-02T05:49:25.600390+00:00",
-  "errors": [],
+  "updated_at": "2026-12-03T07:27:18.000607+00:00",
+  "errors": [
+    "SEFAZ-RS: HTTP Error 429: Too Many Requests"
+  ],
   "items": [
+    {
+      "title": "Concursos 2027: veja as vagas previstas em todo o Brasil - Qconcursos Folha Dirigida",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5sLWt4Rm5nRUF3TTRNUkNqcUgyZ01aX3NRdEVFa2tCX2hob1dVclp3d3JRYU8xMjBaY3h6SzBOOVREV3lmX1U2ZldpM0ItTDBCdU5QdkxyUTU?oc=5",
+      "source": "Qconcursos Folha Dirigida",
+      "contest": "AFRFB",
+      "published_at": "2026-12-02T15:56:00+00:00",
+      "official": false
+    },
+    {
+      "title": "E-Books Estratégia: Materiais gratuitos para sua preparação! - Estratégia Concursos",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9RN0dhYUlHVndKMXVOb1ZXT1BBMUo5aXp3R0pndDBIeG9KM2NBYl9WdWxCcUNPOFk3eDlxb3RoQy1KVUpTVm5KV0REMmZPa2xpM2lLUmtDU2tub1lKamZsc0RpSUxYWkNveXg40gFwQVVfeXFMT052MVhzQjFfYkF3V0F5MmxzSnJTM2gxU2g2a3NZX2pKcDQtVW1KTVFsM0ZSeFA2eGhKS0JtRkRmZTlTRXNtU2VKdmZDOTJBN1JVdjZtZ1BjeGw1dmdpN0hhbERtd3FHUXRyWU5GeDBxLQ?oc=5",
+      "source": "Estratégia Concursos",
+      "contest": "SEFAZ-BA",
+      "published_at": "2026-12-02T13:11:00+00:00",
+      "official": false
+    },
+    {
+      "title": "Concursos 2027: confira desde já as oportunidades previstas! - Estratégia Concursos",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE45bTZKREpqaHRteDBOQXJUS202OWN2YjVkaGxGeXprWDVFcFdrNHNoTWJRc2FVVGx3eTFjM1VJREwxSTY5bXhPOHUwNkVjTHhwem14RXo0UnBuNTVweEJld0dJc3Y4QdIBowFBVV95cUxNRWctdi1iMXJUUThWdHJGOHZLLVB5VHdQeC1WeDBsUFJ1ZEJpaWtJWVRtMVd6OGs1blc0ZWpPbU5RN2RmMlVfZFpWWEJUb0Rmd3RyWnZtQzBwYnIxUS1VSno3MUs4MjVkMnBCQTdmLTcxVlAyWktiUTNjMTRtbTJsdEJMNzBPRHFDaHdZRHF0T2l3M0NRdXkyWU9YOEdYeHljUmdr?oc=5",
+      "source": "Estratégia Concursos",
+      "contest": "ISS Blumenau",
+      "published_at": "2026-12-02T06:11:00+00:00",
+      "official": false
+    },
+    {
+      "title": "Preparação para os Novos Assuntos - Receita Federal 2026 - Direção Concursos",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbWhZNXEzYWxtQi1aNUg4MG9keE5UUXkzaW9pOVNScXVlaGx4QkRlTmU0MTQtaXZ5dnREWWxENy03cEpuUncxUnBWV3JGa3RhMnAyQ0UxM0d6WGw1bV9BcGU4WENiS1o5d1MtX2VtaVJTUmN5OE5jalhpbHFieFlrUU9XcFctdktFM2JjSE80U1hQcThzRXp0S1AwQ205QQ?oc=5",
+      "source": "Direção Concursos",
+      "contest": "AFRFB",
+      "published_at": "2026-12-02T01:48:42+00:00",
+      "official": false
+    },
     {
       "title": "Concurso Receita Federal retifica conteúdo provisório de Auditor-Fiscal - Nova Concursos",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOHhmWjM5Zl80S0MyTTItUVVVcWJRdldKUHA2OERLTGNOQjMyclN1WU1YSVFoY09DR3JGd1JKU2hUZm5Ia3Z0bmEwMEQ3Rk1FOXd6S3BQMmo1azRlV09hZXZvaGZyMG94ZG9YUmlKNUhjYUYwalRtemRzSFZlQlB0T2ZDcHNIaDU0VVpPSWVwOWhNWTVOMU5MRl9xZVVBM09KbXc?oc=5",
@@ -32,6 +66,14 @@
       "source": "Magistrar",
       "contest": "SEFAZ-BA",
       "published_at": "2026-12-01T15:59:25+00:00",
+      "official": false
+    },
+    {
+      "title": "Concursos Sul: as principais OPORTUNIDADES de 2027! - Estratégia Concursos",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE14M09XQWNjY050eWhFMDVIQ2NKeVlZWVdGdUJVMEphazdhVTJCY2RLVlNRZ2wyWl9lRGZobU9zQ3I2SlI5RDJSb0RGNE1JSFpLMFlBOG5LaEhxMDcwaFVleGtCVjHSAWpBVV95cUxQQTZ6QVlDdmZWREcyaHVHendlNkVGcHdjOHQ0cVdqcy1TUkZCdHF6a2tySVU4QWVjc185WDAzejF5S01EbFZTSlVXMno5YjhWR2FEanBEb25DWFBzOEZmSHk4NmJlaXc3QXNn?oc=5",
+      "source": "Estratégia Concursos",
+      "contest": "ISS Blumenau",
+      "published_at": "2026-12-01T15:33:00+00:00",
       "official": false
     },
     {
@@ -155,6 +197,14 @@
       "official": false
     },
     {
+      "title": "Sefaz-BA contrata banca para concurso público com 187 vagas - iBahia - iBahia",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMm1JNVdJaG5zZkVDeDBvam1nb0wwdXotRnZTYm94QmxVSHNxX2FiRXQyZVpuSFhRUGJ0ZlFtREhOZDAtOVhad0NNZTNDWndST25RWWpMWV81U1VVSEJrNWlpU3NDMkJTQV81M05NY3QzZEJsZEQ1bzBBZEtGM3VobVJrU0MycDZ6S3dDSXMwRndoRU8zZktNd0U4cV9yNGd4MXZubjhja0tWUdIBsgFBVV95cUxNeUYtNFRGQkRRNEtiRjNhNmtkS1V5YzFzNlZKX1BOeXVNUE1FNmpydDByRFBKQ3dsZWpWREhDSW5QTUJKUnAxRDdBbzZRamxCNkRSUDZSSzhOcGdBNzBJVFdWWDNIZ1hEek1qWnBDc1NDYU9rdUNsbjFoTjlUT1FWOFdmZFMyY25ITkprcGZGc1NROXliRUtQczZSa2h1Q01FTTBBYUlfUWxMQnJtNzMxNThB?oc=5",
+      "source": "iBahia",
+      "contest": "SEFAZ-BA",
+      "published_at": "2026-11-30T14:35:50+00:00",
+      "official": false
+    },
+    {
       "title": "Concurso da Sefaz-BA terá 187 vagas e banca organizadora definida - Classe Politica",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOXNCZExxS3BHNlhZRU9xVm1EWU9PdE16cVpFU00zQmZfUGdkNm9uRGt6SnVINmdQcXBiLTdSRHBXUlFRblRqQVFKVDRXYjl3dWJZYW1UakkxWmQ1SFBKdmQyTWlCek1mSEJseFFRTDNqdkZwSC11M0lScmx3VWNld0ZtYUM2dFg3TTEtTGFHeERmN0hiLW00YUN1YjhDenk5VUxxU2pR?oc=5",
       "source": "Classe Politica",
@@ -219,6 +269,14 @@
       "official": false
     },
     {
+      "title": "Concursos 2026: mais de 160 mil vagas; salários de até R$ 30 mil! - Estratégia Concursos",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBOd1dtNVFEdTFNMEtiM3JKNFBSMm96VHdIanZoaVcxbUdibzBBV0psdWxTbXh6NDFCdW9IZWlESXVMSjR1OFotUGFPNFgwV2FmT2RXRVlnZmo4QnJoZFRPUWp5RFgwUdIBogFBVV95cUxPbXp6dXdXaVVFanRUeE5Zbmp6ckdVOTl4alBJMkJnaVplLW1zS2p1TzF2U1VrZkgxZG5OdHhSQ3I3aHptWVMtZDNpeEl2ZzNpQWtGQUFFYVBLSE1lZVNtV281Mkk0QVY3eWh6eDJ4V1JCTm0xemVpaUF2U241RzZNVWhKOG9OT0E5SWowRDRzQTNIcFU5UFJZSUktTjFCdFo0c3c?oc=5",
+      "source": "Estratégia Concursos",
+      "contest": "SEFAZ-DF",
+      "published_at": "2026-11-30T10:15:00+00:00",
+      "official": false
+    },
+    {
       "title": "Concurso da Sefaz-BA terá organização da Fundação Cesgranrio e oferta de 187 vagas - De Olho na Cidade",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdjd4YWtlRWtOTkNyQjYxNDdCZjRvVjBWYy1vLTZFWHNjNEo3OERRNDBCd3h4dUUyRmpfNHRsVkFlN1NrMVFSWHN6eGpBTWJNcVlGSHlya0tiVjZGY01IQm8tWjAzb3o0dlBCZUlhUm5ZdEZRamItZUdPUGxlQVgxUXZENnc5UUhwSEdpWFlGb18xY0xJbmVJUWpqT0tNYllLamhxQUI0RFpnMlduakNsYnNWVQ?oc=5",
       "source": "De Olho na Cidade",
@@ -253,14 +311,6 @@
     {
       "title": "E-Books Estratégia: Materiais gratuitos para sua preparação! - Estratégia Concursos",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9RN0dhYUlHVndKMXVOb1ZXT1BBMUo5aXp3R0pndDBIeG9KM2NBYl9WdWxCcUNPOFk3eDlxb3RoQy1KVUpTVm5KV0REMmZPa2xpM2lLUmtDU2tub1lKamZsc0RpSUxYWkNveXg40gGyAUFVX3lxTE95NlZWcm9PLTlacW5aTG5TaTc5ZUZBN2R2YnJ4SVZ5VzN4Vm56TVgwWXVCb0RwQ193c3psWmR3ZHJIOG4yTzhhb1Q2RTVJT1dYQzRtUFF3Q0R5amFMZzljRHNaVUw2UE83Q0RORE8wbU5BaGNqTkhjUGhoY1lYc1ozM2xfeEtVSnU1SjZMc1VRYXR4SUlXQTd6c0pJLTloNVRpR0xDNVVrVlQxU3ZTUXZHUGc?oc=5",
-      "source": "Estratégia Concursos",
-      "contest": "SEFAZ-BA",
-      "published_at": "2026-11-30T05:40:00+00:00",
-      "official": false
-    },
-    {
-      "title": "E-Books Estratégia: Materiais gratuitos para sua preparação! - Estratégia Concursos",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9RN0dhYUlHVndKMXVOb1ZXT1BBMUo5aXp3R0pndDBIeG9KM2NBYl9WdWxCcUNPOFk3eDlxb3RoQy1KVUpTVm5KV0REMmZPa2xpM2lLUmtDU2tub1lKamZsc0RpSUxYWkNveXg40gFwQVVfeXFMT052MVhzQjFfYkF3V0F5MmxzSnJTM2gxU2g2a3NZX2pKcDQtVW1KTVFsM0ZSeFA2eGhKS0JtRkRmZTlTRXNtU2VKdmZDOTJBN1JVdjZtZ1BjeGw1dmdpN0hhbERtd3FHUXRyWU5GeDBxLQ?oc=5",
       "source": "Estratégia Concursos",
       "contest": "SEFAZ-BA",
       "published_at": "2026-11-30T05:40:00+00:00",
@@ -403,14 +453,6 @@
       "official": false
     },
     {
-      "title": "Concurso Receita Federal: saiu o conteúdo programático provisório - Blog Gran Cursos Online",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9hejhRVGhDTlBOelhOS1kzckF3N29OVnRnUlFkdGt1SUI1bEo2eFZFMGRoWU5reTFmd1daZE0yeU5HTWJiUE0tVFdvVkVNREd0N0N6SlJZdi12SGN1N1BQMUNGV2VERUh1U2UwMkQ3RQ?oc=5",
-      "source": "Blog Gran Cursos Online",
-      "contest": "AFRFB",
-      "published_at": "2026-11-28T11:55:08+00:00",
-      "official": false
-    },
-    {
       "title": "Concurso Sefaz BA avança e define Fundação Cesgranrio como banca organizadora - Imprensa 24h",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSjF5M19odTgxTEpidWlqR1Q1M1JKeWlneEZaeUdtMWk4Sm9iUk8tbWFnSXg0R2RRY2pRWDhXZVFIdG5PcGx6cUV0UGZZZFJVa3BNb2xlSkYxbThtN0ZfYjgyaFZNTE52X0pOaHN1QzdwSm9mSjlyY2thNEhtTHBocXpQam9rOHczMVpTenA0WUZ5N0tsODhZ?oc=5",
       "source": "Imprensa 24h",
@@ -494,7 +536,7 @@
       "title": "Concurso Receita Federal: conteúdo programático é retificado - Magistrar",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5aZFhoNjMxVldjYV9wdWpCcmFPcmYxT1pwTzJxelZQNExSU2RRQnJsOXQ3aTgzUDRqLUR4eVhuN0tJUGV3ZVRoR0hSeTVrLUNRMmVONkZsOFdVTU5tYlVMY0JsRWs3Mnl6SXJUQ0Rn?oc=5",
       "source": "Magistrar",
-      "contest": "AFRFB",
+      "contest": "RFB",
       "published_at": "2026-11-28T08:00:00+00:00",
       "official": false
     },
@@ -510,7 +552,7 @@
       "title": "Concursos Fiscais 2027: editais previstos e abertos - Magistrar",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1RMVYyeS15Q3lvcFZuc1VtUDVQeUR2S3Zqd3REb0FrdWhhUndXbVFrSEx1TVdZWC1ES0tmQkN6UnBqdTEwLWFmLW54U0QxQ2xsM1dvWGU4UDZXY0psMG5CZHRMdV8?oc=5",
       "source": "Magistrar",
-      "contest": "SEFAZ-TO",
+      "contest": "ISS Itajaí",
       "published_at": "2026-11-28T08:00:00+00:00",
       "official": false
     },
@@ -576,6 +618,14 @@
       "source": "ND Mais",
       "contest": "AFRFB",
       "published_at": "2026-11-27T21:16:00+00:00",
+      "official": false
+    },
+    {
+      "title": "Concurso Receita Federal 2027: FGV definida e conteúdo divulgado - ncnews.com.br",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQ0lHb0FjcTM1aTdaWnZfSURwbHJmV2lab3RYT25iMmdLWmhOLUxmc2ItNW13aktsTzVxS1JHV0dqMTlCaXZmc2duZDFhS2RsS25kYXFQS0xra0RWdC15M2ljRWxWQzZWblZyOWswUGlYaTFYa25EVHdJanBOeWk1VkxUNXpCRlB6UFZzNHVR?oc=5",
+      "source": "ncnews.com.br",
+      "contest": "AFRFB",
+      "published_at": "2026-11-27T21:01:08+00:00",
       "official": false
     },
     {
@@ -851,6 +901,14 @@
       "official": false
     },
     {
+      "title": "Receita Federal: concurso tem contratação da FGV autorizada - Administradores",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNjZOYkNPZEJxazZiU0FsdlZINUl4THFFR0JIUU5RS3ZORngyMFZfTDBTamtaX1Noak1TOFFacS1MQ3NjVDZuSHFTYjZLOVlhZGFRLVZnRk1vRndSUWVRMkpnNDZFbXg4LTA4enVfLWtPUnEtTzluc3djTWxIRTA4Q2NFV1d1SGN5V3Nac1hNLXd6TGxLWDdNUnJfX3dLS3ZpaWN5WA?oc=5",
+      "source": "Administradores",
+      "contest": "AFRFB",
+      "published_at": "2026-11-25T13:00:13+00:00",
+      "official": false
+    },
+    {
       "title": "Concurso Receita Federal: o que esperar da FGV como banca - Qconcursos Folha Dirigida",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE51MU55dmlodTNUWjZ4NFlUSjJlSzJKclBHdGw2d1hQeXBlLWkzbTd1ZEZ3US1qSC1pb0lJdWJWZ1JWSmZPSkwzaUlTdTZ0V09obHlmUEVlWHVfNGNFczJWR1R2UnF5THZSRVoydFdrSjlnaEFDVjh3T1dORkZaQQ?oc=5",
       "source": "Qconcursos Folha Dirigida",
@@ -907,14 +965,6 @@
       "official": false
     },
     {
-      "title": "Concursos 2027: editais previstos por área, estado e situação - Blog Gran Cursos Online",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1kbEU3VGpfalI3SUVodEwtbzdWeHdxbUNWWk9ZeEpscXlCYURoRlhiUGlLYVRWYlpBVzR4R1NPMnBQY1BJVjIzUFROQUt0Uy1FUHRxM0p6VlV1U1VHZzRkeUp3?oc=5",
-      "source": "Blog Gran Cursos Online",
-      "contest": "AFRFB",
-      "published_at": "2026-11-24T18:56:35+00:00",
-      "official": false
-    },
-    {
       "title": "Concurso Receita Federal 2026: FGV é definida como banca! - Fenafisco",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxON1V1QkJwQzV1MWlUNVlOczM4Q19UMFV3VDFvTmplbElRNm1FSDhNTXNERmRIVFRTSUprUHFKcDNuSUVZT1g0LXZWVW4tYUstTS0xNGd6SGd2VlJuSG5QNzZMU2lEUy1oeHZ0Q2h0UWM4ZVhWUWo5NEo4WjRIUDZuSl9wYUQwX190eWVQajU5akRiOFJLQW530gGcAUFVX3lxTE1fRGVKU1hlWnVvTFpiNTJaNjZ0SEtnRWtjeU9iN1lXTmkwdTF3TnNEUER2UlJjU0FIZ0ZFTUJkY2lDVmdra0w4WVg2T0I4ZlI2N09rblc3Rjlud0tLa2h3bFNFLUFKQUNfMmcwcGFQOXItREVHbXh4LVo2X25SMnZxYzhpY3dvSXRZSm0tOEw3ZTZtTno1bFZIN0p0Qg?oc=5",
       "source": "Fenafisco",
@@ -928,22 +978,6 @@
       "source": "broadcast.com.br",
       "contest": "RFB",
       "published_at": "2026-11-24T15:42:00+00:00",
-      "official": false
-    },
-    {
-      "title": "Concursos Sul: as principais OPORTUNIDADES de 2026! - Estratégia Concursos",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE14M09XQWNjY050eWhFMDVIQ2NKeVlZWVdGdUJVMEphazdhVTJCY2RLVlNRZ2wyWl9lRGZobU9zQ3I2SlI5RDJSb0RGNE1JSFpLMFlBOG5LaEhxMDcwaFVleGtCVjHSAWpBVV95cUxQQTZ6QVlDdmZWREcyaHVHendlNkVGcHdjOHQ0cVdqcy1TUkZCdHF6a2tySVU4QWVjc185WDAzejF5S01EbFZTSlVXMno5YjhWR2FEanBEb25DWFBzOEZmSHk4NmJlaXc3QXNn?oc=5",
-      "source": "Estratégia Concursos",
-      "contest": "ISS Blumenau",
-      "published_at": "2026-11-24T15:33:00+00:00",
-      "official": false
-    },
-    {
-      "title": "Concursos SC: principais editais previstos para 2026 - Estratégia Concursos",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9pUE5NcWUzTHc0NnFsQ0NpbUtZTHBLNFZGVm5aSFBBczFtYW1Sd0pMS0NsbThGNVdPTFZpNXhSR3QtRUx5SDduS1E4Zm5xOS1kenhLR09MMER5V0J6bFAycC0xb9IBaEFVX3lxTE9XM2ZwbTJUQWhBdUNRcVNnaUdvNnY2VklCNERXRTBaNU9reWhtd25JY3ROaThRLXhXb1pGaDdhY1liYmdnMW41N2dIcjgwYjVrUFhYWHN4RUNBN0xZQVJ2LXRhQ0prcG9t?oc=5",
-      "source": "Estratégia Concursos",
-      "contest": "ISS Blumenau",
-      "published_at": "2026-11-24T15:32:00+00:00",
       "official": false
     },
     {
@@ -992,6 +1026,22 @@
       "source": "Acreaovivo.com",
       "contest": "AFRFB",
       "published_at": "2026-11-24T09:25:00+00:00",
+      "official": false
+    },
+    {
+      "title": "Concursos 2027: editais previstos por área, estado e situação - Blog Gran Cursos Online",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1kbEU3VGpfalI3SUVodEwtbzdWeHdxbUNWWk9ZeEpscXlCYURoRlhiUGlLYVRWYlpBVzR4R1NPMnBQY1BJVjIzUFROQUt0Uy1FUHRxM0p6VlV1U1VHZzRkeUp3?oc=5",
+      "source": "Blog Gran Cursos Online",
+      "contest": "AFRFB",
+      "published_at": "2026-11-24T08:00:00+00:00",
+      "official": false
+    },
+    {
+      "title": "Concursos SC: principais editais previstos para 2026 - Estratégia Concursos",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9pUE5NcWUzTHc0NnFsQ0NpbUtZTHBLNFZGVm5aSFBBczFtYW1Sd0pMS0NsbThGNVdPTFZpNXhSR3QtRUx5SDduS1E4Zm5xOS1kenhLR09MMER5V0J6bFAycC0xb9IBaEFVX3lxTE9XM2ZwbTJUQWhBdUNRcVNnaUdvNnY2VklCNERXRTBaNU9reWhtd25JY3ROaThRLXhXb1pGaDdhY1liYmdnMW41N2dIcjgwYjVrUFhYWHN4RUNBN0xZQVJ2LXRhQ0prcG9t?oc=5",
+      "source": "Estratégia Concursos",
+      "contest": "ISS Blumenau",
+      "published_at": "2026-11-24T08:00:00+00:00",
       "official": false
     },
     {
@@ -1235,14 +1285,6 @@
       "official": false
     },
     {
-      "title": "Concursos 2027: veja as vagas previstas em todo o Brasil - Qconcursos Folha Dirigida",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5sLWt4Rm5nRUF3TTRNUkNqcUgyZ01aX3NRdEVFa2tCX2hob1dVclp3d3JRYU8xMjBaY3h6SzBOOVREV3lmX1U2ZldpM0ItTDBCdU5QdkxyUTU?oc=5",
-      "source": "Qconcursos Folha Dirigida",
-      "contest": "AFRFB",
-      "published_at": "2026-11-10T08:00:00+00:00",
-      "official": false
-    },
-    {
       "title": "Concurso Receita Federal: comissão e GT do certame são instituídos - Direção Concursos",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObi1sX1gzMy1VQUFpRjRlb2lKMU5BQUpMXzB6R21ZV1JOVW1Jb200TmpyaWJqbWR3RnRFWFl5M2czdlRJaDdfWjNFS0FHa2UyVFRWVV9VYllFRmZudWNxQlFpNXgteWZzeEdjUERtQWEyd2FBUHBaaC16eS1MNG9tV2FIMEQ0bi0yQlNfdWo1OG90bVZaWUxHRQ?oc=5",
       "source": "Direção Concursos",
@@ -1446,7 +1488,7 @@
       "title": "Concurso Receita Federal: banca será contratada ainda em novembro! - Central de Concursos",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONkFFaWc5YUNZUnhHWG1WM19aUHBWQXBQRmk1Y0UzanU3MzhjOHhzQzRHOExSaFdIMk9fQjJqREVkWFVyZDlmNW1vYkxWZDhaY0dwLVhqT215VW44TnVSdEk5X3ZIZWNwMHhhUkNEZERUZF9LSXVOSVl0MGFnbkxsZTBqTnpWaUJ0RE5scUltQU00cm96MHUtbW02TXlpUUdjUkdLaVJoSmZSQQ?oc=5",
       "source": "Central de Concursos",
-      "contest": "AFRFB",
+      "contest": "RFB",
       "published_at": "2026-11-06T08:00:00+00:00",
       "official": false
     },
@@ -1534,7 +1576,7 @@
       "title": "Concursos Fiscais: melhores editais previstos para novembro; salários de até R$ 34,4 mil! - Magistrar",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1fTWdiVkVPZ3NYeVJzYWRLNkpkWGxsQUdtb1dBa09kRW1pRV9hTW5lalZtX2ZMY3k0V0tYdnRuTzJISTJRZDJWSExqOEdLbjRTRGYwcHlNNkN4MDZQVFctOGpoNHhDR0VqcFNtQkdrdjM?oc=5",
       "source": "Magistrar",
-      "contest": "SEFAZ-BA",
+      "contest": "SEFAZ-DF",
       "published_at": "2026-11-04T08:00:00+00:00",
       "official": false
     },
@@ -1598,7 +1640,7 @@
       "title": "Concursos Fiscais 2027: veja os editais e as vagas previstas - Qconcursos Folha Dirigida",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4zdmVOMUtiUUVQemZldGlCTHpMSDhCWTBVZERydnctTDZFRFd4dThPZEFZaW9VNHlfQkw3VktpVWNpYzhyV1BsV2xkZWxVOXRxaGhMSllwUElBd1BB?oc=5",
       "source": "Qconcursos Folha Dirigida",
-      "contest": "SEFAZ-BA",
+      "contest": "SEFAZ-DF",
       "published_at": "2026-10-30T07:00:00+00:00",
       "official": false
     },
@@ -1614,7 +1656,7 @@
       "title": "Concursos ISS 2026: as principais chances de fiscos municipais - Estratégia Concursos",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBPVGdoaHFUQTZKOWRQV3JDWFVRZDhKVnhiNWpnOFhXRHV1UVh2WDBTLVZCbVJhSm9aSFJxZW56STd1RWZWRk1TMFFuTS1GOTZ4U2JmUVA2OUlkcnhPYndGRmJvN2TSAWpBVV95cUxQakU5V3lIUjBUT2UzWXg1U2RmNml6VUNFUDZ6N1NwRmVNOTl1MExNOEQya29HNklJRFc2NkluQWlaaHBsT083ZW5QVWY4WTg2UXMwUmRfWE81WUkwRkZwTVQtT2ZYZXlXUFJR?oc=5",
       "source": "Estratégia Concursos",
-      "contest": "ISS Sorocaba",
+      "contest": "ISS Blumenau",
       "published_at": "2026-10-29T07:00:00+00:00",
       "official": false
     },
@@ -1686,7 +1728,7 @@
       "title": "Concursos Fiscais: melhores editais previstos para outubro; iniciais de até R$ 25,3 mil! - Magistrar",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE91OVkxN2Y1anFJVVY0TTlIRVZVX2ZDNlBjUEg0eDM5c1RHRGxJdExyQWxsbl9fU3FjRmVmVmRmaGpjTFIxUTk1cWw2OWZIMkZnRmUxaXIwRkR0ckQwV2JWNDh4UTVzM21mYjZnQUdOZw?oc=5",
       "source": "Magistrar",
-      "contest": "SEFAZ-BA",
+      "contest": "SEFAZ-DF",
       "published_at": "2026-10-27T07:00:00+00:00",
       "official": false
     },
@@ -1779,6 +1821,14 @@
       "official": false
     },
     {
+      "title": "Concurso Receita Federal: 17 bancas têm propostas analisadas para novo edital - Degrau Cultural",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVzBScGVNckJHUVJ1M09WOWhfZW9yN1dVR3VzZWtIYkhmRTBTbmphU0ltc1BPVXdtdkFoZGNIZ0lrWHpkUFFpUFhFRXZONzQxbFY1eE9YWXpjaG9vQi1STWpJWndBU0NLM1pOOENBSU9JcVpvOUNSX280NGx5YkFlc2dveUFCa3FUTWVoaUNFeUFUMDhDV0hBcDNzQzE2MjVnVzExU2hoa0dpT0EzcjJBaFVXMUo?oc=5",
+      "source": "Degrau Cultural",
+      "contest": "RFB",
+      "published_at": "2026-10-16T07:00:00+00:00",
+      "official": false
+    },
+    {
       "title": "Concurso Receita Federal: tudo que se sabe sobre o novo edital - Magistrar",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOX0h0UHNMR3hvbGF3LTl5X0dvWkpuRmx2V1Q2NWRNWFFfM3d0VVFuUFpLWjNEWEdwc204VHhTZVhqSTh4SWF2ZkJFa3VWSUR0VXhpWmlLQnN3cXptOXk3cjY4TGZaRDRLS3o1d1BXblVNNklxajZBRVRpelhlNWdOaHM3RGpuQVNHRXRFejdNcUZPNVpNdWRGOE1GVkZ3U0E?oc=5",
       "source": "Magistrar",
@@ -1798,7 +1848,7 @@
       "title": "Concurso público: mais de 500 vagas na área fiscal em outubro; até R$ 33,8 mil! - Direção Concursos",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMGhjREM5emN5ZHRBc3dyUm9jTVk0cGxCZ2xva2IycVVSY1haNUIweEZIYzJnMzl2Rlh4MkFJcmVfR3g2Wmt2OWFwaW5BSTRUYUsyMWtfVDFZTEd5eEgwRDdWd1pOWm54ZUtKWUw4Yzd4a000LVlKY1o3eEs5T1lDZjBkWTZvWjQ1?oc=5",
       "source": "Direção Concursos",
-      "contest": "SEFAZ-BA",
+      "contest": "SEFAZ-DF",
       "published_at": "2026-10-09T07:00:00+00:00",
       "official": false
     },
@@ -1822,7 +1872,7 @@
       "title": "Concurso público: 18 editais previstos para outubro; até R$ 33,8 mil! - Direção Concursos",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSjhneWhpT085TGZjeHdST0FiWXlBeU9TYUwwRERUNEZXbzdOMkdpbU9XeFZJbjQ0T3RTRUVmZjFGQVE1WjV0VUVKQWo2T0k3ZXB4cDR3NkhJYzdXcF9PenlUWlBwelZqTG9yYmMwTF9SdVZUbXc0cEdZdHBYMF9KV29YMThua05IeklSSg?oc=5",
       "source": "Direção Concursos",
-      "contest": "SEFAZ-RS",
+      "contest": "SEFAZ-DF",
       "published_at": "2026-10-05T07:00:00+00:00",
       "official": false
     },
@@ -2238,7 +2288,7 @@
       "title": "Concurso Receita Federal: Termo de Referência é revisado - Blog Gran Cursos Online",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYXhHYktkVE9LcW1FNW1uaEpuOElvVkxnX3JGVlBUVzJXSTJuMmVHZkpGTTZscHFsNE5VUFh0dXNEZmhLdllKNUROdEdnUG5FT25RUFE4NGh4R3F5azZzcFJfX2xJc3l1UmFJNmstR1BlTmNYU3AzX1NOa0VFTk9FcHRzWF9HNi1MUl8tS0VlSQ?oc=5",
       "source": "Blog Gran Cursos Online",
-      "contest": "AFRFB",
+      "contest": "RFB",
       "published_at": "2026-09-28T07:00:00+00:00",
       "official": false
     },
@@ -2587,7 +2637,7 @@
       "official": false
     },
     {
-      "title": "Receita Federal inicia processo de contratação de instituição para executar concurso público - GOV.BR",
+      "title": "COMUNICADO - Receita Federal inicia processo de contratação de instituição para executar concurso público - GOV.BR",
       "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQLV94SFhONHB4Z2FLSl9jT1cybTh2dS1xNk9PYVhxclE1UUR3OTFZLUF5TmdqVmNYNmwxclBqeHNNZ2k3b180SkdQM2YtNTlDQkpDbjRnVGZzOVBqMnhiQXNLQVcwWFpuWU9vOFFoM1NUclREWHFscWp5N19EdGRVOEhydFdJYk5nN3R6Wldxa2t4S2ZoT3o4SEk3LVNGVTctbEtLWXdPWFl2WmxHWnpsQkhqOEJFMW9Yc3BkeEVUT1o0Zlo2elhRcmZUeEJRRjhqZzVOQVFGOERQUXhEZ2xzNmJJWl83eWpBMXpNWk15RmRyUk04R1c0?oc=5",
       "source": "GOV.BR",
       "contest": "AFRFB",
@@ -2758,7 +2808,7 @@
       "title": "Concursos 2026: confira as vagas previstas; ganhos até R$37 mil - Qconcursos Folha Dirigida",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBEeVlYXzlhY2h1UXJ3QWZ2Wml0QmV2aUxNV1BINkdCRTVDUFE5R1NSOV9TbjZRZWRSUDNsQmF5THVyQ19SbVdqWVBsdXBnRkNVVXgyTTMtRHA?oc=5",
       "source": "Qconcursos Folha Dirigida",
-      "contest": "SEFAZ-BA",
+      "contest": "SEFAZ-DF",
       "published_at": "2026-08-14T07:00:00+00:00",
       "official": false
     },
@@ -2767,6 +2817,14 @@
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQV3IxOGdBc2d5bWdab0htbDlTeUMxS05qaWduNThLdnY4Z1l1OFpUVnAtblRkaERVTS15MVdmTnJxMTBrS2w5bGZ4aHRWWFFmM1MwM3lndEtaLUpLQ2hOYlFTM1AtNXZaTjFvTE4wY1VpejRnSWtxZGlYZ0RPQmkxaTFHX2JVWEZpb1F1UUZYdUx5bjhfMFhJa2NYZ3ZaTE1KejQzQ0xqNV9Wa2FsNVdNSHZBd0J2VFRIeXNKb2dsVzhXa1dDVFZ5Q01xLVlNdTJuOWVPRmg3MA?oc=5",
       "source": "Proximos Concursos",
       "contest": "SEFAZ-BA",
+      "published_at": "2026-08-11T07:00:00+00:00",
+      "official": false
+    },
+    {
+      "title": "Concurso Receita Federal: grupo é formado para definir banca das 146 vagas - Degrau Cultural",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUHdjaVdWRWJjNHhndWRQdFVmUjBoZU5QM2dMMFFnWXJXRmdCM3pQT2s2bTBSRzJpcEVrQU1ZdkFBMC1BNm1YTmxoY0tOZ0VRX0pEUlBBTDBjaTNnUTJCRmZ6OUtVN2JWLVh3d05oOHd3NnFSaDlOZHU3eVF5NVZYb1NkTEVIQWhPaUpoeXdqeFZZZnlNZ2FsQmpfVU41bXBNQ285c25SUmRmS1k5UTVQRQ?oc=5",
+      "source": "Degrau Cultural",
+      "contest": "RFB",
       "published_at": "2026-08-11T07:00:00+00:00",
       "official": false
     },
@@ -2907,6 +2965,14 @@
       "official": false
     },
     {
+      "title": "Concurso Prefeitura de Curitiba: contrato com banca FAFIPA é assinado - Direção Concursos",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQajN6d2xHZFppWUtBVHdPTG9VVnNfdWJFcEJxbER4ZTJTLVlsXzAwNGRmNUloOXNvWERnODZuSG5ubmh1SWpCX054ZHRrejJFeWNGWk9PSUlpcWI4eE1RSW9mb1dxaG9vUFN6bjNnS0xGNWVqWkNIa2pnbkRmRFpET2dVSkhNOFVObFkyMGpsaXQwellUWUZv?oc=5",
+      "source": "Direção Concursos",
+      "contest": "SEFAZ-DF",
+      "published_at": "2026-07-22T07:00:00+00:00",
+      "official": false
+    },
+    {
       "title": "Concurso Itajaí SC: veja os gabaritos - Estratégia Concursos",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8xaHVzSHhlUWNzTWFPRXBxMnF1YVRubzdqTU96YXAyUmlPMTFNSWhOaF9UQ1RvWjFHTmhJaXR6Sko0dENTVjE1Uml6MUtxMEhxb2VhcndOaE16Y2FnZlBKZW04UlhGWXYyZUpNdUdnZFJ4NDRwdXJlN2tn0gF_QVVfeXFMTkdpU2UwclpXbE5pUnFnVDFRWG9vM3JOZ1pEelZzVzI1Y2xhWWM2Wi1LbkE4UkxYeXhrQjdPN0gtQTdlNE9fTFgyZTlJbTViUElEcjN6YlJ4MXhnSVJCY09oYmstTHZJdHlrWnR6NTNCUVlBbVlMcEFpdDRCMkVwRQ?oc=5",
       "source": "Estratégia Concursos",
@@ -2947,7 +3013,7 @@
       "official": false
     },
     {
-      "title": "Concurso Sefaz BA: Edital deve sair em setembro! - Nova Concursos",
+      "title": "Concurso Sefaz BA: Banca contratada para 187 vagas! - Nova Concursos",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBWd0ozWDlXMC1YeWNnWUcwZWxKX1ZKRmk0NUZOQXNoTUd4X1B6S3NCYTQ5YkYxbWdjMi0xellhd1I5RF9lWGl0d005V1ZfNjV0cXo4THZlZ1Y5WEtjNkRrU1pIeUM3OGtZTlQxZ3BtWk0wYlRuTlpj?oc=5",
       "source": "Nova Concursos",
       "contest": "SEFAZ-BA",
@@ -4115,6 +4181,14 @@
       "official": false
     },
     {
+      "title": "Concurso Sefaz TO: governador anuncia autorização para 200 vagas - JC Concursos",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdDVjSGQtb2lSd0Y5M0xvejJTQ29XTjhHV2VTcGVpM0lDQUhKREZiWV9FSHZLOVJqdTlZazcxclNUMEpJY3lBeEdoRnVCeWlscWwycEtpTndXb3dZWGFsTUlBTlFGNE1LUVhnWW1JOHZzUEtQVE9ISGQ5b1k0VElBaS1pbWwtaHdNYlI5UlV6RkNTZ1FQbVptYWF6eWxRTTJibHNKamYzU0p2UnRvMHhfazdhcXVBQdIBuwFBVV95cUxNR0VXdWQwcGRXcjJZaFNlSi1nRkE4UUZLYWdSdjZlb0oydFpXbWV6ajJnYWhPZTdGTVYySTFpRzBXcHVfbnBrdmd6VEphRUJVdEY5RUpGSFhXOFBraklIN0ZieVZVZENqRjdZazZ4SG1RdVBHTWRtcVRmN3NEU2lHLVBVZmstUklZdnN1cmpVRGctdXdlSzlCWC1LVE01NE1XTmhDdkRleERya09jN2Zmbmt5ZFhVTGlrUnZ3?oc=5",
+      "source": "JC Concursos",
+      "contest": "SEFAZ-TO",
+      "published_at": "2026-02-23T08:00:00+00:00",
+      "official": false
+    },
+    {
       "title": "Concurso da Sefaz TO é autorizado após 32 anos sem edital - Rádio Itatiaia",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMUN4T0hYVFRCTnROaUNlR2pNd19pM051a1FUdXZ4blN6OVVld2dEazZnZG1PU3djWGxISHVVQjFCNDlaZGc2cm9ibDVBZnptaFBYcVBvSllwZGVTNzBJejZhbnYyRkh6U0hwbHlWak1FT2x4RjJicjV6bzR6RDNiMEx0cnRVWlpGeUxIbVA5V3kydnR1LTZ0X0E2V25kbWhWcFFvTUYzbFMzUQ?oc=5",
       "source": "Rádio Itatiaia",
@@ -4990,7 +5064,7 @@
       "title": "Concorrência dos concursos SEFAZ por estado: como é? - Estratégia Concursos",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE05ZkxrUGV3U01hMGxIRmdsQnBGYVhSSmRNNDJsT2l6UUs1Njd1WTR1N3lsRTlneTFCbWc4Yk90SFloc1BfSVpJTFZFQldqcDVMWmFyclFKWDZ6UGVuXy10SHhsY3c1X1BDdmhGTU9KTXdOS25kNGs1QdIBfkFVX3lxTE9sbHJmd3ZydFNLN0tVcGU2Ymc0cUszVmtJbHllTkwxdGlZTlY4bUp4aE1veV91NHROZENWeDJTX3NMVmxUbWVtaVd4ZjhTWHAtRE5QOWhyeW9XdHRQNDRMbXJZc204bEJ4RmM1ZlNmMUdOSkQ2SWJ3VkEwY1pRdw?oc=5",
       "source": "Estratégia Concursos",
-      "contest": "SEFAZ-RS",
+      "contest": "SEFAZ-BA",
       "published_at": "2024-01-11T08:00:00+00:00",
       "official": false
     },
@@ -5102,7 +5176,7 @@
       "title": "Concurso Receita Federal: confira as disciplinas cobradas! - Estratégia Concursos",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPelNHazluUEhzcVF4R2xzRV82dXl3X1JtaGwzcmlXZGRuelM1ZlBVcDlNU3VaS3VmQ2pQbS1WQWdXMHhxNHh2VXBqWnFGeVdzVHp0Wi1fVjRhcmUwWGFfZkdsaERkNklZeU5FUEZ3aGFSUXk3LVRBRG8zdC1xVm1LY2tNMNIBiAFBVV95cUxONW1Qek5IbzdiTHdmMFZNbk85d1N2M3FBU2htTjRwVnZSa015RlF2SW9EX096cWtLcW5fRGh6NXhDVlYyV0FxQWpmUlRFZUgyUUdoX0lyaVdHTEVxZmozdzF5N3E1Y1VIcnFkMkp6dHpLWGFoYUhZVVFFbU5ydE5BRnVCd2puYTZI?oc=5",
       "source": "Estratégia Concursos",
-      "contest": "RFB",
+      "contest": "AFRFB",
       "published_at": "2022-12-21T08:00:00+00:00",
       "official": false
     },
@@ -5403,9 +5477,9 @@
       "official": false
     },
     {
-      "title": "Governo anuncia nomeação de mais 26 aprovados no concurso para auditor fiscal da Sefaz-BA - Ba.Gov",
+      "title": "Governo anuncia nomeação de mais 26 aprovados no concurso para auditor fiscal da Sefaz-BA - ba.gov.br",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNei1uRmhTaDZZWmhvbVpER29zTDZWdlBudS1MQ3FxY2YzSWpUdHgxRThyZkdBT3JsUVJ1S1VDSmhxN2J3ZzgzdGFtaV9QMW9peUZIdktPd2RBMVAtems2ejFzTkJDVk9QdnYwY0tUYWtWaVRUeUplUWE5Wk05QzNYNXdKc1JtcENpYWMwbXVSTTI2Z3FyRHJrZlZhR0FVR19MNnNfLTI3ekp0VXNQZk9MTmdpYWZRWEFmdVRsU0pGWHlYSm15?oc=5",
-      "source": "Ba.Gov",
+      "source": "ba.gov.br",
       "contest": "SEFAZ-BA",
       "published_at": "2021-05-04T07:00:00+00:00",
       "official": false
@@ -5699,6 +5773,14 @@
       "official": false
     },
     {
+      "title": "Concurso Receita Federal: programa provisório de Auditor é retificado! - Blog Gran Cursos Online",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9hejhRVGhDTlBOelhOS1kzckF3N29OVnRnUlFkdGt1SUI1bEo2eFZFMGRoWU5reTFmd1daZE0yeU5HTWJiUE0tVFdvVkVNREd0N0N6SlJZdi12SGN1N1BQMUNGV2VERUh1U2UwMkQ3RQ?oc=5",
+      "source": "Blog Gran Cursos Online",
+      "contest": "AFRFB",
+      "published_at": "2017-04-02T07:58:01+00:00",
+      "official": false
+    },
+    {
       "title": "EDITAL SEFAZ DF: Tudo o que você precisa saber sobre o concurso! - Estratégia Concursos",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAxTUI3ekk5UW9CT0E2Q1VNWjZ4V01SVlVuanJncTVzWnlYN3MzVV9NWmYxOENSSzZ2RjVJZjFqSVA2VlRKM0NDYmVWVk5sREpFYkZzYVdoWkMyZWFuY3M3SEgwM21Vb0lnRmfSAW9BVV95cUxOTV9LNW1QZXpqWTJzLVRLd1FrWmdUTkM0VjRNeVVnMHFjZzkySm9pampqTVFocWVQTjM1bVhmeDlBRXN5WjNzZk5McUgybml2MXZuSUZ6TnNpZ3YweVJhLUFzdjgzT2pZM2ZENDFta1E?oc=5",
       "source": "Estratégia Concursos",
@@ -5712,6 +5794,22 @@
       "source": "Blog Gran Cursos Online",
       "contest": "SEFAZ-DF",
       "published_at": "2014-05-13T07:00:00+00:00",
+      "official": false
+    },
+    {
+      "title": "Provas Prefeitura Itajaí - SC - PCI Concursos",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB4U3c4SVMwZ3Ftd2FYVU5ITHU3alE4c1Y5aDRpcnllQ3E0OVZjYkM4MldSS2JJRjAxY29rZUxtWXcxWmdpMWFSX1Q2T3loYkpVRkI1NGIyX2lmUkRYUHN6cENVUQ?oc=5",
+      "source": "PCI Concursos",
+      "contest": "ISS Itajaí",
+      "published_at": "2013-01-18T13:46:25+00:00",
+      "official": false
+    },
+    {
+      "title": "Provas Prefeitura Sorocaba - SP - PCI Concursos",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA1Ty1oS282SHNDZHI2czBVX1lCOTJYMk9nbnhGTHNQRnhVTkRFSm5sTnZCUEo0UXlSVWlzb0xKN1JVeDhFRFBOXzEzQzlQQWhaRjNzUmdOR1g2Z2liSXhpdDJQcUllQQ?oc=5",
+      "source": "PCI Concursos",
+      "contest": "ISS Sorocaba",
+      "published_at": "2013-01-18T12:13:35+00:00",
       "official": false
     }
   ]
