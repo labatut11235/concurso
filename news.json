@@ -1,7 +1,25 @@
 {
-  "updated_at": "2026-12-09T21:04:58.017737+00:00",
-  "errors": [],
+  "updated_at": "2026-12-10T10:27:23.063051+00:00",
+  "errors": [
+    "SEFAZ-RS: HTTP Error 429: Too Many Requests"
+  ],
   "items": [
+    {
+      "title": "Receita Federal formaliza contratação da FGV para concurso de 146 vagas - TV Sim Brasil",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZ3hmZDBmYjNkeTFDMmllNVB2ck9YZmVNQXVocmpDYmNuV0VhVHJCRW44SVZOTTFCTERFMThpVld1ckRGOF8xU09rdnJPdWMxX2J6dzNaamRMS2JseENLbXdGNm8wcjNEYzhwdG01a041Mlc3WkhBaFpKcWFhX0o0ZTg0M1c4ejlNUVZ6R0x4RjdTRUVtX3dNNjFTWXB0N1l6a2dSQkRZSzhUV1JmM0FV?oc=5",
+      "source": "TV Sim Brasil",
+      "contest": "AFRFB",
+      "published_at": "2026-12-10T02:00:00+00:00",
+      "official": false
+    },
+    {
+      "title": "Concursos Nordeste: oportunidades ATUALIZADAS para a região - Estratégia Concursos",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9CSFdxUWdERndVa0E3aE81MEE0WG5RMDM1TWtUVXpkNkYydVYwWW1fZXA3Tzk3LUZkQXFoMkcxaUNlSmNWMHhJYTVPdldwVW91NS1MR1RMODBMdEUwR2xKVWZzZmU3bGRucXRJ0gFwQVVfeXFMTUJ6UGl0Mjh4NWZ3ZU9VYnZpbDZUMTJfN0p3a0dPNlpSU3JiTzVvTlk0WlUzMWdjRG9VdTNFVUhQV0phYTFyMGl1S0dtNUVIU2hHTHFxemhvV3A1MGR6ZnBIdjUyRUlIYzhiT3pfMmVmXw?oc=5",
+      "source": "Estratégia Concursos",
+      "contest": "SEFAZ-BA",
+      "published_at": "2026-12-09T19:36:00+00:00",
+      "official": false
+    },
     {
       "title": "O que mais cai no Concurso Receita Federal - Estratégia Concursos",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pTmFnZFBHVmVKSGRQQ1dmN2F3VjU0ODFRV1Foc3JZbnZLaTdDRHFNVGhJMGFoclBFYTN5TUtKWFctWGNsQ1FFS1VPdk0wWGk0MGpsOUNWd1VOajJhSWd6SU1IV1VwQnlQYWdURVg1V0luNldiOFRRR0dBeHZkeDjSAYQBQVVfeXFMTUJBamp2VHQxRHVPeUdhWmkzdXRUZ2d4Si1WZDgwakxJVWpRbFc1TXRQRXdiOXJTS3BMUXJaME1zbGw0SnVGMFFUZVIyazFQMTNNeE9ETk1GYkNPVHoxNlptV19kVjFQVG1PYkl5eExTNHlhaThpZVNpTE9yUHVqS0ljUmJO?oc=5",
@@ -83,6 +101,22 @@
       "official": false
     },
     {
+      "title": "COMUNICADO: Receita Federal formaliza contratação da FGV para realização do concurso da Carreira Tributária e Aduaneira - Fenafisco",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQQk9EN2RCc0NUOFlXODdfOUtyVTRocXlUeTFRbzZ5TGpmTXpzREVSRnJESzhTaTVQcGhKcTRhdlY3d3VTaklHMGg4TzVpT0t1LTdOVF9ZbzZTRnF5SVp2eFhHanN5Qk56bG0xQ0tHODdZakhWU2pWNU14dTNZME41NmlBTjV6N2VyaGhtYkp1STNab2FMaXo3SGJCRzBoMGJ1M0tDcDc4VHBuQXFnMlBEdDNQOWVIRUItTHhFbi1xQjJGaUhBcTZ1TGI5TGE1dVE1OFlwcHFGTkJ6RjdDUWpxOHRZamxOQWlhekJv0gHwAUFVX3lxTE1QWTk0WmxtTmkza2l1bjBYZWpXVkZMSkJqZ284UUVvZG9RQnBmRUVqandIbXltZEZKV3BoNXhvTGU0bkdYOU9LV24yNWs5N2lEQTdyYWxkTHc0bFM1ZjJwNUJnYmtMX1YycWpQdG45MUdwLXktZEpzazlQRVpUbDNIOEVYckZUNWVtbkZPSjNfNkNsdEluN0licjZHRXZ1M3NYeWxEQmhnbm51WFRmanlEd29iT1FSejN1MUxlV1hfUTVMMHI2V3ZJTTJtOUVwWmJ2NEg2cnFGUWNLQlFxN3g5dkRzZnktT0ZSNFFpQUNNcw?oc=5",
+      "source": "Fenafisco",
+      "contest": "AFRFB",
+      "published_at": "2026-12-09T13:03:51+00:00",
+      "official": false
+    },
+    {
+      "title": "Concursos Fiscais 2027: salários acima dos R$ 30 mil! - Estratégia Concursos",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ESmtwR1Vtb0k3azB4UllLQ1JTS2MzZVY3VjRDSDhZUGZqeTQxV05CaFR3YWVLNU1oaUtuRXpfTGpXS0lZb2JUSXVXSC1qZjJwQ0NmWkhQVVNWMUs2WElvckZEWHVQakZ1VUHSAW9BVV95cUxQWmsxbnRTNGdUOUVwOG5BV1Uyb3NOdGV1VmxiZ0JmMGhGdXJtdGJILTFwdzAzVHluRzdzOGlxc0gwMVlzQWtwUzBzUzBJU3FKYkJtYVJoRGNPYkhYYXZDWkhGemlEc29CTGl5Y2FKZFU?oc=5",
+      "source": "Estratégia Concursos",
+      "contest": "ISS Itajaí",
+      "published_at": "2026-12-09T12:49:00+00:00",
+      "official": false
+    },
+    {
       "title": "Concursos Sul: as principais OPORTUNIDADES de 2027! - Estratégia Concursos",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE14M09XQWNjY050eWhFMDVIQ2NKeVlZWVdGdUJVMEphazdhVTJCY2RLVlNRZ2wyWl9lRGZobU9zQ3I2SlI5RDJSb0RGNE1JSFpLMFlBOG5LaEhxMDcwaFVleGtCVjHSAWpBVV95cUxQQTZ6QVlDdmZWREcyaHVHendlNkVGcHdjOHQ0cVdqcy1TUkZCdHF6a2tySVU4QWVjc185WDAzejF5S01EbFZTSlVXMno5YjhWR2FEanBEb25DWFBzOEZmSHk4NmJlaXc3QXNn?oc=5",
       "source": "Estratégia Concursos",
@@ -96,6 +130,14 @@
       "source": "Estratégia Concursos",
       "contest": "ISS Blumenau",
       "published_at": "2026-12-09T09:04:00+00:00",
+      "official": false
+    },
+    {
+      "title": "Concursos Sudeste: os EDITAIS previstos nos próximos meses! - Estratégia Concursos",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9XQ1dXRGM2YkZZeHFvSmlKZENTR1E2Vm96ZzZhZ1ZGRDRDdng0TkpscHFyM08zc3RsOU5rMk1zZ2xKUXQweVo1cVVfWHZSVUFyZTBZbmZzWmtaRkprQVN2dUc0dktRZ1hxb3fSAW9BVV95cUxNSUZjQTdyNGdVSGlhUnVPNm9vUTMyQURfc19kNWpPV180VmtuT1RIb3Q5T3h3bUlLVGtoMmFVeUIwcXdIRDdhUGhWd1VTSHJuRThpempTa1ZOc2Z0RXdTWWJ1NXgyVW5YX0kyV2dwQTA?oc=5",
+      "source": "Estratégia Concursos",
+      "contest": "ISS Sorocaba",
+      "published_at": "2026-12-09T06:19:00+00:00",
       "official": false
     },
     {
@@ -163,14 +205,6 @@
       "official": false
     },
     {
-      "title": "Concursos Sudeste: os EDITAIS previstos nos próximos meses! - Estratégia Concursos",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9XQ1dXRGM2YkZZeHFvSmlKZENTR1E2Vm96ZzZhZ1ZGRDRDdng0TkpscHFyM08zc3RsOU5rMk1zZ2xKUXQweVo1cVVfWHZSVUFyZTBZbmZzWmtaRkprQVN2dUc0dktRZ1hxb3fSAW9BVV95cUxNSUZjQTdyNGdVSGlhUnVPNm9vUTMyQURfc19kNWpPV180VmtuT1RIb3Q5T3h3bUlLVGtoMmFVeUIwcXdIRDdhUGhWd1VTSHJuRThpempTa1ZOc2Z0RXdTWWJ1NXgyVW5YX0kyV2dwQTA?oc=5",
-      "source": "Estratégia Concursos",
-      "contest": "ISS Sorocaba",
-      "published_at": "2026-12-08T06:19:00+00:00",
-      "official": false
-    },
-    {
       "title": "Receita Federal fecha contrato com a FGV e concurso terá 146 vagas de nível superior - A Crítica de Campo Grande",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdGNCUHlmTjVJTlhkYjYtNVF0ZUQ5MkpNWWRWbUotM2k2UnNXUHczTm0zZnFBNGxmLTJvU1pIMGZyYzFraEFKWU0zczlNWjhpMTNGcDAyODRPM2ZSWWM4dW5kZTdnLXRIMmwtNFhMV0pIUlNSMk1LaVVqaUVjbXI3clg4NXFnUnY4UEpWM1VhcDZZN1NiQW9xb3JCR2l4dXdJSzZUd2NodHI2MS1PR3RuWm1naw?oc=5",
       "source": "A Crítica de Campo Grande",
@@ -211,19 +245,19 @@
       "official": false
     },
     {
-      "title": "Concursos Nordeste: oportunidades ATUALIZADAS para a região - Estratégia Concursos",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9CSFdxUWdERndVa0E3aE81MEE0WG5RMDM1TWtUVXpkNkYydVYwWW1fZXA3Tzk3LUZkQXFoMkcxaUNlSmNWMHhJYTVPdldwVW91NS1MR1RMODBMdEUwR2xKVWZzZmU3bGRucXRJ0gFwQVVfeXFMTUJ6UGl0Mjh4NWZ3ZU9VYnZpbDZUMTJfN0p3a0dPNlpSU3JiTzVvTlk0WlUzMWdjRG9VdTNFVUhQV0phYTFyMGl1S0dtNUVIU2hHTHFxemhvV3A1MGR6ZnBIdjUyRUlIYzhiT3pfMmVmXw?oc=5",
-      "source": "Estratégia Concursos",
-      "contest": "SEFAZ-BA",
-      "published_at": "2026-12-07T14:46:00+00:00",
-      "official": false
-    },
-    {
       "title": "Concurso Receita Federal: extrato de contrato com a FGV é publicado - Direção Concursos",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdGR6VEFuWlNKc0JTVUd4ZTRhMWFyWkNyeXU2dlF3ako4cXowR2FjRnBwUmRjQ0hEQW1xZVR2NURuTG5ScGxoTkJxMVhyVXYwNlRQbmlfUG5VaG1GbXhfaUxuVnNKMlo5SUJGbDNwTHY1SHpRSVd3N2ViTEV1MFlxeDA1V3lfMVRJNzVLT3Vtc1BicWxKM0JfXw?oc=5",
       "source": "Direção Concursos",
       "contest": "AFRFB",
       "published_at": "2026-12-07T12:21:00+00:00",
+      "official": false
+    },
+    {
+      "title": "Concurso Receita Federal: extrato do contrato com a FGV é publicado - Magistrar",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNk42dEpwRlhPdGluSEYxVUw0MXhFeDdUNXlnTF9RWGdFWGdXdkNua2doT21vNmV2X25BZVRUbm1sOHV5dDdTUmhNSExtYUVyWV90LTRjRVpaX0J5cW52SHZpWXlZS3BPaVFUd0NzMDJBVnVTUmV4ek0xSUhRVzJ2T3I3ZzZ5M0gxOV8zeUdOSmYxaGVuQXc?oc=5",
+      "source": "Magistrar",
+      "contest": "AFRFB",
+      "published_at": "2026-12-07T11:38:57+00:00",
       "official": false
     },
     {
@@ -286,6 +320,14 @@
       "title": "Concurso Receita Federal: extrato do contrato publicado - Magistrar",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5aZFhoNjMxVldjYV9wdWpCcmFPcmYxT1pwTzJxelZQNExSU2RRQnJsOXQ3aTgzUDRqLUR4eVhuN0tJUGV3ZVRoR0hSeTVrLUNRMmVONkZsOFdVTU5tYlVMY0JsRWs3Mnl6SXJUQ0Rn?oc=5",
       "source": "Magistrar",
+      "contest": "AFRFB",
+      "published_at": "2026-12-07T08:00:00+00:00",
+      "official": false
+    },
+    {
+      "title": "Concurso Receita Federal 2027: FGV é escolhida como banca para 146 vagas; veja como estudar - Proximos Concursos",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQVl6eU1OaWR6WWhZNXA3ejlRcURsbU5CdGdxY1BaTHMzR2l3MFozNjdFaTZYelBmNEhfdEdGbGpqOXhIVzZEQ0M3RS1XRTVIRnpwcVlqc1NwTGxJcWtIYUdsVVJIbnREUTBsTnRCdkJpQUdnT0Jpd0lXN0FIcno0bkFsTWFFYzBiWXhLUGpMVWctbldILXVhd0M2WnBDQVpJNVUxNG5UUUJhRjVIZmdmSm02eTFwcWFRYVhETEJMelE0QQ?oc=5",
+      "source": "Proximos Concursos",
       "contest": "AFRFB",
       "published_at": "2026-12-07T08:00:00+00:00",
       "official": false
@@ -432,14 +474,6 @@
       "source": "Estratégia Concursos",
       "contest": "ISS Sorocaba",
       "published_at": "2026-12-04T14:50:00+00:00",
-      "official": false
-    },
-    {
-      "title": "Concursos Fiscais 2026: salários acima dos R$ 30 mil! - Estratégia Concursos",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ESmtwR1Vtb0k3azB4UllLQ1JTS2MzZVY3VjRDSDhZUGZqeTQxV05CaFR3YWVLNU1oaUtuRXpfTGpXS0lZb2JUSXVXSC1qZjJwQ0NmWkhQVVNWMUs2WElvckZEWHVQakZ1VUHSAW9BVV95cUxQWmsxbnRTNGdUOUVwOG5BV1Uyb3NOdGV1VmxiZ0JmMGhGdXJtdGJILTFwdzAzVHluRzdzOGlxc0gwMVlzQWtwUzBzUzBJU3FKYkJtYVJoRGNPYkhYYXZDWkhGemlEc29CTGl5Y2FKZFU?oc=5",
-      "source": "Estratégia Concursos",
-      "contest": "ISS Itajaí",
-      "published_at": "2026-12-04T14:49:00+00:00",
       "official": false
     },
     {
@@ -614,7 +648,7 @@
       "title": "Concurso Receita Federal: FGV confirma edital ainda em dezembro - Degrau Cultural",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQS3lnaE1acFZkeTUwRi1ndjVMTUJYekhhdXhEYkNsT29lM0hpVDVrUkx4LV9QWHFuSUp0NFNZZ3RFbU1uUjQxRDQyR3BJV1VabjhIM1BFT05SbDdzMVdtbTNwODlIWU41ZEpqLU93eDlWcGw0NVdGbTJVbC1sTDd0c1Ytbmo1VUdhRGw0Ukg3WXhWeWVDZlhDWkNaUHRuU3oteVE?oc=5",
       "source": "Degrau Cultural",
-      "contest": "RFB",
+      "contest": "AFRFB",
       "published_at": "2026-12-03T19:34:32+00:00",
       "official": false
     },
@@ -766,7 +800,7 @@
       "title": "Concursos 2027: veja as vagas previstas em todo o Brasil - Qconcursos Folha Dirigida",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5sLWt4Rm5nRUF3TTRNUkNqcUgyZ01aX3NRdEVFa2tCX2hob1dVclp3d3JRYU8xMjBaY3h6SzBOOVREV3lmX1U2ZldpM0ItTDBCdU5QdkxyUTU?oc=5",
       "source": "Qconcursos Folha Dirigida",
-      "contest": "AFRFB",
+      "contest": "RFB",
       "published_at": "2026-12-02T15:56:00+00:00",
       "official": false
     },
@@ -891,14 +925,6 @@
       "official": false
     },
     {
-      "title": "Concurso Receita Federal: conteúdo de Auditor é retificado! - Blog Gran Cursos Online",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWGVXeXdIZ01tRnpjRWk2LV9nMVNNUUJyTmRSNFBVWmRuWVhXeDRkVWdkZWU3d3k5YTQ3a040MkNON1I0anEyWHoyQXlFWEhjRTh4VWUydHAtR0NfQ0Q5Qlg5RTRqWnBUMnRTQUNkWFU1S21DdENEQXRtQzBzYl9sM0ZuYjhpYk9wenpjR2d1S2FXQVdUcGxvaUJaZw?oc=5",
-      "source": "Blog Gran Cursos Online",
-      "contest": "AFRFB",
-      "published_at": "2026-12-01T11:48:38+00:00",
-      "official": false
-    },
-    {
       "title": "Concursos 2026: 36 editais previstos para dezembro - Estratégia Concursos",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNWxkSy1JbG95SjA5Q3U3Q1N2b2Rva2s5MS0zS2FNenJ0UjBvM1Q4eVhDS2hZeXRzUDVXZnpZRDk3N0ktMGk4ajdqSTdCbENwUmNYWk05RzFoaDAwSGxPSDY0M0VNZVZ5OU9yaEtib1VjeFA5RFBxVGFrNkE1VVZnMnhQSmRNOEdCNnNTOVhOc9IBjwFBVV95cUxPNWxkSy1JbG95SjA5Q3U3Q1N2b2Rva2s5MS0zS2FNenJ0UjBvM1Q4eVhDS2hZeXRzUDVXZnpZRDk3N0ktMGk4ajdqSTdCbENwUmNYWk05RzFoaDAwSGxPSDY0M0VNZVZ5OU9yaEtib1VjeFA5RFBxVGFrNkE1VVZnMnhQSmRNOEdCNnNTOVhOcw?oc=5",
       "source": "Estratégia Concursos",
@@ -907,19 +933,27 @@
       "official": false
     },
     {
-      "title": "Concursos 2026: 36 editais previstos para dezembro - Estratégia Concursos",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUzlveGtFQ0pIbXB2OTJ0Zm9RamdVbjdGNUFkc0dzRk5mSXNoLTFzbHFLcEJNTkc3WEItU1l0UnFSbDJ0NUdmODJLeDN1OWwyRmNIeGpvQXFyc1l5dlRzcFJJNHZrdUUxd0VxTTVnSUpDQjhhNVlyWFR5MDQwZUxqOVl5YThUSldXa3fSAY8BQVVfeXFMTzVsZEstSWxveUowOUN1N0NTdm9kb2trOTEtM0thTXpydFIwbzNUOHlYQ0toWXl0c1A1V2Z6WUQ5NzdJLTBpOGo3akk3QmxDcFJjWFpNOUcxaGgwMEhsT0g2NDNFTWVWeTlPcmhLYm9VY3hQOURQcVRhazZBNVVWZzJ4UEpkTThHQjZzUzlYTnM?oc=5",
-      "source": "Estratégia Concursos",
-      "contest": "ISS Blumenau",
-      "published_at": "2026-12-01T10:35:04+00:00",
-      "official": false
-    },
-    {
       "title": "Concursos previstos em dezembro reúnem 32 mil vagas; veja editais - Qconcursos Folha Dirigida",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5YNHdwSkl6bmhpNVZEcEpieDlvUEJ2dW1OTjR2TFBnM0loQ3FnRV9tOHdCSkkwOEZJOTNqbjNUU3BKcGc3dUhVN3FGMFJXMmF3aFVPTGc2WEdNbHZJS2gxM2hTeWxEbDdiaDJseE9CXzNPdw?oc=5",
       "source": "Qconcursos Folha Dirigida",
       "contest": "AFRFB",
       "published_at": "2026-12-01T10:30:00+00:00",
+      "official": false
+    },
+    {
+      "title": "Concurso Receita Federal: conteúdo de Auditor é retificado! - Blog Gran Cursos Online",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWGVXeXdIZ01tRnpjRWk2LV9nMVNNUUJyTmRSNFBVWmRuWVhXeDRkVWdkZWU3d3k5YTQ3a040MkNON1I0anEyWHoyQXlFWEhjRTh4VWUydHAtR0NfQ0Q5Qlg5RTRqWnBUMnRTQUNkWFU1S21DdENEQXRtQzBzYl9sM0ZuYjhpYk9wenpjR2d1S2FXQVdUcGxvaUJaZw?oc=5",
+      "source": "Blog Gran Cursos Online",
+      "contest": "AFRFB",
+      "published_at": "2026-12-01T08:00:00+00:00",
+      "official": false
+    },
+    {
+      "title": "Concursos 2026: 36 editais previstos para dezembro - Estratégia Concursos",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUzlveGtFQ0pIbXB2OTJ0Zm9RamdVbjdGNUFkc0dzRk5mSXNoLTFzbHFLcEJNTkc3WEItU1l0UnFSbDJ0NUdmODJLeDN1OWwyRmNIeGpvQXFyc1l5dlRzcFJJNHZrdUUxd0VxTTVnSUpDQjhhNVlyWFR5MDQwZUxqOVl5YThUSldXa3fSAY8BQVVfeXFMTzVsZEstSWxveUowOUN1N0NTdm9kb2trOTEtM0thTXpydFIwbzNUOHlYQ0toWXl0c1A1V2Z6WUQ5NzdJLTBpOGo3akk3QmxDcFJjWFpNOUcxaGgwMEhsT0g2NDNFTWVWeTlPcmhLYm9VY3hQOURQcVRhazZBNVVWZzJ4UEpkTThHQjZzUzlYTnM?oc=5",
+      "source": "Estratégia Concursos",
+      "contest": "ISS Blumenau",
+      "published_at": "2026-12-01T08:00:00+00:00",
       "official": false
     },
     {
@@ -1315,6 +1349,14 @@
       "official": false
     },
     {
+      "title": "Concurso Sefaz BA: Cegranrio é a banca; edital em novembro! - Estratégia Concursos",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE82ZldkbWlnV1ZjcjB1T2NKVHdXLVVoWjMtYVRkSWZnZGUyblZxOVlxMG0zVGFPZGZuWFFSNHJQYkRFSzR0QnlHMGJHQ1B2SEx3MHQ4eDREMWZVNXVYUllFSGRSR3ZUMElNMHc?oc=5",
+      "source": "Estratégia Concursos",
+      "contest": "SEFAZ-BA",
+      "published_at": "2026-11-28T08:00:00+00:00",
+      "official": false
+    },
+    {
       "title": "Concurso Receita Federal: FGV é a banca; edital iminente! - Estratégia Concursos",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5Qd1dQT1VRdDZzWWNYUnRpSHIxYnNHNWk3QWNLZC1udTBiM0Z3V2lyNW16eW9qcGMtUjFlYThpckNfanF5NHVFSTc2NFE0Q3BpS2hlTVpZQUR5b3JJUGhCcmUtclBGUzFzQUJLQjdmM0FPT2vSAa8BQVVfeXFMT0NYSlRpNy00M2hwMk5ocHc4dWNOaXg2MEN2eTdwd1pFUVRPS0VnaTVjbElha3RQei1YUl9jLV9EcGx2aE1YVU85Y191dWJNWGpvVTRwdGFBbG1ybEhTbTBWaERnTDdqVzZ5dUMtUWpQNmRlRTBNZ0xnTVhfazA0MWVRZzFqWG1RV25TSnpXWVg5NzZ3WVNPdnN3ZWlfZ0pWNUp0eEVYSTRNbkdyeGwxdw?oc=5",
       "source": "Estratégia Concursos",
@@ -1483,14 +1525,6 @@
       "official": false
     },
     {
-      "title": "Concursos 2026: mais de 147,7 mil vagas em editais previstos - Blog Gran Cursos Online",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9UNEx0N3JKYWZCbnhEWmRwWFRtVzY3SnhKV0hVcmJJdTVJVnFOV0g2QkxpN1d6UDVFZTZSYmtfX3VZZU45aXFsMWVPNVoxUFZ2dmtWOXRGV1VnR25sQklIcGh3?oc=5",
-      "source": "Blog Gran Cursos Online",
-      "contest": "SEFAZ-TO",
-      "published_at": "2026-11-27T08:00:00+00:00",
-      "official": false
-    },
-    {
       "title": "COMUNICADO - [RETIFICADO] Receita Federal divulga versões provisórias dos conteúdos programáticos do concurso público - Governo Federal",
       "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNZG1udEFodjBmMTM5eXlrR2FGVEV6UjBqSThhTU5FNEE3WDBHcGExY1dtT3gwemxmN19FVmFQc2RLUjNpS25uMllTcXp1OEVqak9jYlRTd051N1JwUU4ydjF5OEU2VFgwbjE1Q29fTlYyaVNidG00QlZaZjZmX0NodzNpWkJRN0NKNUN2S2ZORG5keUV5SWl2ZTQyZ1Z2ZTIxV2UwbnFheW5CNHd4cG9rRG10VHFSM3JiaHVYa2tXUU1CVUVvZW9ZLXhWVE0yMDZPY1ppSUNMeUFQSERhQzliQ2JsMW8xYUM0TFNKc3JIVzZnbFRRN0E3N3JjVnNVRjdvV091UA?oc=5",
       "source": "Governo Federal",
@@ -1555,14 +1589,6 @@
       "official": false
     },
     {
-      "title": "Receita Federal terá concurso com 146 vagas para auditor e analista; edital é previsto para janeiro de 2027 - BPMoney",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbW5rdXE2bW5obFloZWlNS1AtSU1TMTRVSFhMV2cwTVE1c0FfZER5VnA3OFo2TEV6eDNBdDZoMUw2NU1IU0RsT2RfRlA3Nllkd05IVXhvRi1lZld0cjBXcF9TMS1SUnhTdVV5NGp4bkdxMU1EUmVtcVd4M21yRU5aUHMzZ0xRTkY1X0gyRUFZUnU?oc=5",
-      "source": "BPMoney",
-      "contest": "AFRFB",
-      "published_at": "2026-11-25T18:51:10+00:00",
-      "official": false
-    },
-    {
       "title": "Concurso Receita Federal banca definida: FGV é a escolhida - Nova Concursos",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTmE0b2k1bFRPblpZQjFlby0xdTgxdmt0eTBwX0dOSDlOX3lGclpZV1hVU01yQ3M1dEhhcDVRczdwUm9hYkgtWnF6WDI3dTFKemxlbTI2VVBnYWJwcHJlS0JxNDhwOUFPNlQ3WFRtVThMTXdCaXlqdElWZkdEZEl6Q3RfTWlPZDJPRW9vZjVLQXNLRFVGdXJWeA?oc=5",
       "source": "Nova Concursos",
@@ -1603,14 +1629,6 @@
       "official": false
     },
     {
-      "title": "Concurso Receita Federal: o que esperar da FGV como banca - Qconcursos Folha Dirigida",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE51MU55dmlodTNUWjZ4NFlUSjJlSzJKclBHdGw2d1hQeXBlLWkzbTd1ZEZ3US1qSC1pb0lJdWJWZ1JWSmZPSkwzaUlTdTZ0V09obHlmUEVlWHVfNGNFczJWR1R2UnF5THZSRVoydFdrSjlnaEFDVjh3T1dORkZaQQ?oc=5",
-      "source": "Qconcursos Folha Dirigida",
-      "contest": "AFRFB",
-      "published_at": "2026-11-25T12:56:40+00:00",
-      "official": false
-    },
-    {
       "title": "Receita Federal homologa FGV por R$ 4,62 milhões no concurso de 146 vagas - Espaço do Povo",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBwR1o1dzd0dEtUTUJab1ZYalY5eU9ZdV82UURjeVVNTkx1TWJwME5ieXZGLWE3NTZ0TEJpZXhkVndCWHhEUkFPV3FSQm9ZQUF2dWtyTktMNzFEQ0RzTzdHNnBVSUw3MDNuOHZQM2dFZGF3dk5xd0E?oc=5",
       "source": "Espaço do Povo",
@@ -1635,6 +1653,22 @@
       "official": false
     },
     {
+      "title": "Receita Federal terá concurso com 146 vagas para auditor e analista; edital é previsto para janeiro de 2027 - BPMoney",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbW5rdXE2bW5obFloZWlNS1AtSU1TMTRVSFhMV2cwTVE1c0FfZER5VnA3OFo2TEV6eDNBdDZoMUw2NU1IU0RsT2RfRlA3Nllkd05IVXhvRi1lZld0cjBXcF9TMS1SUnhTdVV5NGp4bkdxMU1EUmVtcVd4M21yRU5aUHMzZ0xRTkY1X0gyRUFZUnU?oc=5",
+      "source": "BPMoney",
+      "contest": "AFRFB",
+      "published_at": "2026-11-25T08:00:00+00:00",
+      "official": false
+    },
+    {
+      "title": "Concurso Receita Federal: o que esperar da FGV como banca - Qconcursos Folha Dirigida",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE51MU55dmlodTNUWjZ4NFlUSjJlSzJKclBHdGw2d1hQeXBlLWkzbTd1ZEZ3US1qSC1pb0lJdWJWZ1JWSmZPSkwzaUlTdTZ0V09obHlmUEVlWHVfNGNFczJWR1R2UnF5THZSRVoydFdrSjlnaEFDVjh3T1dORkZaQQ?oc=5",
+      "source": "Qconcursos Folha Dirigida",
+      "contest": "AFRFB",
+      "published_at": "2026-11-25T08:00:00+00:00",
+      "official": false
+    },
+    {
       "title": "Concurso Receita Federal 2026: veja como serão as etapas! - Blog Gran Cursos Online",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE53YlQ5MlJyVWhzaGZIcC16MXZFOFBMLUhmNUFPWUF5S0JlQ2UzUGZGQ3BEOHhveWZVb3gwR1JpdDZIcDB3V0NDUi11M2djaFpJblZPQkludlpOWG1XdFNyYV82Q3pXcXhyV3l6c0o3U21QU3l4OHNMMTNnbkU1bk0?oc=5",
       "source": "Blog Gran Cursos Online",
@@ -1654,7 +1688,7 @@
       "title": "Receita Federal planeja concurso em duas etapas, com provas nacionais e curso presencial em São Paulo - Termômetro da Política",
       "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPSVd2TE9vQjkwOEwzNTVzSkk4c1pJbWZ2MFRmOHJhTFBWME85T21IbDF1bHI3anByVjZSa1ZwM0k4MmNyMm9HRXpZOF84VC1JaVNMVjNXejRoTU1LSllXT1dIdnV1N3RaVnhiM2V1QkZTTzcwTVZkOUt6YlAyQXVVT2JGc1ZCdmwwUzlYczZnczdVaTRvTW5rSFJXamtwWW5idkFOLUZvUThHeFp4R3pFTWUtZVVoRUNhREVXZExnWlg0emFDcE9lY3JWcDlObG9DMko2UmpiOUlucUNCNnllNzZXYUlPbExwbXJnM1BIeDJ0ajlNRV8xc3Bn?oc=5",
       "source": "Termômetro da Política",
-      "contest": "AFRFB",
+      "contest": "RFB",
       "published_at": "2026-11-25T08:00:00+00:00",
       "official": false
     },
@@ -1774,7 +1808,7 @@
       "title": "Receita Federal define FGV para concurso com 146 vagas - Terra",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdTdkWmc5Qm4xMndxX3VxVzZsRlZveldZWFdLX3YzX0c1Sk5Gbm1EdGphZVdNeldtWEI5YWhBc2JEcU5fcUU3MDVrLVZ5SjJnWTZiV3ZUSDNSOEpXU2h0cklaQW1yRXk5cjhBYzJtZkZVMXlJanpNaF8xVVdweWRfd2plZ0Jka0NwSFRGOUJSTkl3QmdQc1VpOXV5WFhYVGpTQTN2SW5GQ1ctcDVaZG5kWE1OUEpFQnlQaGhFdUhqeERwa3RhS1lLLWstcUJZSEk?oc=5",
       "source": "Terra",
-      "contest": "AFRFB",
+      "contest": "RFB",
       "published_at": "2026-11-24T08:00:00+00:00",
       "official": false
     },
@@ -1814,14 +1848,6 @@
       "title": "Concurso Receita Federal: Urgente! Definida banca para 146 vagas de auditores e analistas - JC Concursos",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPcU4zV2ZWNFY0SFc5MExvc3VJelNWTHY4TlNkaFVGZlFCRGx5RGV4SXE0aE80QzREYnNPOVV6d296VWdKMkZLNk1hc09ZTktrNDN5M2Y5SzFNX1RUMVdWSFFMT1JDZjlnU2hwajdhYWNkWHM5RWFIeks1YlJ3amJJRGI5cmNVaW15b0daQ0l6THBreUN4TkphZ2xMaGZGa1JzVDAtVHlOSUI3NkNvMnc0VXRUaWFfcFBuWmlFSHliV1FVUmdHcTF5SDVmZGQ1ajJKUmV1QUNB0gHbAUFVX3lxTFBhcFk4d1d5N2NWX25OSGF4d19Vbkdva0VHODhtVFlSZ3UwVjNMTmdSdWtubnk2MXFodktXTE9oZm1pQmVDU0E0TTdZcFdqSGZ3bTNjenU3aEFJZ2cxU0t4LWh4MEd3amdmMnZLVk5PR282Z3Brc1NTd1J5Z3ZUTEtmNm85eTFpR1RGS3F2Wm1yZ05saHprUWxYUmNqV1IwSk1lc1BXTjhDSHg1MzJUZG9BdHVmdmVfUFhEQXZyZEVnQXA1enNpejdJSV8ybC1JVGN5eXBFemg5Y3RCWQ?oc=5",
       "source": "JC Concursos",
-      "contest": "AFRFB",
-      "published_at": "2026-11-23T08:00:00+00:00",
-      "official": false
-    },
-    {
-      "title": "Concurso Receita Federal 2027: FGV é escolhida como banca para 146 vagas; veja como estudar - Proximos Concursos",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQVl6eU1OaWR6WWhZNXA3ejlRcURsbU5CdGdxY1BaTHMzR2l3MFozNjdFaTZYelBmNEhfdEdGbGpqOXhIVzZEQ0M3RS1XRTVIRnpwcVlqc1NwTGxJcWtIYUdsVVJIbnREUTBsTnRCdkJpQUdnT0Jpd0lXN0FIcno0bkFsTWFFYzBiWXhLUGpMVWctbldILXVhd0M2WnBDQVpJNVUxNG5UUUJhRjVIZmdmSm02eTFwcWFRYVhETEJMelE0QQ?oc=5",
-      "source": "Proximos Concursos",
       "contest": "AFRFB",
       "published_at": "2026-11-23T08:00:00+00:00",
       "official": false
@@ -1886,7 +1912,7 @@
       "title": "Concurso Receita Federal 2026: veja as últimas atualizações - Qconcursos Folha Dirigida",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBNMnZ3NTVHOW1nSEs5YUUxVldubXFzanMteVA5Y1pOZWJndzBBUEMtaDF1c214R3NwSnVLTEJhUUtLcDVyWDdIa2hIeUZXUWxNSm5jQVdfdGtOV2w5dTh1NEZsZkZwQQ?oc=5",
       "source": "Qconcursos Folha Dirigida",
-      "contest": "AFRFB",
+      "contest": "RFB",
       "published_at": "2026-11-18T08:00:00+00:00",
       "official": false
     },
@@ -2126,7 +2152,7 @@
       "title": "Concurso Receita Federal 2026: órgão forma duas comissões - Estratégia Concursos",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQR0ZvRndrQVl6N3BhQmxLcjlaVGtyMWxGQ3h1NVlsX0RoRERJYlRvTV9MT0c4R29wZjI1WHFGMGtwMVR1TVZ0MTA1RTdrcXV1cHpYcldKX0hVeElzRmJ2OWkybXVvRFhUTzFpay1KZ2VSenBRRWxMM0Y0eHpkUldDU0VUZnMzMVHSAYwBQVVfeXFMTUdqbXlQY0ZoYXphTU5sVTF1UzFSNTF1aDZKcW9KQ3EyeWNmNnhpOF85dUtqdGZ2Rmk3dWJVYl9jX3RWRGtrZlYzRkRvb1RGWjRNb0MyT05VcURZbXZ5XzlnRlQ5SXBEWm9sbElQUUJ0SkhVR1ZfU1JHeHZQdG5QSzJBV3M1UDdINWNhM2g?oc=5",
       "source": "Estratégia Concursos",
-      "contest": "AFRFB",
+      "contest": "RFB",
       "published_at": "2026-11-09T08:00:00+00:00",
       "official": false
     },
@@ -2614,7 +2640,7 @@
       "title": "Concurso público: 18 editais previstos para outubro; até R$ 33,8 mil! - Direção Concursos",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSjhneWhpT085TGZjeHdST0FiWXlBeU9TYUwwRERUNEZXbzdOMkdpbU9XeFZJbjQ0T3RTRUVmZjFGQVE1WjV0VUVKQWo2T0k3ZXB4cDR3NkhJYzdXcF9PenlUWlBwelZqTG9yYmMwTF9SdVZUbXc0cEdZdHBYMF9KV29YMThua05IeklSSg?oc=5",
       "source": "Direção Concursos",
-      "contest": "SEFAZ-RS",
+      "contest": "SEFAZ-DF",
       "published_at": "2026-10-05T07:00:00+00:00",
       "official": false
     },
@@ -3422,7 +3448,7 @@
       "title": "Concurso Receita Federal: banca prevista para outubro! - Blog Gran Cursos Online",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPR1hLMmtzQXhHNUhmTDFHSkU3OUpYNl9lUmo3UDBwWUxkTmM2dXQwcTk5Tmx5d0Q0RDVZNG55NG1kamlHaWE1T1NYTzVSR3E0aU84aEtGcDBlczlzRWswRldXeVpHa05LdkFSbDN3dXpiSi1ZbEF1dUdLb2pmYl91NmdjMmVrRnI4cE4xVG85U1pVME1M?oc=5",
       "source": "Blog Gran Cursos Online",
-      "contest": "AFRFB",
+      "contest": "RFB",
       "published_at": "2026-09-09T07:00:00+00:00",
       "official": false
     },
@@ -5904,6 +5930,14 @@
       "source": "Qconcursos Folha Dirigida",
       "contest": "AFRFB",
       "published_at": "2025-06-04T07:00:00+00:00",
+      "official": false
+    },
+    {
+      "title": "Concursos 2026: mais de 149,5 mil vagas em editais previstos - Blog Gran Cursos Online",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9UNEx0N3JKYWZCbnhEWmRwWFRtVzY3SnhKV0hVcmJJdTVJVnFOV0g2QkxpN1d6UDVFZTZSYmtfX3VZZU45aXFsMWVPNVoxUFZ2dmtWOXRGV1VnR25sQklIcGh3?oc=5",
+      "source": "Blog Gran Cursos Online",
+      "contest": "SEFAZ-TO",
+      "published_at": "2025-05-28T13:09:42+00:00",
       "official": false
     },
     {
