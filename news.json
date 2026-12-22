@@ -1,7 +1,111 @@
 {
-  "updated_at": "2026-12-22T15:54:36.764200+00:00",
+  "updated_at": "2026-12-22T21:29:27.375419+00:00",
   "errors": [],
   "items": [
+    {
+      "title": "Receita Federal abre inscrições para concurso com 146 vagas e salários de até R$ 22,9 mil; veja as vagas - GZH",
+      "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOejl0dGRuYVRvd0ZjMS1oblFBRFRRb09PV1ZjSlk3eFhTbUNoY0xuX2lKTVRUa3hSNGpuMm0yMzFyMm5IQUJzdjVaMkFNTFc1aDYzXzBFTngxeEplUFVSaDBKanhZZ3JVRGtrY2NZdmcyaF9rNkh1dnVWcVktX1h3bExacXdLS0RwaXQySjBDelRGVmpsZ1dCZmYwbm5NeW9SYWR1MkdFdER2d3hTeFk0NkNrb0ZxVXNobUN6U1dXSVJ2aE5MQjRXVHVGUWxsR0dHbjVxbkMxWWczbG9FTEhNdzlWenpCLVprRjgzNWY4V3gzQ3JoRzRKcHF6aDV5dml0eE5tMFhleHF5ZDhFN0lUWVdfUlhULW5YNHlMYV83Zm02eGlZSmVnTU9QNjg?oc=5",
+      "source": "GZH",
+      "contest": "AFRFB",
+      "published_at": "2026-12-22T20:53:08+00:00",
+      "official": false
+    },
+    {
+      "title": "Receita Federal abre concurso com 146 vagas e salários de até R$ 22,9 mil; Goiânia terá provas - Jornal O+Positivo -",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWVBzNEY2N1BTN0hfTHpGd3hGbVRHSThLblFMYTY3andZWTZzbzkwVERXWXRrbTBfdWVDc3V2dG4yd2FqVDhnTjlXSU9oOWRsS0dQMnJGV2Q1VnQ5TWZuN2FPVDdCVzBLSEw0Q3VqWEp3UmFvcFlkV1l1eU1QbFRZVk9vWGZ4eFZVYy1fMDdOVVJLc1lZMUFwQkRSQXhvOEFaQ3ZOWXBxLXJRZFhqV0c0ck5lWG1TbnhpS3QxdXJRMzhBS0E?oc=5",
+      "source": "Jornal O+Positivo -",
+      "contest": "AFRFB",
+      "published_at": "2026-12-22T20:06:22+00:00",
+      "official": false
+    },
+    {
+      "title": "Receita Federal abre concurso com salário de até R$ 22,9 mil - Folha de Alphaville",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNWh5YS0tNEVsZ1NoN3RycWlONGdLZlQ5TTdvUHYwbms1M0pfN2toNlBXRDlXbVA5S3RIclJObmg0VWttX1d3eXRzbTJnNWR3bjNXd085WjZyemp3Qm1VZGtzVnVYMVNMWXBoQmduX3BhNTdPODdvRVVtUV85VWk3SXB2U01XWWFSekIxU3JOMlVHNzdKRzBsWjg2V3RjQzRyMXNzLVg3RjRnWjg?oc=5",
+      "source": "Folha de Alphaville",
+      "contest": "AFRFB",
+      "published_at": "2026-12-22T20:00:00+00:00",
+      "official": false
+    },
+    {
+      "title": "Receita Federal abre concurso com mais de 140 vagas - CPAD News",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNam5Ub1ZBVWJrczhOZ1Y1WGJKMDFXd0tjLV9QeEtIOGdtanhYUFFSbzVnXzZOMlp1WlpzbkNTdUdKYkpROVlibDRjQUpFaXdxelFlamVEWVphWXBjdjMwMDNueUgzczNobmt3WmNybFd1X1BnSjdudjNJWnpRbGFPdG5Tcmd5Z0XSAY8BQVVfeXFMT2hEcnF5RURaS2x0djZ4WTFWU01CQzJRMVBCYzNFXy14akszSVRUdEtDTnI2ZmVGY3JjMU9fVldwMVlJVmluRmFuN1g2ekM2V2lNNVZsS2lXLWQ3a0c2eTlpTV85UlpoY05wQnZCN2lfamQ0RnpteWc3SjlndXJVbkVoX1JFWWx2cEk0NkhqSWc?oc=5",
+      "source": "CPAD News",
+      "contest": "AFRFB",
+      "published_at": "2026-12-22T19:43:37+00:00",
+      "official": false
+    },
+    {
+      "title": "Receita Federal abre concurso com salários de até R$ 22,9 mil; saiba como conseguir isenção da taxa de inscrição - www.abcmais.com",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTVJwYkxzV3FBMi11YklHdDRDWFlEVV80Yi10TDdyeXVmMXM0YkRJMFN6a3MxcGtMdFJERWFxLXc5U3lIUzE1aU1HMFczbl9QMkk0VEdhZ19pSm1WSDlXbWN3dHN3X2NvME5fTkRHLXdnZTdxb1JFUmRKY0ZwVXBZQXNtQVZCdGY0cjBTcUxEVlVxRmJ4Y25OazM0NG1ab2ZaQ0ZKU2pIbEdoRlBQclptNmJHX09KYUptN1VkOUlSMHkwaTg5cnRwSTIzcG9YcWVfZnA4VFh3?oc=5",
+      "source": "www.abcmais.com",
+      "contest": "AFRFB",
+      "published_at": "2026-12-22T19:35:47+00:00",
+      "official": false
+    },
+    {
+      "title": "Receita Federal abre 146 vagas com salário de até R$ 22,9 mil - Portal TN Sul",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZUVYTkpXc3FnSjZ0S1VNYnNBUko4c0tmc3M3aXlNSFd3UWI0ekVoQ0VrZ1hxcU9sbENNd0VnblFTR1pfMlF3SEpPOXhhRUE0UGkxQ1g2M0NacXdDb0pCemxlTnllbm5GeFFSaXVXYy0ya3RzblVBdjNjS3hOem9fZ0YxWXlISDhvcFdsTWZPdjk5TW8?oc=5",
+      "source": "Portal TN Sul",
+      "contest": "AFRFB",
+      "published_at": "2026-12-22T19:13:28+00:00",
+      "official": false
+    },
+    {
+      "title": "Concurso da Receita Federal tem 146 vagas e inscrições abertas até 4 de fevereiro; prova será em Curitiba - Paranashop",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRTJiWk0ycXFMY1JmcEQ4MnVJTmZlODFHUExERkNvTUh2eW9XR0k4UE1razdTRjNZVVlJNFk3QVNJRWdfUHVOdEs1QTluc0VFTDM5RW81a2FteVRmcWhDMmlWaXphUzBBQTI0NGpTaUdNMEFpTlg5ZDBDVGd4dXJwc2s1bDV6UFhqOUdvdm1idGQ4LTdKRm4xc2cwNDRfaFdHUEE?oc=5",
+      "source": "Paranashop",
+      "contest": "AFRFB",
+      "published_at": "2026-12-22T19:04:27+00:00",
+      "official": false
+    },
+    {
+      "title": "Inscrições para concurso da Receita Federal abrem hoje com salários de até R$ 22,9 mil - tribunapopular.com.br",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRkNfZ3pyT21kT3Jkek02ZUcwOU1OUGZ0MDZ0WHBHSlJ5WEdUYW93Y0h1NVBQSFk2TVpWekpWM2xQaXllOVFmUHRrQlllNGxjcktRY3U0UVp6N1dCNC1id2Q4UHA3eHFsV3VjZ3ZsdncyZVFsSlllYjZWSlBZMEZVQXVKMFluaDE1QklmbVhJRThIc2NFZjBSV0hEaDVzNFk2d0d1R3ZpSFhMNzJ1dTNrNjVPN095QQ?oc=5",
+      "source": "tribunapopular.com.br",
+      "contest": "AFRFB",
+      "published_at": "2026-12-22T18:34:12+00:00",
+      "official": false
+    },
+    {
+      "title": "Receita Federal abre inscrições para concurso com 146 vagas e salários de até R$ 22,9 mil; Goiânia terá aplicação de provas - Jornal Opção",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxONDhFV05FN3RiTUcxY2c5V0Z5blZPZmN2MjhaSHZLOWZyVnljZTVGUjJkcmxPcS1hRHRzMEpLcFpkZFFQUTRxWW05U0JVSEU1bUJINHVYOUZadHFkeHRHd2VqeDJfcXRmdkxOWHd6UHBZY1p4cWVwWFZGSkh2RFZHSUFHaF8tSHE2cnVSeExrd0s3SVNZTk85QnlBNUVCYVdGRXFGMTlzY1lmazBCcGZwMHhwaUhLX3RsRWREZDNJOVhORVR0QmxKcjFuaDI2M0tvYl9aUUwtaEplaGs4VGdQeVNiV3RGaUxoYnhzWnpyOVc0RWpnQk9qdHlGRzEybVIzWjBVeFNpQQ?oc=5",
+      "source": "Jornal Opção",
+      "contest": "AFRFB",
+      "published_at": "2026-12-22T16:59:00+00:00",
+      "official": false
+    },
+    {
+      "title": "Receita Federal abre concurso com 146 vagas e salários de até R$ 22,9 mil - Portal O Dia",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQLUtEQXA4NnFXdGFwMDNxVVFzUjRtMmZCLUx3dWZEdFdhX3ZhajFJSTY2bUg0WDh6b0ZpMkJZNzhibEhDM3ZjWWp2aHE2bXZBYlkzYjlwVk1jdjR2U3FnZy1KdjRscjlPVHRkZ2Q0VWR4dnJ0UFNmYW9NYUpGMWR0amRPU2lqR3JPX3BjQl9CbFZrOUF5S2lmR1VpZTAtY2ZSZVoyOVZ2Y1BqN0FvMUE1ejE5WWJ3bGEwdV9EZFZPMGVmeFlBcG5z?oc=5",
+      "source": "Portal O Dia",
+      "contest": "AFRFB",
+      "published_at": "2026-12-22T16:55:20+00:00",
+      "official": false
+    },
+    {
+      "title": "Receita Federal abre concurso com 146 vagas e salários de até R$ 22,9 mil - Diário de Petrópolis",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZFZzbi13M05nMF81ZmJheG5PSjBnOUZLOHlKV0RRNDRDd09EUWNuVmFwZWVUOTZTNWZjWHE4eWYwMnFfdzJNVFBmX241THRRNWVOUXhoM0VMN3V1cjhYdTN5UlVJSXFNWlk5WklZd2EtVFhOU0RpZnBwTzRwZ0FOSVpjSjZxdkdTQXVtMG1pUXprTm0wMjdQNUhsU25kdlNWR2FpenE2UERrcGdSeGcwOW5HSWZUeEI2T05B?oc=5",
+      "source": "Diário de Petrópolis",
+      "contest": "AFRFB",
+      "published_at": "2026-12-22T16:11:23+00:00",
+      "official": false
+    },
+    {
+      "title": "Concursos Nordeste: oportunidades ATUALIZADAS para a região - Estratégia Concursos",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9CSFdxUWdERndVa0E3aE81MEE0WG5RMDM1TWtUVXpkNkYydVYwWW1fZXA3Tzk3LUZkQXFoMkcxaUNlSmNWMHhJYTVPdldwVW91NS1MR1RMODBMdEUwR2xKVWZzZmU3bGRucXRJ0gFwQVVfeXFMTUJ6UGl0Mjh4NWZ3ZU9VYnZpbDZUMTJfN0p3a0dPNlpSU3JiTzVvTlk0WlUzMWdjRG9VdTNFVUhQV0phYTFyMGl1S0dtNUVIU2hHTHFxemhvV3A1MGR6ZnBIdjUyRUlIYzhiT3pfMmVmXw?oc=5",
+      "source": "Estratégia Concursos",
+      "contest": "SEFAZ-BA",
+      "published_at": "2026-12-22T15:59:00+00:00",
+      "official": false
+    },
+    {
+      "title": "E-Books Estratégia: Materiais gratuitos para sua preparação! - Estratégia Concursos",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9RN0dhYUlHVndKMXVOb1ZXT1BBMUo5aXp3R0pndDBIeG9KM2NBYl9WdWxCcUNPOFk3eDlxb3RoQy1KVUpTVm5KV0REMmZPa2xpM2lLUmtDU2tub1lKamZsc0RpSUxYWkNveXg40gFwQVVfeXFMT052MVhzQjFfYkF3V0F5MmxzSnJTM2gxU2g2a3NZX2pKcDQtVW1KTVFsM0ZSeFA2eGhKS0JtRkRmZTlTRXNtU2VKdmZDOTJBN1JVdjZtZ1BjeGw1dmdpN0hhbERtd3FHUXRyWU5GeDBxLQ?oc=5",
+      "source": "Estratégia Concursos",
+      "contest": "SEFAZ-BA",
+      "published_at": "2026-12-22T14:47:00+00:00",
+      "official": false
+    },
     {
       "title": "Concurso Receita Federal: como funciona o curso de formação? - Magistrar",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUjYyeGlqdmNtNExVRmhBd0JDc2t3YlhIX3Q5eHpPYmRub2czNmxwMS05MVc1bEZYbHJYUWFKZlgzOHdOdm9KREJfcnpkSnJ3Rk1SWE1UbVVob1dpWUw3cUJ3eHppbmFrWHZhTWlSdG9LQTZNQUc2RXZkVGlxd185UEg4aUVVSE1Dc29IcWwyblE0eFBGSDNHQ0dYVQ?oc=5",
@@ -75,11 +179,11 @@
       "official": false
     },
     {
-      "title": "Concurso Receita Federal 2027: edital pode sair antes do Natal; 146 vagas e ganhos de até R$ 24,1 mil - Proximos Concursos",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRnJwRVdxOTZxVnhWY05iR3lpNG1ZUWZtZ0Y4Qzlocm5iOUxWMDI3WWd0ZUFkQ2dHQUgwcW1ROFUyZm52VzhmVHItZzdKU0ZLVUJYWVZTejFpUUI0eWxqME5fRVE2QS1fUDMzNTUxNlNIM3VEZnJ4ZTZ1bTFvT0hlVjRhT1ZRWkM3dklDX0JrczFYVHl5RXV3RkkwTTVMOTFpa21OblBHbHo0MXdHdXpzSlo5MkdrQ0s4Wl9yT2MxazlmQkN4dlR2MWdRTDA?oc=5",
-      "source": "Proximos Concursos",
+      "title": "Receita Federal abre concurso com 146 vagas e salários de até R$ 22,9 mil - Folha BV",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUndpaEV5WTBPc283WjJjdHdrQlZPVlNHdnhSblltSGNSLUQ0NDhRYUhsOC1LZm5VQ2F4bG51WjhOODNmUERlbVd3WndkbjYyQnZtalBzaWJXMnJXWFpBVFo4cWJjbVhHdEd2eE04QlludzdCcVFjOWVJcUc3SDdjX2dkV3I0b3VJUDZvWG1ybXhKSFE5T2RIN2RGY1A4emJLYXVJWUZrZHh0QzRldENfbXA4ZlJQN3ZXeVBr?oc=5",
+      "source": "Folha BV",
       "contest": "AFRFB",
-      "published_at": "2026-12-22T06:33:25+00:00",
+      "published_at": "2026-12-22T10:00:00+00:00",
       "official": false
     },
     {
@@ -102,7 +206,7 @@
       "title": "Novo concurso da Receita Federal tem 146 vagas e salário inicial de R$ 22,9 mil - Portal Tempo Novo",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZm03azByM0M2VUtJeXdnWnFXRHItX3NkU290M0UtQk00SGREZ3FtN1lFUWl6d29saW9NQVRZdkhvTkZzTHBCQnprV2pLS2FVdE9XeG0xV090SGRTVnZURUpweXh4OXJJRDZlOWNJbEV6SHpBeWVYbkdYYmU0NVU2QkpIcjBJb2pRdjdxblVNVzI2VFg1YWNpNnpzcU43TWNrUkFwdXY3TQ?oc=5",
       "source": "Portal Tempo Novo",
-      "contest": "AFRFB",
+      "contest": "RFB",
       "published_at": "2026-12-22T01:20:00+00:00",
       "official": false
     },
@@ -150,7 +254,7 @@
       "title": "Receita Federal abre concurso com 146 vagas e salários de até R$ 22,9 mil - JD1 Notícias",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaW51NTJmNGEwZkF0N1RsT05maFRLRGRtZ1lwQ01HYktSQmMxRm5VUWEwTGR4aEhJajZRQW52ZmpYUTZzRy1yeWVVYWFDdWNqYzJCOUZjUUNEMUY0VlZsS0FrNnBWc3MtRE8xaXJpZkdDa0ZpMGFRUVpfWllha0hKUXhJZDkySS1aRHNSTGFfS1pUWUpZek5jUlNENXV2SHhQeDlCTmg2aWFwN2hMWTlvbmxzZEw3YjhRbTR1V1Niaw?oc=5",
       "source": "JD1 Notícias",
-      "contest": "AFRFB",
+      "contest": "RFB",
       "published_at": "2026-12-21T20:23:00+00:00",
       "official": false
     },
@@ -278,7 +382,7 @@
       "title": "Concurso da Receita Federal abre inscrições hoje com ganhos de até R$ 24 mil; saiba como participar - VEJA",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZWpuSl9RWWxrUGw3QXVYcV8zZWZnNkZhUEFMbGdVdjFDbTRodHktY2w4TzJNRGRuR0dzajhuLTZwZUk4ekFjaG5HN3hkaDlMYnJEdlIzNWFTcl93U1Ywd2Nka1dhQkNoNTl4SF83bmUyQmRrY1Vyb1VxeWk3aDVST2w2YlQ4d1JNVGdkNEphVUREMFk3MzlDVGtOSlp0ck9FTXAtWGdCVnlsTC1ic2kzTEw2RjR5Um1teDRlRzB5WXRDMWI4c29CNXJ5MA?oc=5",
       "source": "VEJA",
-      "contest": "AFRFB",
+      "contest": "RFB",
       "published_at": "2026-12-21T16:59:13+00:00",
       "official": false
     },
@@ -651,7 +755,7 @@
       "official": false
     },
     {
-      "title": "Concurso da Receita Federal abre inscrições para 146 vagas e até R$ 22,9 mil - JC Concursos",
+      "title": "Concurso da Receita Federal: inscrições abertas para 146 vagas - JC Concursos",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQkkwblJBY1lBQmp5bUFqejdCQnl6aDlIWGdZeERHNDNTRTE2LTN2d3RLZTIzenlrS2JnMVJFUnZvWEd2dmlDNG9aMU5qc3J1SjQ4bEFHNnI5djd2SmZpVjRvcHJtQ25vc3RXc2JOM29DaUpLLWdPY2VXelZlX1NZY3BJOUNhYmRMdWQ3dkVjVUZKSnBLNWszRWh2Z2Z5SWcySWZtaXpfRmh2Sk40VGYwVTZwdXdMN2RIaFhR0gHAAUFVX3lxTE1XQW9ScTNFbXp3ajNKRTdLQ3M1YkNYLS1OYXR2a0lGV2pQOV9XRGoyaDB5eHpGTGI5VVJsTTM5bm5WaUpjUm44c2F0cndlMVFTd19sSXRsVFRjekRoQm1mOXoyOTJ3bHhyYklfY3NucEZ2QjRqczV4dDdyYm1KYVhIVjk1dk05c2poS3F4ZXNrN2tfeHhSVlBvR0hmdEZIdWpRY3d0V3VNak9sd05UVE03WXd6Q192a1RzV0x4dUZSWA?oc=5",
       "source": "JC Concursos",
       "contest": "AFRFB",
@@ -795,14 +899,6 @@
       "official": false
     },
     {
-      "title": "Concursos Nordeste: oportunidades ATUALIZADAS para a região - Estratégia Concursos",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9CSFdxUWdERndVa0E3aE81MEE0WG5RMDM1TWtUVXpkNkYydVYwWW1fZXA3Tzk3LUZkQXFoMkcxaUNlSmNWMHhJYTVPdldwVW91NS1MR1RMODBMdEUwR2xKVWZzZmU3bGRucXRJ0gFwQVVfeXFMTUJ6UGl0Mjh4NWZ3ZU9VYnZpbDZUMTJfN0p3a0dPNlpSU3JiTzVvTlk0WlUzMWdjRG9VdTNFVUhQV0phYTFyMGl1S0dtNUVIU2hHTHFxemhvV3A1MGR6ZnBIdjUyRUlIYzhiT3pfMmVmXw?oc=5",
-      "source": "Estratégia Concursos",
-      "contest": "SEFAZ-BA",
-      "published_at": "2026-12-21T09:23:00+00:00",
-      "official": false
-    },
-    {
       "title": "Receita Federal abre hoje inscrições para concurso com salários de até R$ 22,9 mil - Portal Clube News",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZWE1a0JFRTZ1WHZub2pZQ0NWOVNUTWQxNHJ0UG5ob05uZEdUOVp2cTFQUVBCQ0dtMlI2c1hUN1daeEhYUHVmNTBYN1BaQVpRclFKWFlRUzItNE02eGF4N0pZbHUybUY5V0M0NFdOdExGeF9MV1ZoT0ppeUFST0tBc3hwbHlNcHIwVVBzRGFyUnBtUQ?oc=5",
       "source": "Portal Clube News",
@@ -816,6 +912,14 @@
       "source": "TV Guararapes",
       "contest": "RFB",
       "published_at": "2026-12-21T09:00:00+00:00",
+      "official": false
+    },
+    {
+      "title": "Concurso Receita Federal 2027: edital pode sair antes do Natal; 146 vagas e ganhos de até R$ 24,1 mil - Proximos Concursos",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRnJwRVdxOTZxVnhWY05iR3lpNG1ZUWZtZ0Y4Qzlocm5iOUxWMDI3WWd0ZUFkQ2dHQUgwcW1ROFUyZm52VzhmVHItZzdKU0ZLVUJYWVZTejFpUUI0eWxqME5fRVE2QS1fUDMzNTUxNlNIM3VEZnJ4ZTZ1bTFvT0hlVjRhT1ZRWkM3dklDX0JrczFYVHl5RXV3RkkwTTVMOTFpa21OblBHbHo0MXdHdXpzSlo5MkdrQ0s4Wl9yT2MxazlmQkN4dlR2MWdRTDA?oc=5",
+      "source": "Proximos Concursos",
+      "contest": "RFB",
+      "published_at": "2026-12-21T08:00:00+00:00",
       "official": false
     },
     {
@@ -912,14 +1016,6 @@
       "source": "NoVitrine",
       "contest": "RFB",
       "published_at": "2026-12-20T14:45:13+00:00",
-      "official": false
-    },
-    {
-      "title": "Receita Federal abre inscrições para concurso com 146 vagas e salários de até R$ 22,9 mil; veja as vagas - GZH",
-      "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOejl0dGRuYVRvd0ZjMS1oblFBRFRRb09PV1ZjSlk3eFhTbUNoY0xuX2lKTVRUa3hSNGpuMm0yMzFyMm5IQUJzdjVaMkFNTFc1aDYzXzBFTngxeEplUFVSaDBKanhZZ3JVRGtrY2NZdmcyaF9rNkh1dnVWcVktX1h3bExacXdLS0RwaXQySjBDelRGVmpsZ1dCZmYwbm5NeW9SYWR1MkdFdER2d3hTeFk0NkNrb0ZxVXNobUN6U1dXSVJ2aE5MQjRXVHVGUWxsR0dHbjVxbkMxWWczbG9FTEhNdzlWenpCLVprRjgzNWY4V3gzQ3JoRzRKcHF6aDV5dml0eE5tMFhleHF5ZDhFN0lUWVdfUlhULW5YNHlMYV83Zm02eGlZSmVnTU9QNjg?oc=5",
-      "source": "GZH",
-      "contest": "RFB",
-      "published_at": "2026-12-20T14:32:28+00:00",
       "official": false
     },
     {
@@ -1974,7 +2070,7 @@
       "title": "Receita Federal publica edital de concurso público para Auditor-Fiscal e Analista-Tributário - Jornal Bom Dia",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNc0gwYndQb0tqMzA5MVd3Sjhic0V3ZjEtT3ZRRmJlS2dtZlk5LVZxaHFobHhEemhhM0Rqa01pME03UlZJVUJVVTdiQVE0SlVtaVFucHJEQkZOUzd3NGV0NF9waWl5ZHloN091WmtHZXR3WUk5SHJ4Y19RbVg4LW53SlFudEtKUlBQdFBla1RLa3oxS3p6LUlaa0t4THhjcDJ1dThBOTZsQ3NOVDBWeU41YWUzdG9UOUNwSWU4cXF5UGlxVU03ZFZrdUJWTUZTMXJpZGc?oc=5",
       "source": "Jornal Bom Dia",
-      "contest": "AFRFB",
+      "contest": "RFB",
       "published_at": "2026-12-18T18:01:00+00:00",
       "official": false
     },
@@ -2198,7 +2294,7 @@
       "title": "Concurso Receita Federal: Sai edital com 146 vagas com salários de até R$ 24 mil - Investidor10",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMHcyZ2xSaFQtWjUya3hhdjgtT1RIRzBFNFk3dE82bnRQVElHcTVOUnVIbncwazdBTlhzYUhjQ21zMnVxSHB6TEhXdmE2RHRUYXNHZkhGS0Z0YXh2bVliekFwU0VwdUxJNUNYcUFjVXBXQ3lHak02Z3dKUXFvM05BcWM1SVE5dTRDYXlveUdSaE41d2RRLVZOdVJ6Q29NWV8yOUlmQUl4bkNUMEhreEHSAbMBQVVfeXFMTzczTlJCX1hwVVg4QUROUTVVWmQ5cnJPa2xhZHNtaGRfMEZPNXd5cENQaUpPenZ0S2pkU29jcWdSWHZwV2liSTFxYm1USGhOeWRNTW9ZUldYZUtjSmM4eFpWQkJ3QUhza25jLWRNSGpHREZDaDFwb2ZfQnFnaW9NSUJsWF9HMk1EMGdPTUxfYnItU0ZyVThGbVowdVBBMGM3Q0ZEZUxvN0E3X0JMaTBzdGZSMW8?oc=5",
       "source": "Investidor10",
-      "contest": "AFRFB",
+      "contest": "RFB",
       "published_at": "2026-12-18T14:37:51+00:00",
       "official": false
     },
@@ -2598,7 +2694,7 @@
       "title": "Concurso Receita Federal: Urgente! Publicado edital para 146 vagas de auditor e analista - JC Concursos",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONzVhNEZVWFpkOUc4UnNKdEZlVmlpSzB6MURmZlFHQXBwSmNoWXZjNnVCYVpNWkVtZkp0QV9wWTNmYXF0MHUweGozYnNSdEdEeDF2Z29WdS03SVprWEhyZVpOaGJSYV92VXAxSXFlaG1MWklPMG9EUTFKcGhGVUpOR2lBcWNfNzV2eGdfanBoN29CUnUyZXFuVVZmcTZrTzdzVWhqV2xJNFFQNngtTThOYVRDTzlLUTjSAbwBQVVfeXFMTnR3OGxxUm9BbW9XcmZqdm9IYmJwS1hKVHlLbE5xdVNLclJRb1VWYTg5akRfVUpVeFhCYVJpSnFETVVQQ2lIdEZ5bzhXaE52MUZobVU5UFlEWXQ0NUZoZGFNZVJWNzdaREVvYlM0aWhZamllNllqRmN3c1ZZUC1mNURPM2RKenoxZTExWjhqcXRQR3g5TGV6NFdoaW1xQ1g1b216ZjMzZDhKc05IVVBjNzMyWlVmTFNYdHo1QWs?oc=5",
       "source": "JC Concursos",
-      "contest": "AFRFB",
+      "contest": "RFB",
       "published_at": "2026-12-18T09:30:04+00:00",
       "official": false
     },
@@ -2632,14 +2728,6 @@
       "source": "Monster Concursos",
       "contest": "AFRFB",
       "published_at": "2026-12-18T06:43:27+00:00",
-      "official": false
-    },
-    {
-      "title": "E-Books Estratégia: Materiais gratuitos para sua preparação! - Estratégia Concursos",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9RN0dhYUlHVndKMXVOb1ZXT1BBMUo5aXp3R0pndDBIeG9KM2NBYl9WdWxCcUNPOFk3eDlxb3RoQy1KVUpTVm5KV0REMmZPa2xpM2lLUmtDU2tub1lKamZsc0RpSUxYWkNveXg40gFwQVVfeXFMT052MVhzQjFfYkF3V0F5MmxzSnJTM2gxU2g2a3NZX2pKcDQtVW1KTVFsM0ZSeFA2eGhKS0JtRkRmZTlTRXNtU2VKdmZDOTJBN1JVdjZtZ1BjeGw1dmdpN0hhbERtd3FHUXRyWU5GeDBxLQ?oc=5",
-      "source": "Estratégia Concursos",
-      "contest": "SEFAZ-BA",
-      "published_at": "2026-12-18T05:40:00+00:00",
       "official": false
     },
     {
@@ -2979,14 +3067,6 @@
       "official": false
     },
     {
-      "title": "Concurso Sefaz RS: secretário avaliará edital a partir de janeiro - Qconcursos Folha Dirigida",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMHp0SDBZQjJRTGNjVF9ubEd4RG5HUUN4THJBRndZdnpGMHE5dmQtbm1wcVIxSU9MSWZHdEdKQXo5R2dmaTBreTJ6eFVGVlF2alFlUFFXc3ZmUUlmdjVIMFFlaXRBUGlYSVBsd2pFUmxKWVZZVzdoaWlzZ0FGVHFwZTNpV0RMbzQ?oc=5",
-      "source": "Qconcursos Folha Dirigida",
-      "contest": "SEFAZ-RS",
-      "published_at": "2026-12-14T14:12:37+00:00",
-      "official": false
-    },
-    {
       "title": "Concurso Sefaz BA: contrato com a Cesgranrio é publicado; 187 vagas - Direção Concursos",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZW4yTFRQc3J5WGtjTEw3RGRvRDJGTjlGdEJBbzZEZWpCZGZKU18tRkliZXJCenN5bVlnWWhhX1gyOTJlSWRLaXNlaHlsaE9idHlGMkZIRC1jU05BVndRZlE2N1diR3NJU0VyakhWWkRLQ3RQNzdmeUNWaFZwdWs1bWlyLVFsZ0RP?oc=5",
       "source": "Direção Concursos",
@@ -3003,19 +3083,27 @@
       "official": false
     },
     {
-      "title": "Concurso Sefaz BA: extrato é publicado e novo edital pode sair - Qconcursos Folha Dirigida",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRU44RzYwdUVIU3pfX0pudG1vVU52Ti14QTA1RzNrcWJxYmtuWDVBOVVqUlpwcTJUT1VuQ1VwVzNpTjFRTUFsSlNudVZfQXVxRlR6UUtiS2pBUWV1dUNYb2w2OVdEN1I3LTJST25TdzAwMnBvRkJEaGQ1dTV4Ukl6Rkxn?oc=5",
-      "source": "Qconcursos Folha Dirigida",
-      "contest": "SEFAZ-BA",
-      "published_at": "2026-12-14T10:54:53+00:00",
-      "official": false
-    },
-    {
       "title": "Concurso Sefaz BA: ratificado contrato com banca para 187 vagas; edital iminente - JC Concursos",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdjMzRFNhamtxMGY5WmtZTF83MkI5bVhXQUNIOE1QcnNjeFp0TXZZNzFCU2l1OVk1MGRRdmVNR29nWG1LYXd1ZmstRGt3Y0w5YU1CX1U1U21rUkF2SU4zeFNqUXBKUm9RYzNzVzN1WnloMXExQzBRQU9BcGZWWEd3eGl2cjdKTkh6T0RWYlJqV1MyV2FCSmNNXy1iSjRtVmZWVVkwd2ZfN2FlWGpYa3JqOUg5ekMxZFpIbmdXUGY5M0JzS3RPT3JJTXVn0gHPAUFVX3lxTE4yQ1NDWmJtT3BndDlRcGZnM01FU3ppc1VfYll3YXd2aG9IelpuZjVVOEZXVmFmRm1XWXBWcmRtWUJlaU5ZRlFLTnFjOUJoTWRTWGlmWUJpRTR6dUpSWUQ0UWJkNDNRR2VMNTZZNU1YOXZ1YjZ2MjZvbTVHbDlramw4NGZ3WWc3NzBXWll6Mm9ZNkhybkl3Ty1zZFhPbl9Va0RxM29XODlXWWowbFJwZ3NOUnAwVkpnWVhhN0QySmQwM3A5Y1VQT2RFR0tELVNqSQ?oc=5",
       "source": "JC Concursos",
       "contest": "SEFAZ-BA",
       "published_at": "2026-12-14T10:06:44+00:00",
+      "official": false
+    },
+    {
+      "title": "Concurso Sefaz RS: secretário avaliará edital a partir de janeiro - Qconcursos Folha Dirigida",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMHp0SDBZQjJRTGNjVF9ubEd4RG5HUUN4THJBRndZdnpGMHE5dmQtbm1wcVIxSU9MSWZHdEdKQXo5R2dmaTBreTJ6eFVGVlF2alFlUFFXc3ZmUUlmdjVIMFFlaXRBUGlYSVBsd2pFUmxKWVZZVzdoaWlzZ0FGVHFwZTNpV0RMbzQ?oc=5",
+      "source": "Qconcursos Folha Dirigida",
+      "contest": "SEFAZ-RS",
+      "published_at": "2026-12-14T08:00:00+00:00",
+      "official": false
+    },
+    {
+      "title": "Concurso Sefaz BA: extrato é publicado e novo edital pode sair - Qconcursos Folha Dirigida",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRU44RzYwdUVIU3pfX0pudG1vVU52Ti14QTA1RzNrcWJxYmtuWDVBOVVqUlpwcTJUT1VuQ1VwVzNpTjFRTUFsSlNudVZfQXVxRlR6UUtiS2pBUWV1dUNYb2w2OVdEN1I3LTJST25TdzAwMnBvRkJEaGQ1dTV4Ukl6Rkxn?oc=5",
+      "source": "Qconcursos Folha Dirigida",
+      "contest": "SEFAZ-BA",
+      "published_at": "2026-12-14T08:00:00+00:00",
       "official": false
     },
     {
@@ -6291,6 +6379,14 @@
       "official": false
     },
     {
+      "title": "Concurso Sefaz RS para analistas tem oferta e estrutura de provas definidas - JC Concursos",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNeWJDWkFoaU5SVXBkQjlWYkRsRTFvOVVaZVROcGtRN3ViLUZURGJ1ay1aLV85UmtFMzFscDhzR3ZaODVOY0tBMUg4ZHl1MkRfMHBqcUtKS3JTUktTTDk5aGNKaUZwaEFVQ3BiRjhwa2NXWWxsdENqNklkR1hvMlFpc2lWYWQ2d1FBcl83MmJkX2Fid0wxS1NnWFFKbktBdjBRMG9FRXJmTUhlT25PdEdTM2Q1S1lxODRFQ3NKaXk4VF9RU0R1cHc?oc=5",
+      "source": "JC Concursos",
+      "contest": "SEFAZ-RS",
+      "published_at": "2026-09-30T07:00:00+00:00",
+      "official": false
+    },
+    {
       "title": "Concurso Receita Federal: bancas podem enviar propostas até quarta, dia 30 - Central de Concursos",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVExNNzByaGdhWG9GNEdabnExZWkxX0dvbEtlNF9JSTlTVzBPYUlJb0VYRzdGMTkzYWZtUEpkTE53a3ltU3M4NVZuMzdtdURhelZGbmNLdUlCSkdyQTNmLTV4V2RxQmE4Tll6djE5N3pwRnhZYzFJN1ViZlZ6TnNGazA0aWY4TFhGSi1vMTZuWVdiMHItSHppZ3NMNm5kUEJPanJGYUJFM2hId1NSa2ZGOXhiZkU?oc=5",
       "source": "Central de Concursos",
@@ -9150,7 +9246,7 @@
       "title": "A Secretaria da Fazenda e Planejamento do Estado de São Paulo publicou, nesta quinta-feira (27), o edital nº 02/2025 para o concurso público de auditor fiscal da Receita Estadual. A seleção oferece 200 vagas e remuneração inicial de R$ 21.177,10. As op - Instagram",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBxb0RodkUydUktRDRwRjVLMm1kRjdMaC1TSkU3Zm02Sjg2dlZOTnFaQ0RzSndNQnB2NXd6LVAwZFRLT2REVV9JdGNwUXdncmw5Vnc?oc=5",
       "source": "Instagram",
-      "contest": "SEFAZ-RS",
+      "contest": "ISS Sorocaba",
       "published_at": "2025-11-27T08:00:00+00:00",
       "official": false
     },
@@ -10304,102 +10400,6 @@
       "source": "Estratégia Concursos",
       "contest": "SEFAZ-BA",
       "published_at": "2019-05-28T07:00:00+00:00",
-      "official": false
-    },
-    {
-      "title": "SEFAZ-BA Auditor Fiscal – TI: Proposta de resposta prova discursiva (FCC) - Estratégia Concursos",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNckdFaTFzM29VZjYzY21LVElTTGwwanRZWE1hU3lTNFdSckFBdXNaTkl3LXRaeUs0Uy1oaWEwWk1NQ3Z2SDRXYmxHOXMtMzA5YjRoaHhVQTVIUjczbmZ6VENaT2hyU0JodW1WelpXak1BbHlSaFNXaXNJdnFkSE1qSG5HaklpcTJYczRyZjhvb0RfbFFIMG0zTHp6aEZZcDBQei1jZnVuZjlCdXZ3UGfSAbMBQVVfeXFMT1JoUjZpR1hiV1lzQkxsQXd2ejBBbHh5TUltcVRDWXpYd1BJejd1OXA2Y1QxOFBfUVlVWG44a3JwNExueDdLUWpSYzVqVXZDNGtIVEsxWVZKSWFCd3dLQUxzZ1JPdU0xQWFQNW5RcWlySUxiODBJSUdPeWVhV2E5SGtUM0h4ckxGcjQtVDBtNlBxNmVKX093b1k4ZndGNFBhN3BZVFpXX21VQ2xDbGJGeHY4Zjg?oc=5",
-      "source": "Estratégia Concursos",
-      "contest": "SEFAZ-BA",
-      "published_at": "2019-05-28T07:00:00+00:00",
-      "official": false
-    },
-    {
-      "title": "Concurso Sefaz DF: Secretário quer ampliar vagas para Auditor Fiscal - Estratégia Concursos",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeldlSjA2bXpJSWlub05FY2R1bkJvR3NZZ2VmNTljanVmTDFUazJxZk1pTENFVWZfSHN5dEhXeWpkVFJtb3dGMF9XTzFGQXZ6MUxwLWNuWElQWmRLZDVxRS11cEJiZVJhNk5BZGN1ejNyUXBLcnRWZTVRYjIxZGhrNHpoazMza3AxSWlNWmxWR21kRk9Samp3QmdMeC1fczJDR3l0ejdoUFMwdTVJ0gGyAUFVX3lxTE9UcEMtb2tnc0JtLUxQMUE2NG9tN250X2hHemozVjlnV1JDSHpCSlJDbkx2Zk1iQ2lSdWw0VV9vcVVpTXV3dm1NU0U3MEh6NlE1Mnpsa3hlQ1dISWtqeTUwd3FPRE9HTnp0X2JIQVl6RF9HRnZ5WDlEQlNmRFh6WldpaXF6WTJzM0Q0cG9yLWdvZ0tZMnhfcHhyREx6V1JxRFdMTWVaWkxJTDRNMWprZEVVLXc?oc=5",
-      "source": "Estratégia Concursos",
-      "contest": "SEFAZ-DF",
-      "published_at": "2019-05-27T07:00:00+00:00",
-      "official": false
-    },
-    {
-      "title": "Concurso Sefaz RS: FCC contratada! 46 vagas para Auditor e Analista! - Nova Concursos",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRXpHZXdzV3cwUWFhMXoxejktTnJsZ3hrNnpaR3JEMHFxenVYOU85bi1BeTVjcG16TFlBR1FMc0g3QU5CSTdmRUZIaHE2aXhpVEk3N0JxWHFkUXVLY0ltT1ZuSzFiQUNqb1lzNlh5aGFORmYtQm0yV1lVS21SSWNjaE1lcG81QlVlZkwwTnplWW8tTXBXTE1fSGV5aE9ncXpyUjd0QWZR?oc=5",
-      "source": "Nova Concursos",
-      "contest": "SEFAZ-RS",
-      "published_at": "2019-05-21T07:53:56+00:00",
-      "official": false
-    },
-    {
-      "title": "Concurso SEFAZ DF: remunerações e benefícios para Auditor Fiscal! - Blog Gran Cursos Online",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYzhHbzhnRm92Qll6RHp0X0djZkJFZzhlcDd2eWNodXlfenZZOHlPSEFmQUhBTnMxT19HaER1amtILUFFbHNQcWNqMmp4M3NGRXYxcXZmNEdmdjVYNTRxM3c0SmdBa1BYRHR0MEQxOWFVT3R4dEtDVHpvRFgweEpVT0ZYbDhLTVpJMEkzckp3VTUxcXdoaDUxelBlSVI?oc=5",
-      "source": "Blog Gran Cursos Online",
-      "contest": "SEFAZ-DF",
-      "published_at": "2019-05-17T07:00:00+00:00",
-      "official": false
-    },
-    {
-      "title": "Sefaz BA tem salário inicial de R$ 13 mil; última prova foi há 14 anos - Direção Concursos",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5zY3hHMlNjX1czd2d1dUhJTUdzSndVLUFQN2xXOEQxOVBXOVZyNTB6V2tvSWdqWXgwMTFsVjNORXVQaUJxTHdMVzg5bDc4OWNpcTRQY3pNbmtTb2ZPSk8tZ2VxWVJRN0V6WU1zdi10X1FYV0Q5MkE?oc=5",
-      "source": "Direção Concursos",
-      "contest": "SEFAZ-BA",
-      "published_at": "2019-05-09T07:00:00+00:00",
-      "official": false
-    },
-    {
-      "title": "ENTREVISTA: Izadora Bochi Knorr – Aprovada em 17º no concurso SEFAZ RS para o cargo de Auditor-Fiscal da Receita Estadual - Estratégia Concursos",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcmQ5OHc5QmpNWjBVN1ZJc1dpZG12LTNjb2szZXBCbXNpWmU1QVVWZkJkVXNEaUQtU29YZnFYWWc4SkJ6U1ZSbko2RXoyekIxckUta19fNFFxY0otaWRCLU5zMU51eEF0emNvOUc5RDc0QUtSMnNLMlAtSGhmNGV6UlBiY1Q4N0xwOTFGMldZTXc3OW5oanZyWnBwd9IBoAFBVV95cUxQdnlMZENNeE16VWE4UHY2ZVVqMWxUTzN2SVdUaUZ3ZWRNbm9FNFFaNGMwbFBKT3Rrdk4xUHNuaU5CZzNleERETXEyWWEtYVBWeTlMVENYVHJBc3ZXR1REaVMxSEphNjQ3SGV5cndJNjN3X3FOcEJENzhSY2J2TlI0UHV5TlFEX2V2dUtjYXF5QUZVRmdydldwcFloQjE1OHFt?oc=5",
-      "source": "Estratégia Concursos",
-      "contest": "SEFAZ-RS",
-      "published_at": "2019-04-04T07:00:00+00:00",
-      "official": false
-    },
-    {
-      "title": "ENTREVISTA: Otávio Augusto Moreira Costa – Aprovado em 5º lugar no concurso SEFAZ RS para o cargo de Auditor-Fiscal da Receita Estadual - Estratégia Concursos",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbFNTVzRGWGplS1dHaXYzaWNCRzQybXBtb1BFTmhfa3Q0cVU4NUVBdVBjMmtBV1JPYVJpZmhiajdHVGtscWJsTmdzbFpjN1RzbE0wNzZaTHYtSGNGN2YzQmNPdkdkaUpnNXhvWUlTRjZHZ2RteTltWFRHaVU0aUlVWDdrYnU1Z1U2WU9pWkQ0cWVjY19jTlgzUUVPaGbSAaIBQVVfeXFMUGJaNE9GWGNfQUczbkltcnhpdmhVTHpIUHViWGFMaWhURFFHYnZZb05XdGNzc0tPVEdnNEVoRVRkbmFSTDJwaHBtYVVzTmZDRWhBRjl4RmxaYVJmQUkyWGsyWnQ2S0Y0YUQzenQ5QUFUV0x3bmdOQzdEWGE3S2dYVW5nVkZNOUN5ZHlGbmh0TVMzTWVOOXpMSTVLM3g1NmRnX3dR?oc=5",
-      "source": "Estratégia Concursos",
-      "contest": "SEFAZ-RS",
-      "published_at": "2019-04-03T07:00:00+00:00",
-      "official": false
-    },
-    {
-      "title": "Cespe publica resultado final da prova objetiva SEFAZ RS - Estratégia Concursos",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOaHpqakZibkRuYl9hUlA5dEJnM1FKSkQ5MU5TWlNTLUxiSERJWG4zZHg3NmtySmpfaW5iZkozREhCMTVUWkxXZHo2MVFKN045dkJDSjFUTlpkSW50VXNmSnpFU1NzRXpkeXptZVd6N2dBSlYwWTB5RXplVlJUdkFPV1JB0gGHAUFVX3lxTFBTLXBUTGZSTHJscWlhanczek83MDM2VktBSE9hOVpBeXVBVTdzc053dlJPYTFSLWRuUjlaMjF6N3psOE54WEkyc3ZESHY2MzItX1FqVmplVzM2Zlkta3VMOVZ3eXFQWTA0ek9jendiNmJuMGZtcllyaV9ZMEFkS3JSRndOWnNFWQ?oc=5",
-      "source": "Estratégia Concursos",
-      "contest": "SEFAZ-RS",
-      "published_at": "2019-03-21T07:00:00+00:00",
-      "official": false
-    },
-    {
-      "title": "Edital Sefaz RS Auditor: SAIU o resultado final do concurso! Confira! - Blog Gran Cursos Online",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE90Z0o1X0dOQmtsNG0wQ2V2LTRzSWcweUdYMkhTWlNOcTdzMDhUSEZsVWVQVjFvWXV2UXg4dkxYQmpONVkxbldCRlEwNG5QWEVIUVU2Q1pkakhEYmQ1U0Y5MGVmLTAxYkhtbVQwaDlR?oc=5",
-      "source": "Blog Gran Cursos Online",
-      "contest": "SEFAZ-RS",
-      "published_at": "2019-03-20T07:00:00+00:00",
-      "official": false
-    },
-    {
-      "title": "Concurso Prefeitura de Sorocaba: retifica conteúdo programático! - Blog Gran Cursos Online",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA1Skl6TC1aSkV5djBjQTBKQVVBYVBlcXlVaEU4S28yaXZ6TmhoNGdPN1R2ZHJrM2xnVmFLRGRQYzFLUkVWamdVSmcxRUk0RTBaV08yUWxyc0pic0JfNUZEd1NEWEd1VzBlN2ZtWFE3aVdmX0FZVkdmakhYa18?oc=5",
-      "source": "Blog Gran Cursos Online",
-      "contest": "ISS Sorocaba",
-      "published_at": "2019-03-14T07:00:00+00:00",
-      "official": false
-    },
-    {
-      "title": "Concurso SEFAZ BA: saiba tudo sobre a carreira de Auditor Fiscal! - Blog Gran Cursos Online",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9hV1J0ZEZCeWdjRTY2S1RZaTRzZzdfT21RRWlhMU1hdDVxUHhCMDl5b1VOck0tT3RmWGZHcllwNDVFajhZLWR2R0l4YnZnVmtKWW8zWTliT2xmRHpyc3lGWmIyUnhWSkdqNTE2b21KQi11Zk0?oc=5",
-      "source": "Blog Gran Cursos Online",
-      "contest": "SEFAZ-BA",
-      "published_at": "2019-03-07T08:00:00+00:00",
-      "official": false
-    },
-    {
-      "title": "Edital Sefaz BA: publicado com 60 vagas para Auditor Fiscal - Estratégia Concursos",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBjYXpRcGNnMW9kUjE5ejFWSTA3UV9sblJsMVh6ZS1NMDFJLTVTOEJ6ZVNZRm9scnlSU09yWUJhSVRHeWNzNWg4OU9GLTlGOEtUaEJSSnZzTmx4enRGUFRlQTRSSmllRXVuZ3fSAW9BVV95cUxQV21ySjU3OXI2MkhWczNTYkZOTnpBRTVGLTZOdXFSWnk4cVhsdm50Z1Izb0xBbXJPNENyUnRtaERiY2FrenQxSHJkR1VncmF6eTdyMjhkcGxTeDZza013NlpCSTlydm40TTA5Tk1ud2M?oc=5",
-      "source": "Estratégia Concursos",
-      "contest": "SEFAZ-BA",
-      "published_at": "2019-03-01T08:00:00+00:00",
       "official": false
     }
   ]
