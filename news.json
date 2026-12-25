@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-25T06:03:56.252869+00:00",
+  "updated_at": "2026-12-25T13:50:49.769617+00:00",
   "errors": [],
   "items": [
+    {
+      "title": "Concurso Receita Federal: 146 vagas, inscrições até 4/2 - Imprensa 24h",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9xSzc3ZFFDRF92Nk52VlZuX2tDY0xaV01JT3NqVjZIVnFkal9BUzRYWmJKUjF4LWpHT2Z1d2xpUU4zR2JCNzRZUUQ4Qi1DN2ZNV3Qwa2FJV3QzanhDeVd2THJIYWFIRFBtbUdGelcyV21HZEo1WEMxRzVNdHRVUQ?oc=5",
+      "source": "Imprensa 24h",
+      "contest": "RFB",
+      "published_at": "2026-12-25T12:50:26+00:00",
+      "official": false
+    },
     {
       "title": "Receita Federal abre concurso com salários de até R$ 22,9 mil e provas em Goiânia - O Hoje",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORmlJX1c0VGNBUFdkbVZRamt6NDE4UWZsdTVySWxFUEw5RkZGbmRzRzRGRXZVZTdnOGsxWFp5R01yeW1zcmIzX1NzM0dneVQxdWhJNWl3aW9fNjU2YmxIRy1heU12SU1jRHpadG1QV0pqNko1ZWtULVlXdXkydFBsRjZFYzIwdUQ4TnVCeW5yLTVJeklHWmdDazh3LUVSUFkyeVphenFnUDdyMGtYYUE?oc=5",
@@ -123,14 +131,6 @@
       "official": false
     },
     {
-      "title": "Concursos 2026: mais de 160 mil vagas; salários de até R$ 30 mil! - Estratégia Concursos",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBOd1dtNVFEdTFNMEtiM3JKNFBSMm96VHdIanZoaVcxbUdibzBBV0psdWxTbXh6NDFCdW9IZWlESXVMSjR1OFotUGFPNFgwV2FmT2RXRVlnZmo4QnJoZFRPUWp5RFgwUdIBa0FVX3lxTFAyeHFhdXNQdDZ5eFFmcEhoOVVmYU1DY3RwZmRFWHZHUlA3eGZoS0pybEMxOHJSd0NuN18wdTltSkRCdlNCV0FOcUdycDBSTjJEelVad1plcl9xZDJuQ3FIcWZOOVNUUVZxOHA0?oc=5",
-      "source": "Estratégia Concursos",
-      "contest": "SEFAZ-TO",
-      "published_at": "2026-12-24T10:05:00+00:00",
-      "official": false
-    },
-    {
       "title": "Concursos Centro-Oeste: vagas, editais e últimas notícias! - Estratégia Concursos",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1temhUeElldDJnTmlla0stWVI4SnUxN2cwRjAwN2tYRWVCQXA2SWV3YVJEUWlIVlFqM3NDejhxV0Q2dHZnLS01OHhVdk9feEhvcHVFXzMtRFJGbkhPQmNtRm41dWtzUnhLMkhBTEhmREjSAXZBVV95cUxQdnlYMkZCNklxYW5meEZqczZjLThlTFhpTFZmRXFEQnV0UlV0WDJqaDdER0FmNkxQN3FkRUJyX3NQU0d5azhkQVpNS2xyU3NyalplQ0NDUGZaVFNCZDhvZ3ctNUF1VFpNRzdwbXhLVGVfZUw2U093?oc=5",
       "source": "Estratégia Concursos",
@@ -158,7 +158,7 @@
       "title": "Receita Federal está com inscrições abertas para concurso com 46 vagas e salários de até R$ 22,9 mil - Roraima 1",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNa2lyaTRyS3kxREJ0UnAyQVlfbnVrMlFyZDhQX0F1S2YzTVVTNlhHYk95WEJLNE5ZbDlwcGdKSVRmdkJaSEFhNnhvOEViZldtQ1RyOXBERHpsR0I0ZWVlY1M5UUVfRjktYUg3NlNLX1dCUThla29sWUtnQ2g4b0FueU1yVjI3WU9jeWFnbnZ5eDEzNXFTa1d4RklFMURPQXdKSjctV1cyZU4xd09jdkY3ejdidjRVc3pSdGJQNkU4ZG8?oc=5",
       "source": "Roraima 1",
-      "contest": "AFRFB",
+      "contest": "RFB",
       "published_at": "2026-12-23T21:08:24+00:00",
       "official": false
     },
@@ -486,7 +486,7 @@
       "title": "Concurso RFB: inscrições abertas para 146 vagas - Monster Concursos",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBkSXdpeXZuc3BvcXI4QWlvV05WaF9VSWJUWlFtYU80MWZ0VXdLNXFjMF92QlgzRnpTNktUTGFwN3ZYM0lkUTNpa1NCcVhVcjBXQTJWQ2VZRHN6ZFgyb2p6MHVMbXRDTUFYdHdjNVdocklkREE?oc=5",
       "source": "Monster Concursos",
-      "contest": "RFB",
+      "contest": "AFRFB",
       "published_at": "2026-12-21T20:14:14+00:00",
       "official": false
     },
@@ -1151,6 +1151,14 @@
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZUV4ZXFEMXJ0WDBSZjNaU0JiaHNhdWtDTlNxcTFpTFFJUUN3MGEtcnZOZjBOaFFTcktObHAwNlJEeER2dDBfTU9JTnlTUFJ4N3pkSU5KLTdRVHRtNWw1ZExZT2xBNERBVGNZM3NBNzFJSUM5RlZmVGlyVnEzWFVsTTM5VkFsYXVPWHRqT1NTNGFob0hnaXNzUVpQVXRQcFBwbEpvX3hpTFpST3VWdldn?oc=5",
       "source": "Metrópoles",
       "contest": "AFRFB",
+      "published_at": "2026-12-21T08:00:00+00:00",
+      "official": false
+    },
+    {
+      "title": "Concurso Prefeitura de Sorocaba SP: edital publicado com 37 vagas! - Nova Concursos",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQa0ZfZENiTlVsaUFRRE1nSExPMlZjX0FiZzE4TFVEWXRMNWRDcVZQUnExT0EwdHZKRDJuV2tjMFJLcnpWNGREdXctNloyMkFEeWNZdXFwT1ZmZTgyVVZnM256ay01MUYwM3I0VXFVVllRbklqYTROZVU3RzFjZ0U3enRVV0lic19Wb2NfbFJR?oc=5",
+      "source": "Nova Concursos",
+      "contest": "ISS Sorocaba",
       "published_at": "2026-12-21T08:00:00+00:00",
       "official": false
     },
@@ -2758,7 +2766,7 @@
       "title": "Edital Receita Federal: Teresina terá provas de concurso com 146 vagas e salários de até R$ 22,9 mil - G1",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQLVNYT1lLVXFXby1iVnNPRkplV2o4bWIxU29jSUJwMHAtVzRUMG9iR0o0U3BJbmhBNENOc0pBUktib0NQaWREczdKQzVVMWdtdFktUWwtQUltR1JuNkZOWFgxT3J6MlgwTmxFTHFqTzRCV2VVVWdNWS1lb2hCdUNvVHNYRVhBQy1EaVcyR2VJZnd1WWNQNEFiSUVFcTI5MFpsSjQ2WFVvWEdTS0nSAboBQVVfeXFMTVRjZnNBemZaZ1dKMk4wWTA4Um55NkRONW52YkViR1FDZW50MXlzYzUxN3ZyVGdnNGlXZ1hWN2EtdTRBeUlnNWdPeXBndjQ1TjNYNkpqeHNBX0oxQi1ZWDd6Mk9BYmkwazhsdHVqa0N6bTdDXzZYaUp4QnNkdUU4dktINE5pQUZKNTQwQlhObFpNYktOOFJ2WkltbFAwSnFsMy1pbzRTRlNYSVEzQ0ZiMFAxMm9oS2Rvb0lR?oc=5",
       "source": "G1",
-      "contest": "AFRFB",
+      "contest": "RFB",
       "published_at": "2026-12-18T11:52:17+00:00",
       "official": false
     },
@@ -3019,14 +3027,6 @@
       "official": false
     },
     {
-      "title": "Concurso Receita Federal: edital até dia 23, contagem regressiva! - Blog Gran Cursos Online",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSW5HamU0X09XTExsN0NBNUdfaThKYXNxT0llRFB5eEZ2dlFXWW5CZFNhUmg4MDlXa1VQS3NubUFOWTlKUFFuTkZxWDUxajZsaUFzbzd5cnV4cFUzVERmM0I0a29Xa1dnUndVMm12eVhWRHowYVlucGZjbnRUaTlSWHgzSXhHcllzVFE?oc=5",
-      "source": "Blog Gran Cursos Online",
-      "contest": "RFB",
-      "published_at": "2026-12-17T13:41:08+00:00",
-      "official": false
-    },
-    {
       "title": "Concurso Receita Federal: qual o prazo máximo para a publicação do edital? - Magistrar",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMU1zUE9DX3pJdFdiQ2t5cllGYmNnT2VHYXd0ckI3YUNNRDctX0dTVkliMjZhM3JqNnVOLUxnaDFKRWIyNGxzVDhXampCdFB2R1F2UExJRHJkNkUxWEZqR2k0SDhKMk1RbGJlSkxIUzk4VElfeXdETzhjSnVLSWgteU53MGRsQzlGeWdJdWtNMXdVWWNhSTVtV0YyNzFmcGlXRXZ1anJieUg2OEZMWHc?oc=5",
       "source": "Magistrar",
@@ -3048,6 +3048,14 @@
       "source": "Degrau Cultural",
       "contest": "RFB",
       "published_at": "2026-12-17T09:41:00+00:00",
+      "official": false
+    },
+    {
+      "title": "Concurso Receita Federal: edital até dia 23, contagem regressiva! - Blog Gran Cursos Online",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSW5HamU0X09XTExsN0NBNUdfaThKYXNxT0llRFB5eEZ2dlFXWW5CZFNhUmg4MDlXa1VQS3NubUFOWTlKUFFuTkZxWDUxajZsaUFzbzd5cnV4cFUzVERmM0I0a29Xa1dnUndVMm12eVhWRHowYVlucGZjbnRUaTlSWHgzSXhHcllzVFE?oc=5",
+      "source": "Blog Gran Cursos Online",
+      "contest": "AFRFB",
+      "published_at": "2026-12-17T08:00:00+00:00",
       "official": false
     },
     {
@@ -3223,6 +3231,14 @@
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZDN5MnpHTGpodXViaTZmVzNlOE1oZWxQbHZvalBpdmhiSTN2WjdwYnBhOEo0R2YzbzVGVWZ6dmdZakJ5eTlEZWVvUWJmcnFlNWxiMDYtQU9yc2JTN1NFMm5fZjFKblpWZWpkdXFEdkkwb0xoODBmbEJRVFlqV2VPV2R3Rl90d3RsSUtTdk9VbW9FM2pKcDBrbVBveEhULWRTOGJGRzNaendHelNiTEdTYV9HcE5PZFU0dTNTeDN5a2pod9IBxwFBVV95cUxOdHlmQnJnUTc3R081a0pQUE5fZld4RDhCZHZ3eHA4ZGdRekhlUm93SnQ5a3E1bG1nX0VCTUhDVkdmQ2tIY2NJQTVlbEdFRUt0b0hTQlN6eHFDN2JlMHhVM3NSR1B2Wm0wVTNmZXZzYUthQTd5V3JIblQtOWtLS0RjdTNzN0p5YXhFSWlSSVpDdVl1MVctT1hrUmFRODluV24wbTFVOERDX0lVUnZhQndic0g2M0drcktiVFQzbnRPR0NXQnJDS1FB?oc=5",
       "source": "JC Concursos",
       "contest": "SEFAZ-DF",
+      "published_at": "2026-12-15T08:00:00+00:00",
+      "official": false
+    },
+    {
+      "title": "Concursos RS 2027: as principais oportunidades previstas! - Estratégia Concursos",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBtVXNfdm5JM1RLZEVxYXVxck1YZlRoUkVEblVQa2Jib2Q2U20wVXZXdGk0VXdVSmFlTlU5RjhKdFpBY2VPMDN3RUt2QjVOMERxSWZMbGhteEEyNjJLSHY3VXFna9IBaEFVX3lxTE15TVN1SnZsQnotODI4eHRIWllid1FqZUJ5Y2s1T1l5NFY3THc0MnE2TzRTSG1Id19EWnY4T0I4WjlyNFBTblBZUTlUcm9KdklPb2JXeFRCSDBsZklvQUZDODg5VEtrS0lS?oc=5",
+      "source": "Estratégia Concursos",
+      "contest": "SEFAZ-RS",
       "published_at": "2026-12-15T08:00:00+00:00",
       "official": false
     },
@@ -3643,14 +3659,6 @@
       "official": false
     },
     {
-      "title": "Concursos 2026: mais de 149,5 mil vagas em editais previstos - Blog Gran Cursos Online",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9UNEx0N3JKYWZCbnhEWmRwWFRtVzY3SnhKV0hVcmJJdTVJVnFOV0g2QkxpN1d6UDVFZTZSYmtfX3VZZU45aXFsMWVPNVoxUFZ2dmtWOXRGV1VnR25sQklIcGh3?oc=5",
-      "source": "Blog Gran Cursos Online",
-      "contest": "SEFAZ-TO",
-      "published_at": "2026-12-09T08:00:00+00:00",
-      "official": false
-    },
-    {
       "title": "Concurso Receita Federal: o que esperar do edital? - Blog Gran Cursos Online",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVXdlOVhueEloN1JmZmRUbkJzR01EbzBzMWozR1lTSHBCOHBJeEpGMm94d0l6SEtCZV9jNGNobWZUaFlZV0txa3VUNy1MMHpjYnlJQzQtSU92bVJ4Z1Fwd3BfQ0VBRUphbXVxYm10cDN2bUxZN3hGSmNCcGIwaVFVbzE4TkZ5T0s5cFllTHdtSQ?oc=5",
       "source": "Blog Gran Cursos Online",
@@ -3671,6 +3679,22 @@
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pTmFnZFBHVmVKSGRQQ1dmN2F3VjU0ODFRV1Foc3JZbnZLaTdDRHFNVGhJMGFoclBFYTN5TUtKWFctWGNsQ1FFS1VPdk0wWGk0MGpsOUNWd1VOajJhSWd6SU1IV1VwQnlQYWdURVg1V0luNldiOFRRR0dBeHZkeDg?oc=5",
       "source": "Estratégia Concursos",
       "contest": "AFRFB",
+      "published_at": "2026-12-09T08:00:00+00:00",
+      "official": false
+    },
+    {
+      "title": "Concurso Sefaz RS 2027: edital iminente; iniciais até R$ 39 mil! - Estratégia Concursos",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5IOGFWRHhlTmZCQkVibGdRbEJ6STZ1aXdRbm5jN2NCTVVvWVRWaTdpaFh3LUFMcVpULTJfZHJBenZyd0dHbWdTRGEzVWVrdXl6WXBiYktydko3X1VVNVpYVm41b2xIVHMyQWfSAW9BVV95cUxPQlhuREp4QjZ2MzJHZ0V3dzVNVWhlSTRjeXFxdGUxTFpSOUlpTC1WSVU2UU9Lb00yeHRaY3VhbVZEdjkzLTFpbHkzREQzdzJGZE9tc0wydWVoSE5ROHdCTHJ0ZWlCZXdfYkNtMDVHV0U?oc=5",
+      "source": "Estratégia Concursos",
+      "contest": "SEFAZ-RS",
+      "published_at": "2026-12-09T08:00:00+00:00",
+      "official": false
+    },
+    {
+      "title": "Concurso SEFAZ RS: secretário defende adiar edital para 2027 - Magistrar",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE95bEFaczg2WWk4NDYxT3M5bDFwVGwyNmVkWXNjbkZGTllHOVk3bUtlOE9La3ZmOXMyZTFaRG52Nk9CQWF1dTZWT0t0RE8zd1J5LXowTTJoRXNaelBSMmxrOW5HcTM?oc=5",
+      "source": "Magistrar",
+      "contest": "SEFAZ-RS",
       "published_at": "2026-12-09T08:00:00+00:00",
       "official": false
     },
@@ -4047,14 +4071,6 @@
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNblpJdkVQNFhsZlZ6Y1NFQm8zeFJuajNJOWZFZWxSMWRiTFdkem1URnYwSktDSlZlbW1iSHFhOVltUnQ2bXdvUmsycDVHaDlhYkRla0lMQy1NakJKZTFYcUFYazAwdGtzeTN1M0dXR0g0V3A3ejV6QjBzM3lQek1YMkJVX3F1VFVBalBVLUM0M2wwU0k5UUE?oc=5",
       "source": "Blog Gran Cursos Online",
       "contest": "AFRFB",
-      "published_at": "2026-12-04T08:00:00+00:00",
-      "official": false
-    },
-    {
-      "title": "Concursos Tocantins: ATUALIZADO! Editais que devem sair em 2026! - Estratégia Concursos",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9veVBUMVBnbTJXcEI4b3psLWpxUVp0alF1djBMUldhX0tRa1AtZ2VueF9qSTdhNFZiYUE1V0FGMFo2RXNQV1JsTW90bFctQUdsNmtLcnBtNngzWHd2UC1HUGVJMNIBaEFVX3lxTE5rVWJKTDdYcmZYZ0tCVGZUSlNBQXI1SWYtUFlkZFVlZ1BsN3Qzd2p6RlR6NGtsbWNoMnQ5amh4UWIzSjZGaHJPQkstYzZRR2ZpLXpjbk8xQURKY3F0aGd0Q1l3VTZlLTRV?oc=5",
-      "source": "Estratégia Concursos",
-      "contest": "SEFAZ-TO",
       "published_at": "2026-12-04T08:00:00+00:00",
       "official": false
     },
@@ -4710,7 +4726,7 @@
       "title": "Concursos Fiscais: 7 seleções que aceitam nível superior em qualquer área - Magistrar",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWURQMTZrNlJ4dXp2NFNKZUJzaGE2S1NLZVFyQ0VDTWZIUWhvcnZVRkNZSXd4cGdfRE5jZVliZDBEbW9PRERBMzI3Y2p4V1o0bzM3Q1VQN0FwVFdxMEZVeVVHTWI2bFZ4MkN1NHNTdnBrWFc0TTJvbUlMUUVBYzJVN25sQTBqUkRpRUZNcWowV1Ruc3UtbmxmYzBYMHdtMy1oR0xpdzV4Rndhd1BRa3c?oc=5",
       "source": "Magistrar",
-      "contest": "SEFAZ-DF",
+      "contest": "SEFAZ-BA",
       "published_at": "2026-11-28T08:00:00+00:00",
       "official": false
     },
@@ -5007,14 +5023,6 @@
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPU0JwSGI1WEpIbER5Vk1iSVBkaU0zb25qTDZhRUpaSUpheExQZU9mdE5MT2hfLUhTVk1oenlwcUw1M0lqb3hFREFjZ2IyWG1QOWV2SUs4MHE4S1hSZG9scEZuT2ZISFVnUDZTYnNrODA4aFp5Mk9meU9nQURZZWdIb2NlVEtuRnRHZmc?oc=5",
       "source": "Blog Gran Cursos Online",
       "contest": "RFB",
-      "published_at": "2026-11-26T08:00:00+00:00",
-      "official": false
-    },
-    {
-      "title": "Concursos Tocantins: editais previstos para e novidades para 2027 - Blog Gran Cursos Online",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBVWnlEZHduZFI4X21iSjhVUm9ncDN5UHFDRG5hanNnMG1RTWJ5V2lwQjFKVk9GclVJMkl5bGdvbDBHeXd3NkpnUkExb0J5dFZTX2E4eW9KYkhya1B2SXhYX1lTMGttVXpfRWtFRA?oc=5",
-      "source": "Blog Gran Cursos Online",
-      "contest": "SEFAZ-TO",
       "published_at": "2026-11-26T08:00:00+00:00",
       "official": false
     },
@@ -5603,6 +5611,14 @@
       "official": false
     },
     {
+      "title": "Concurso Sefaz RS: FCC é contratada; proposta prevê 46 vagas - Blog Gran Cursos Online",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1BY2Z3eHpDWXN6U0dvRWpZZWhDYlJCMlZycGFTZTNQSXN3cGR1UzB6M3pxMi1aSkVYc3RYZHF1U2g0V1k2UE43bS1jMU9NRnhYUE85cWZ5dFFrVm5aclctTVNGNnJHdw?oc=5",
+      "source": "Blog Gran Cursos Online",
+      "contest": "SEFAZ-RS",
+      "published_at": "2026-11-10T08:00:00+00:00",
+      "official": false
+    },
+    {
       "title": "Concurso Receita Federal 2026: órgão forma duas comissões - Estratégia Concursos",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQR0ZvRndrQVl6N3BhQmxLcjlaVGtyMWxGQ3h1NVlsX0RoRERJYlRvTV9MT0c4R29wZjI1WHFGMGtwMVR1TVZ0MTA1RTdrcXV1cHpYcldKX0hVeElzRmJ2OWkybXVvRFhUTzFpay1KZ2VSenBRRWxMM0Y0eHpkUldDU0VUZnMzMVHSAYwBQVVfeXFMTUdqbXlQY0ZoYXphTU5sVTF1UzFSNTF1aDZKcW9KQ3EyeWNmNnhpOF85dUtqdGZ2Rmk3dWJVYl9jX3RWRGtrZlYzRkRvb1RGWjRNb0MyT05VcURZbXZ5XzlnRlQ5SXBEWm9sbElQUUJ0SkhVR1ZfU1JHeHZQdG5QSzJBV3M1UDdINWNhM2g?oc=5",
       "source": "Estratégia Concursos",
@@ -5655,22 +5671,6 @@
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQcVNnelpOcHNRRnl6WDRRc3hVSmViczBPUGJwaTJYcmtFMmZiVDNwaVY0dS1lRFBrY1RkRUQxUGhRZE9oTUNacVhoaTRHWkFNM2twYUUxTWJLTnVrQ2g2aEMtTkp3SDRsbHViUjktWDhXVXNmLUxvUGhsRlZyS2kyYUxraEhYTTBSNTlLVHh1V2hRMUhyMXJlRGlzdUpPTURodjdabUZOeGkwWEQ1T2YtNXRHLTQ1NFU5bWZNX2VuV2xPTThjN1JVVWFRMNIB0AFBVV95cUxOTGN1VUF1UkoyYW9xaFBWS2FleV9pTlNTYk5hOVlYRjV5ZnYycloyYW5maE5BZ2xKWGVNRHlzZHRoTTBCMURKdUk0eEdaZ2pfQmhYM1FjWC1Pb3ZBZ3NfdWh0TlVoZldKdkdBeHBybW9fQWpVU25Bc3NZVnNyeVVTYTczNDYyTTNJeW8wbXlJdG5aeFhDZWZnYzFDM0FJdkUzd0ZsLXV1WXZndktrd2kzNDFYWDMtQWdibFY4clJ0RTJwcTdRQk1NQk0zcVRsaGVx?oc=5",
       "source": "JC Concursos",
       "contest": "RFB",
-      "published_at": "2026-11-09T08:00:00+00:00",
-      "official": false
-    },
-    {
-      "title": "Concurso Sefaz TO: novo edital está no plano de governo! - Blog Gran Cursos Online",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5HamhuTTJxcDMxOFBkNnVGb1ExRU02aDhUUDY3c3o1TjFrRGxmQlNPcDJXZDZOSDNRVlVzOFFrdWJpMkdCNDctM011Q3NkNnZJR2tmVWVEdGtiT0pSV01aWG5fSHNpUQ?oc=5",
-      "source": "Blog Gran Cursos Online",
-      "contest": "SEFAZ-TO",
-      "published_at": "2026-11-09T08:00:00+00:00",
-      "official": false
-    },
-    {
-      "title": "Concurso SEFAZ TO: 200 vagas estão previstas no plano de governo - Magistrar",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9vQndMVVF3NUxZZElaUDhacEF1ZFJiVExWYS1qMnU0NXhPVG1OY1FleWJ6c05yb3FSN3BZVk40bjIxNHRFYzRzdDRwQldXbjNESVJSbG10Z0E0YnMyMzJidmRBTU8?oc=5",
-      "source": "Magistrar",
-      "contest": "SEFAZ-TO",
       "published_at": "2026-11-09T08:00:00+00:00",
       "official": false
     },
@@ -5771,6 +5771,22 @@
       "official": false
     },
     {
+      "title": "Concursos Sul 2026: editais previstos e abertos - Blog Gran Cursos Online",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE44T2VNdTktQ0lfZFlOaXBuZXdsaGZRWVdPYmhYaDhPVDBNcVRHRU94WnpBaWRDdFM2ZW1uaExkQWNIZ2dqYzFhT1pnT2czWkMwZFN6UXk1X2VQajdWRjVDNQ?oc=5",
+      "source": "Blog Gran Cursos Online",
+      "contest": "SEFAZ-RS",
+      "published_at": "2026-11-05T08:00:00+00:00",
+      "official": false
+    },
+    {
+      "title": "Concursos Rio Grande do Sul 2026: editais abertos e previstos! - Blog Gran Cursos Online",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ULUFCdklzV3lUTDhJclRqc2V5TS1lLXFOcGlGZUNyUVhYb3RZTFJZMHJFcG4zQ01HNjUydnAyUURrYnIyeTl1ZHpiQUd3QUZqTXlvWWZyVU9fdlQxdW5zMXJ3dVViNHEta3VSWmZuY2w5ZW45cy04?oc=5",
+      "source": "Blog Gran Cursos Online",
+      "contest": "SEFAZ-RS",
+      "published_at": "2026-11-05T08:00:00+00:00",
+      "official": false
+    },
+    {
       "title": "Concurso Sefaz DF: deputado cobra novo edital para Gestor - Estratégia Concursos",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZFo3eXgxYlppbGxUMzlBUFlnLUd4TWVudzI0ekhNTWxuRTdVbi1ZcGpjaFU1WDBmVGJyV2hla0JoQk5ySXF4Y21ZVnBHay1xTFIzYnk0WTlmNWEtUExsdUwzYTdfMUFSdjFfU2hhaUhoRjJidi1XQTNSZHlTQ1k3RjROVGFSa2FhUTVZNGZxdznSAZYBQVVfeXFMTjZTZWRkb2ZQdGl1VVBuM3YyamdJTERBaW5paUhsc1dDUEd1NXZMbkFmeVg5YWFDU0YyY2pwUk5VU244dFhhQW1LdW5IMTFaZHZaWVU2Ynh0Z3Y4UUg5cmQxMzRDSl9VYVZxR3ByVUNsdG5MLUt3d05ETXgwMFpFYmFfdWxQTUl6c0hma1RCYl92UmZfcTVR?oc=5",
       "source": "Estratégia Concursos",
@@ -5783,14 +5799,6 @@
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1fTWdiVkVPZ3NYeVJzYWRLNkpkWGxsQUdtb1dBa09kRW1pRV9hTW5lalZtX2ZMY3k0V0tYdnRuTzJISTJRZDJWSExqOEdLbjRTRGYwcHlNNkN4MDZQVFctOGpoNHhDR0VqcFNtQkdrdjM?oc=5",
       "source": "Magistrar",
       "contest": "SEFAZ-RS",
-      "published_at": "2026-11-04T08:00:00+00:00",
-      "official": false
-    },
-    {
-      "title": "Concursos Fiscais 2026: editais, vagas e previsões! - Blog Gran Cursos Online",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE04dThRWDY2RGppUVBfYUp4YldIanNYU2o4aFE4NUJwSkJrZW82STFzVkd3NU5JeVpKd21fSGU2bjRSMncxMzJEZ25UcGR1T0FOZUM2RzEyMy1heldJTEk4YjZsQkp1Zw?oc=5",
-      "source": "Blog Gran Cursos Online",
-      "contest": "SEFAZ-TO",
       "published_at": "2026-11-04T08:00:00+00:00",
       "official": false
     },
@@ -5851,14 +5859,6 @@
       "official": false
     },
     {
-      "title": "Concursos Fiscais 2027: veja os editais previstos e abertos - Qconcursos Folha Dirigida",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4zdmVOMUtiUUVQemZldGlCTHpMSDhCWTBVZERydnctTDZFRFd4dThPZEFZaW9VNHlfQkw3VktpVWNpYzhyV1BsV2xkZWxVOXRxaGhMSllwUElBd1BB?oc=5",
-      "source": "Qconcursos Folha Dirigida",
-      "contest": "SEFAZ-TO",
-      "published_at": "2026-10-30T07:00:00+00:00",
-      "official": false
-    },
-    {
       "title": "Concurso Luiz Alves SC: edital oferta 63 vagas + CR; até R$8,8 mil! - Blog Gran Cursos Online",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9EaGVTQUJGQXlaek5GelBuVWI1QW11M19MR2drWWFRS09UUUl2VUR4VndBMXlPSE1aSGFkQnF4ODFrZ1JDeERGVTRBc2VZRVNscDlfQ2pmdHlKQzhrTW93OEZ3ektRS1RpcWpJcA?oc=5",
       "source": "Blog Gran Cursos Online",
@@ -5910,14 +5910,6 @@
       "title": "Concurso Prefeitura de Sorocaba SP: 37 vagas previstas e salários de até R$ 9,8 mil - auxilioconcursos.com.br",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSXA4SlBHQW5pMkxJWmhNMi10V2VPdThsdGd4eHZDTTJDSnd0RTVRbE50OTRoSlMyV2pBUFBFM0xYTTl6Mi1jSEwzNzMxekVBbnVMTldXVWhQRk02dkNwOEJUMUxwT2pqTm1wamN4VG0tX2YyM0U0Z3hGT2xKM2FhNmZxQXFiazBjWHhCX2hfZFJoQmQtYlI0TjdRVnliVV9sUFh1eExmTzJ2QmFQUXFQUXFucw?oc=5",
       "source": "auxilioconcursos.com.br",
-      "contest": "ISS Sorocaba",
-      "published_at": "2026-10-28T07:00:00+00:00",
-      "official": false
-    },
-    {
-      "title": "Concurso Prefeitura de Sorocaba SP: Banca definida! - Nova Concursos",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQa0ZfZENiTlVsaUFRRE1nSExPMlZjX0FiZzE4TFVEWXRMNWRDcVZQUnExT0EwdHZKRDJuV2tjMFJLcnpWNGREdXctNloyMkFEeWNZdXFwT1ZmZTgyVVZnM256ay01MUYwM3I0VXFVVllRbklqYTROZVU3RzFjZ0U3enRVV0lic19Wb2NfbFJR?oc=5",
-      "source": "Nova Concursos",
       "contest": "ISS Sorocaba",
       "published_at": "2026-10-28T07:00:00+00:00",
       "official": false
@@ -6067,18 +6059,18 @@
       "official": false
     },
     {
-      "title": "Concurso SEFAZ TO: 200 Vagas para Auditor Fiscal Estão Previstas. Entenda o Que Falta para o Edital - Proximos Concursos",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVnhQVDl5RFphOHgwUmJQNXBhcFFCbWdQSlYwUzVwZzctTHNuUS1mcUVtWUNiR0piYXdRdXJhRkxRU2djN012c0QxdVZHVHJGd1liSnFWdEo5T2RpRmZrNUtMT2RsNmw5N2RLYVVJVGtYelc1R0JPeW40Yzl5dXczem1OWWxnU0hzMnloWlZSeWFLbFJLRGs5bFR6WG9LaDNWdVVpbkp0dXM2WlBfOGV0SE0xRGxQSmJEZEtKLVlNdjRjdzBhaFZZUURfdlo?oc=5",
-      "source": "Proximos Concursos",
-      "contest": "SEFAZ-TO",
-      "published_at": "2026-10-07T07:00:00+00:00",
-      "official": false
-    },
-    {
       "title": "Concurso Receita Federal 2026: Termo de Referência é revisado! É hora de construir base nos estudos - Proximos Concursos",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSGFoS2o2cm5pRnB5X0dQR3lXajJCc1hGT2l0YkVPZmdWcktRU1BpVDFJLTRSQUNHVTlzSHhGWEVXdU9ydlhxdWFxYnR1cXNFbU9PNmFvaEdnRHhuUXhyTW9yd2ZYZHl2RTRPbVd4YmRueTgxSnBVdF8xMnhvNXhSb1VQcVA1Zy1Hc0RDNkFSOTF0SENmUnpUUklmVUp0SXhjOHhiNkN6X21USnIyck52ZDl4VE9zTVBuYy14MEpPMWJFd0lMbHJGRllKazk?oc=5",
       "source": "Proximos Concursos",
       "contest": "AFRFB",
+      "published_at": "2026-10-07T07:00:00+00:00",
+      "official": false
+    },
+    {
+      "title": "Concurso SEFAZ RS 2026: FCC é definida como banca para Auditor e Analista Tributário • Notícias e Atualizações - Proximos Concursos",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZ1ZZcnBUVDNVTmZKdllZeU5GTk9DTmRSbjRQRmc1WE5YeXBjTlZtajhwYjhGZWpGQTltX2RtMWJOYkRQMm52cC1CUGpJUlo2LXcxWG0xMk54alpTSWk5cnlkTGZrbUEyZ1RnZFdhNm1BOGp1ZTZqZC04SHFtdWgwazBhbUphcVFCcXNubHc4YTRvYTVYaXBFY1Uxb283VElGdDZGc2dKek5uWWZXUDRwejNoSmt2ZmJNQVE?oc=5",
+      "source": "Proximos Concursos",
+      "contest": "SEFAZ-RS",
       "published_at": "2026-10-07T07:00:00+00:00",
       "official": false
     },
@@ -8211,6 +8203,14 @@
       "official": false
     },
     {
+      "title": "Concursos Rio Grande do Sul: veja os editais abertos e previstos - Qconcursos Folha Dirigida",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5IOU1xMFNqZFJjSWh2bDExT0pvazZZVC1rMWxjYndLQi1RcWVQN09kMjNySUhkdHBKT3FHVWxoQWwyRlRDZVF6OWcxbGIteFF0eGZnemk2QzIxWE53bWRESkNsZktPNU1qcGc?oc=5",
+      "source": "Qconcursos Folha Dirigida",
+      "contest": "SEFAZ-RS",
+      "published_at": "2026-05-22T07:00:00+00:00",
+      "official": false
+    },
+    {
       "title": "Concurso público: 20 editais ainda podem sair em maio; até R$ 32 mil! - Direção Concursos",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPU05Zd25udU1oODU4MlRjSmsxNXlKektkQlo0RVAtSWdpeXZtUHVmdWV3clpFZ1hRM1J2VDhMLV80cE5KNXp0T0s2RVRUWVJHQUxxczNWYzhOdzFOQ05DcE1ZdERNaklEMGY5QU1sblYxN1VsWnR1Z1oxNVlFYWlmVEdFeFBiaXpQRkxISExDMEw?oc=5",
       "source": "Direção Concursos",
@@ -8272,6 +8272,14 @@
       "source": "Magistrar",
       "contest": "ISS Itajaí",
       "published_at": "2026-05-01T07:00:00+00:00",
+      "official": false
+    },
+    {
+      "title": "Concursos Fiscais 2026: oportunidades com salários de até R$ 38 mil - DOL",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVXZqZjNFVVhCYzU2THdBMC1hQlptOUNQWW56MmoyWG1Qc2ptYjh0NVVKMi1MSDk3bjlmdGo0TXZFOGREREttVDU3ZHRKdHpnVHU4MktTRlJiNFRRUmI2Y3d4X2psYTl5cVZWbHVDcFd3aFkwUURJVy10c0lDRnducmFvU3BpTVVjemhnRExPbTdXU2RMYmN1aW9fSzZ2aldpTmlUWnhfa2tUck1iU29r0gG3AUFVX3lxTE1KUVFESWRrLVJGdVVyS2htZmVJRDBqQjQ2TlVoM21zZ0RIZXJ0Q1hyblBFOG9kMjlKdXFuVjhxXzRjdWhnZ280ZHp6YU5LejNfZmZzeHBnRk15aUl1NnIxVHNzS0FvYVhLS2JWUENrWUxWUmhvNlRhamZ6NTFQUHJSakdzbWlGZndXZldwZm5CUEU4QzFkblZKS1JITHZiSmw4RDNwOHZodjBCd1dXQ2MyWlduOHNyQQ?oc=5",
+      "source": "DOL",
+      "contest": "SEFAZ-RS",
+      "published_at": "2026-04-29T07:00:00+00:00",
       "official": false
     },
     {
@@ -8507,14 +8515,6 @@
       "official": false
     },
     {
-      "title": "Concursos 2026: veja os melhores editais previstos para este ano! - Direção Concursos",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE82RThnSkxkV2UxaXhYUHV3eUd2NC1TWUUzdXUwRFB1bUdSMWQyOUd0YVJiZHB2NC1XMTNBUmc1OWtNSno0bFRXaXRIcDJEQnM3Q25SSHJkSjZvR2RJcDc3RmhrSUlxZi01cUl3?oc=5",
-      "source": "Direção Concursos",
-      "contest": "SEFAZ-TO",
-      "published_at": "2026-03-25T07:00:00+00:00",
-      "official": false
-    },
-    {
       "title": "Concurso Sefaz BA: novo edital é autorizado para auditor e agente - Qconcursos Folha Dirigida",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9wSzhVenVpZ214M2Njb3RyaDdKbUFzdDdmWFpYSFdkd3BzVmFnZmNKQXg5bXNJLUZ0eS1TMm5RakRGS2lsNjdtTmFWMEY2dGpRNXRqdlk4Szg5N01XVVRWbGZmRGNCdlVINzZ0aUpfaFBxaVVUeTdfZHJtVQ?oc=5",
       "source": "Qconcursos Folha Dirigida",
@@ -8631,6 +8631,14 @@
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNEpjV1NrTFl3YUI1d0RQMEhjNVh1Nk9RN2xCQUZEZkgyc2tJb0dOYUdnRTR1bXpVS2k1SDFuTnBpUHhRVVY4TE9MU2ZWeFVGU2ZzeElFakNzZzVTT0wtQWJDak5KX015dHU1OGpsYVBkNW5KS2FXVjlmX0NMcjN1WVkzc25JNzJwOHk3VlkySHE?oc=5",
       "source": "Direção Concursos",
       "contest": "SEFAZ-TO",
+      "published_at": "2026-03-10T07:00:00+00:00",
+      "official": false
+    },
+    {
+      "title": "Concurso SEFAZ RS: Confirmado Novo Edital para Analista Tributário! • Notícias e Atualizações - Proximos Concursos",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTTFHR0U1cVUzdWZxQ2FDYXE0aUM3OWhYYktGcjZiZjk0c09Id2MxN1RaZ21odmVFNWlJRHY2NkFlaXhzNWZqS2Z6b0NtbG4yMTRXS0RUSEd0SXlLaHN3UVZMd1ZveGFxWDEwalRTRGxyOGFVckZIRWh1QUNRbmRyVkQteWVScHMwOHJnMy05V3N0MWl5MlJkU012VDZRTW9rV2c?oc=5",
+      "source": "Proximos Concursos",
+      "contest": "SEFAZ-RS",
       "published_at": "2026-03-10T07:00:00+00:00",
       "official": false
     },
@@ -9840,14 +9848,6 @@
       "source": "Blog Gran Cursos Online",
       "contest": "SEFAZ-DF",
       "published_at": "2025-01-27T08:00:00+00:00",
-      "official": false
-    },
-    {
-      "title": "Concurso Fiscal 2025: confira os melhores editais previstos! - Direção Concursos",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5CNWJ1cm1ENWt2NmtoelFIc3BKblZ6Y1NyVDU1c0R4bm1tNkI0dTJjQXpCREthX3M3VXk5SlB3bmJFWGc5NWc5MEEybnRqNEppV1ZDUUFJWDJwcTBxVVFVZjNYVm45VVFZcnNqRQ?oc=5",
-      "source": "Direção Concursos",
-      "contest": "SEFAZ-TO",
-      "published_at": "2025-01-07T08:00:00+00:00",
       "official": false
     },
     {
