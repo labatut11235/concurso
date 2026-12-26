@@ -1,23 +1,25 @@
 {
-  "updated_at": "2026-12-25T19:51:28.442477+00:00",
+  "updated_at": "2026-12-26T00:01:33.818405+00:00",
   "errors": [
-    "SEFAZ-BA: HTTP Error 429: Too Many Requests"
+    "RFB: HTTP Error 429: Too Many Requests",
+    "SEFAZ-DF: HTTP Error 429: Too Many Requests",
+    "SEFAZ-RS: HTTP Error 429: Too Many Requests"
   ],
   "items": [
+    {
+      "title": "Receita Federal abre inscrições para concurso com 146 vagas e salários de até R$ 22,9 mil; veja as vagas - GZH",
+      "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOejl0dGRuYVRvd0ZjMS1oblFBRFRRb09PV1ZjSlk3eFhTbUNoY0xuX2lKTVRUa3hSNGpuMm0yMzFyMm5IQUJzdjVaMkFNTFc1aDYzXzBFTngxeEplUFVSaDBKanhZZ3JVRGtrY2NZdmcyaF9rNkh1dnVWcVktX1h3bExacXdLS0RwaXQySjBDelRGVmpsZ1dCZmYwbm5NeW9SYWR1MkdFdER2d3hTeFk0NkNrb0ZxVXNobUN6U1dXSVJ2aE5MQjRXVHVGUWxsR0dHbjVxbkMxWWczbG9FTEhNdzlWenpCLVprRjgzNWY4V3gzQ3JoRzRKcHF6aDV5dml0eE5tMFhleHF5ZDhFN0lUWVdfUlhULW5YNHlMYV83Zm02eGlZSmVnTU9QNjg?oc=5",
+      "source": "GZH",
+      "contest": "AFRFB",
+      "published_at": "2026-12-25T20:29:46+00:00",
+      "official": false
+    },
     {
       "title": "Concurso da Receita Federal oferece 146 vagas e salários de até R$ 22,9 mil; inscrições estão abertas - DeFato Online",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSkdpYWFWRy02OFhxbVh3aXZmTmJHV3dOTGMzQUl1NEpjd1pfclRUM3R3S0N0YmNVQktmaVFBVndUT2lzOERRXzR4Vm9JSVhzcldIcUlkd0xid1NCOFBQOUQ1a09HSktFNGxmd2pGQWMyelRzVENxNGNXNnVGR3RKOGh2Z29ROW9WY29SOHo5UTlidjNwR0VYV0N2Qzd5OFBFYUFQRkRMcDF6WFlMVnprbDVUVGVRODcxcDBVcG5uR0s0WWhjWXc?oc=5",
       "source": "DeFato Online",
       "contest": "AFRFB",
       "published_at": "2026-12-25T16:00:00+00:00",
-      "official": false
-    },
-    {
-      "title": "Receita Federal abre inscrições para concurso com 146 vagas e salários de até R$ 22,9 mil; veja as vagas - GZH",
-      "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOejl0dGRuYVRvd0ZjMS1oblFBRFRRb09PV1ZjSlk3eFhTbUNoY0xuX2lKTVRUa3hSNGpuMm0yMzFyMm5IQUJzdjVaMkFNTFc1aDYzXzBFTngxeEplUFVSaDBKanhZZ3JVRGtrY2NZdmcyaF9rNkh1dnVWcVktX1h3bExacXdLS0RwaXQySjBDelRGVmpsZ1dCZmYwbm5NeW9SYWR1MkdFdER2d3hTeFk0NkNrb0ZxVXNobUN6U1dXSVJ2aE5MQjRXVHVGUWxsR0dHbjVxbkMxWWczbG9FTEhNdzlWenpCLVprRjgzNWY4V3gzQ3JoRzRKcHF6aDV5dml0eE5tMFhleHF5ZDhFN0lUWVdfUlhULW5YNHlMYV83Zm02eGlZSmVnTU9QNjg?oc=5",
-      "source": "GZH",
-      "contest": "AFRFB",
-      "published_at": "2026-12-25T12:54:50+00:00",
       "official": false
     },
     {
@@ -352,7 +354,7 @@
       "title": "E-Books Estratégia: Materiais gratuitos para sua preparação! - Estratégia Concursos",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9RN0dhYUlHVndKMXVOb1ZXT1BBMUo5aXp3R0pndDBIeG9KM2NBYl9WdWxCcUNPOFk3eDlxb3RoQy1KVUpTVm5KV0REMmZPa2xpM2lLUmtDU2tub1lKamZsc0RpSUxYWkNveXg40gFwQVVfeXFMT052MVhzQjFfYkF3V0F5MmxzSnJTM2gxU2g2a3NZX2pKcDQtVW1KTVFsM0ZSeFA2eGhKS0JtRkRmZTlTRXNtU2VKdmZDOTJBN1JVdjZtZ1BjeGw1dmdpN0hhbERtd3FHUXRyWU5GeDBxLQ?oc=5",
       "source": "Estratégia Concursos",
-      "contest": "SEFAZ-RS",
+      "contest": "SEFAZ-BA",
       "published_at": "2026-12-22T14:47:00+00:00",
       "official": false
     },
@@ -3872,7 +3874,7 @@
       "title": "Concurso Receita Federal: publicado extrato do contrato com a FGV - Central de Concursos",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUDdoZG5vNVYxeW56dkZKQ2RYVzJKcWo0UVl6b01KZl8waE1JN1lXZWJzS2dRUUhuRDg3ejA2dHRTeTM1LThuNml4UVVrNWdrbklNSnk3NDc1Z3B0Q2ZSV3VGUXFIbWtvMlEtbG43ZEhkWndJcjhSLUdaNnlieXd2UlhrN1VGOWVtTWU0ZTVwSXduODVXczBTeW9qdER3dWx5RThCdUY5YTAyZw?oc=5",
       "source": "Central de Concursos",
-      "contest": "RFB",
+      "contest": "AFRFB",
       "published_at": "2026-12-07T08:00:00+00:00",
       "official": false
     },
@@ -3984,7 +3986,7 @@
       "title": "Concursos SEFAZ: veja os 10 maiores salários; iniciais ultrapassam R$ 40 mil! - Magistrar",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQmoycDhKWEp1aW81bEVYTzJ3NmprSmd5UWhjNU5JaC1aajUzVGg5ejljRWFqRno2eFUtcXhiQy1Gbk1UYnY2OEllSHFMTFBncWVLWEtDeGNDMm80eGhBTldyVW5xc0E0MnJwRmJTbnEyN0NjRXNKOWNpdjE4Z1lmN01jSjNzVDQ?oc=5",
       "source": "Magistrar",
-      "contest": "SEFAZ-RS",
+      "contest": "SEFAZ-BA",
       "published_at": "2026-12-05T08:00:00+00:00",
       "official": false
     },
@@ -4541,14 +4543,6 @@
       "official": false
     },
     {
-      "title": "Bahia define banca organizadora de concurso com 187 vagas na Sefaz - A TARDE",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTVl0VW56dngyOS1KZmhpZ2FUQUFXRFBFRC1TZG45YVh0S29TV1EySWNvbVNkeG5SaW1rMG82SFl3dlY2OHdjZHF5UnFVQzlObGZXZXpWNUkwQURpZ1ZlSHg0cjJCT2tVdEI4RG9YejVreTNFZUwyQ3duOVdRYlRKNlFvZkNET1hTQmpOTEwtYTFUaFVpZ2VwYlpKVlA4Z1ZJWndhUzBfYk4xUdIBsgFBVV95cUxPelU4Q3hhZ3hUa012b2EzRnBwMUdGeHhYVzMxaEMyUzFjVWNfRnJDNnVGNWkzamZ5clNlak16V3ozRG9ndXEwMHJZaktGOFF1TXBYM3UwMGV4VC1ueFFvTUpKel9idEhTalJEdnp0Z0JxZ2x5RkJGYWlKRmQwQVlRV3U2eUFiMm8zZDdGSW1vWGhuWFFWbXZueHBmb2ktQmFYazNwdE9YVjVqMi1EZE1wY0d3?oc=5",
-      "source": "A TARDE",
-      "contest": "SEFAZ-BA",
-      "published_at": "2026-11-30T10:58:38+00:00",
-      "official": false
-    },
-    {
       "title": "Concurso Sefaz BA: contratada banca para 187 vagas de nível superior; edital iminente - JC Concursos",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOU01UeUNlU3JSR2lMVXlLUlpNVVZrdjVVWXRLcXoxMlVydFQ4V1dmUUREUDJHYzJhREljOHdXd1RpTHpta0txV3NOa1gzY3BrSHRkaDhPQi1DanAzYjNKOUhTdUZqSW1FVGhfSDg5MjY5a0VOUnhQQktLNWJjdWVhTUY3aDNVWnpqTkxFT3J2ZlZWWGluakJYb3JkVDRfbHFWenVRaFZBOEN1Q2FnZThJdnoxQkU5RnBJZUl2QWctTHHSAcABQVVfeXFMTlNNVHlDZVNyUkdpTFV5S1JaTVVWa3Y1VVl0S3F6MTJVcnRUOFdXZlFERFAyR2MyYURJYzh3V3dUaUx6bWtLcVdzTmtYM2Nwa0h0ZGg4T0ItQ2pwM2IzSjlIU3VGakltRVRoX0g4OTI2OWtFTlJ4UEJLSzViY3VlYU1GN2gzVVp6ak5MRU9ydmZWVlhpbmpCWG9yZFQ0X2xxVnp1UWhWQThDdUNhZ2U4SXZ6MUJFOUZwSWVJdkFnLUxx?oc=5",
       "source": "JC Concursos",
@@ -4565,9 +4559,9 @@
       "official": false
     },
     {
-      "title": "Concurso da Sefaz-BA terá organização da Fundação Cesgranrio e oferta de 187 vagas - De Olho na Cidade",
+      "title": "Concurso da Sefaz-BA terá organização da Fundação Cesgranrio e oferta de 187 vagas - deolhonacidade.net",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdjd4YWtlRWtOTkNyQjYxNDdCZjRvVjBWYy1vLTZFWHNjNEo3OERRNDBCd3h4dUUyRmpfNHRsVkFlN1NrMVFSWHN6eGpBTWJNcVlGSHlya0tiVjZGY01IQm8tWjAzb3o0dlBCZUlhUm5ZdEZRamItZUdPUGxlQVgxUXZENnc5UUhwSEdpWFlGb18xY0xJbmVJUWpqT0tNYllLamhxQUI0RFpnMlduakNsYnNWVQ?oc=5",
-      "source": "De Olho na Cidade",
+      "source": "deolhonacidade.net",
       "contest": "SEFAZ-BA",
       "published_at": "2026-11-30T09:46:09+00:00",
       "official": false
@@ -4578,6 +4572,14 @@
       "source": "bahia.ba",
       "contest": "SEFAZ-BA",
       "published_at": "2026-11-30T09:36:58+00:00",
+      "official": false
+    },
+    {
+      "title": "Bahia define banca organizadora de concurso com 187 vagas na Sefaz - A TARDE",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTVl0VW56dngyOS1KZmhpZ2FUQUFXRFBFRC1TZG45YVh0S29TV1EySWNvbVNkeG5SaW1rMG82SFl3dlY2OHdjZHF5UnFVQzlObGZXZXpWNUkwQURpZ1ZlSHg0cjJCT2tVdEI4RG9YejVreTNFZUwyQ3duOVdRYlRKNlFvZkNET1hTQmpOTEwtYTFUaFVpZ2VwYlpKVlA4Z1ZJWndhUzBfYk4xUdIBsgFBVV95cUxPelU4Q3hhZ3hUa012b2EzRnBwMUdGeHhYVzMxaEMyUzFjVWNfRnJDNnVGNWkzamZ5clNlak16V3ozRG9ndXEwMHJZaktGOFF1TXBYM3UwMGV4VC1ueFFvTUpKel9idEhTalJEdnp0Z0JxZ2x5RkJGYWlKRmQwQVlRV3U2eUFiMm8zZDdGSW1vWGhuWFFWbXZueHBmb2ktQmFYazNwdE9YVjVqMi1EZE1wY0d3?oc=5",
+      "source": "A TARDE",
+      "contest": "SEFAZ-BA",
+      "published_at": "2026-11-30T08:00:00+00:00",
       "official": false
     },
     {
@@ -4768,7 +4770,7 @@
       "title": "Concursos Fiscais: 7 seleções que aceitam nível superior em qualquer área - Magistrar",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWURQMTZrNlJ4dXp2NFNKZUJzaGE2S1NLZVFyQ0VDTWZIUWhvcnZVRkNZSXd4cGdfRE5jZVliZDBEbW9PRERBMzI3Y2p4V1o0bzM3Q1VQN0FwVFdxMEZVeVVHTWI2bFZ4MkN1NHNTdnBrWFc0TTJvbUlMUUVBYzJVN25sQTBqUkRpRUZNcWowV1Ruc3UtbmxmYzBYMHdtMy1oR0xpdzV4Rndhd1BRa3c?oc=5",
       "source": "Magistrar",
-      "contest": "SEFAZ-DF",
+      "contest": "SEFAZ-BA",
       "published_at": "2026-11-28T08:00:00+00:00",
       "official": false
     },
@@ -5872,7 +5874,7 @@
       "title": "Concursos Fiscais: melhores editais previstos para novembro; salários de até R$ 34,4 mil! - Magistrar",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1fTWdiVkVPZ3NYeVJzYWRLNkpkWGxsQUdtb1dBa09kRW1pRV9hTW5lalZtX2ZMY3k0V0tYdnRuTzJISTJRZDJWSExqOEdLbjRTRGYwcHlNNkN4MDZQVFctOGpoNHhDR0VqcFNtQkdrdjM?oc=5",
       "source": "Magistrar",
-      "contest": "SEFAZ-RS",
+      "contest": "SEFAZ-BA",
       "published_at": "2026-11-04T08:00:00+00:00",
       "official": false
     },
@@ -5901,9 +5903,9 @@
       "official": false
     },
     {
-      "title": "Concurso ISS Sorocaba 2026: FCC é a banca para Auditor Fiscal; veja o que estudar antes do edital - Proximos Concursos",
+      "title": "Concurso ISS Sorocaba 2026: FCC é a banca para Auditor Fiscal; veja o que estudar antes do edital - Próximos Concursos",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTnFYQnd2azdwci1ycTh6bTdYYWQ2Z2NUcGdVT2NORUdMY0VPM3RweUdTU2pxWHBBQTFtXy1fRWNoOVJfejlFUHJyLUNfdnFDdWNQMDUwMUROUmlvbkFtMUF0VEYtbWV5OTJSa3MzQlY2VTVqd05qc0MyVkY4TVdTOENEcnp1V1BhT0VKZEgyZ1VUenFFS3QtS08tZDZCNWM4UFNUamdCcnl0LTlFYnlBRjBkSFhiQktSald1VWZqZEYwX2lyY29SbVln?oc=5",
-      "source": "Proximos Concursos",
+      "source": "Próximos Concursos",
       "contest": "ISS Sorocaba",
       "published_at": "2026-11-03T08:00:00+00:00",
       "official": false
@@ -5952,7 +5954,7 @@
       "title": "Concursos públicos em 2027: confira oportunidades por carreiras! - Blog Gran Cursos Online",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQLXVERWNXLXEtNU9sTWIyeTlxVnZPUlVhLXR1bUhkZ0VtWHhMVE9nbzNrdWxLa2VoUlFMZ3JyUWpPSng2MDFvSllvTFR4MzdoM3ctSEpoa2VMSzRkLUtQRmxIdElGOGR3VUxnVGRxdExTNmRFWlBFVWNJdy03RFZnOURrMXNyT0pubUZLNEdGVHZJOGFnMmZmNTVzd09Zc18tS3VR?oc=5",
       "source": "Blog Gran Cursos Online",
-      "contest": "SEFAZ-DF",
+      "contest": "SEFAZ-BA",
       "published_at": "2026-10-30T07:00:00+00:00",
       "official": false
     },
@@ -6016,7 +6018,7 @@
       "title": "Concursos Fiscais: melhores editais previstos para outubro; iniciais de até R$ 25,3 mil! - Magistrar",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE91OVkxN2Y1anFJVVY0TTlIRVZVX2ZDNlBjUEg0eDM5c1RHRGxJdExyQWxsbl9fU3FjRmVmVmRmaGpjTFIxUTk1cWw2OWZIMkZnRmUxaXIwRkR0ckQwV2JWNDh4UTVzM21mYjZnQUdOZw?oc=5",
       "source": "Magistrar",
-      "contest": "SEFAZ-RS",
+      "contest": "SEFAZ-BA",
       "published_at": "2026-10-27T07:00:00+00:00",
       "official": false
     },
@@ -6144,7 +6146,7 @@
       "title": "Concurso público: mais de 500 vagas na área fiscal em outubro; até R$ 33,8 mil! - Direção Concursos",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMGhjREM5emN5ZHRBc3dyUm9jTVk0cGxCZ2xva2IycVVSY1haNUIweEZIYzJnMzl2Rlh4MkFJcmVfR3g2Wmt2OWFwaW5BSTRUYUsyMWtfVDFZTEd5eEgwRDdWd1pOWm54ZUtKWUw4Yzd4a000LVlKY1o3eEs5T1lDZjBkWTZvWjQ1?oc=5",
       "source": "Direção Concursos",
-      "contest": "SEFAZ-RS",
+      "contest": "SEFAZ-BA",
       "published_at": "2026-10-09T07:00:00+00:00",
       "official": false
     },
@@ -7408,7 +7410,7 @@
       "title": "Concursos 2026: confira as vagas previstas; ganhos até R$37 mil - Qconcursos Folha Dirigida",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBEeVlYXzlhY2h1UXJ3QWZ2Wml0QmV2aUxNV1BINkdCRTVDUFE5R1NSOV9TbjZRZWRSUDNsQmF5THVyQ19SbVdqWVBsdXBnRkNVVXgyTTMtRHA?oc=5",
       "source": "Qconcursos Folha Dirigida",
-      "contest": "SEFAZ-DF",
+      "contest": "SEFAZ-BA",
       "published_at": "2026-08-14T07:00:00+00:00",
       "official": false
     },
@@ -7493,9 +7495,9 @@
       "official": false
     },
     {
-      "title": "Concurso Sefaz-BA: cadastro de reserva pode convocar até 600 candidatos - diariodopara.com.br",
+      "title": "Concurso Sefaz-BA: cadastro de reserva pode convocar até 600 candidatos - Diário do Pará",
       "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxONXlzUVcwcnZjU3Azc2RIYzZNRklRVnRwYU1nMzFyUEJfc0FNY2ZSRlpWR3hwSXpsbEJRWUcxUXZtbGlyR2s5R0JVLVpRMUFkdzZGWGxKMHVkOVhMRVNNNW5aLUU4T0FqRlJGLV9oS0tFV2pWcTgtdk9KS2VVUF9yUUFYYUVNdjBzQno0RGd4cU5wN3BUUjZ6OW9jczNVVzBKTzl1X3p3RVFvbmNjMFdTUTBQcVJpQ1RiMXpILUZHR0tFS0s0VDlxUTZfMlJLNTc0NDN6cHk1RVdISGwwOTFoemJXMER0OXFWdDFhcVFIUDIyelA4MnViWlpVMA?oc=5",
-      "source": "diariodopara.com.br",
+      "source": "Diário do Pará",
       "contest": "SEFAZ-BA",
       "published_at": "2026-08-05T07:00:00+00:00",
       "official": false
@@ -7752,7 +7754,7 @@
       "title": "Concurso Sefaz BA previsto para setembro e provas ainda em 2026 - Blog Gran Cursos Online",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQa2VGc2gtb25OYXBNNkV1akpOMmJ0YUZWZjlnMzFYSy14WW9wNjdjb3JPYnQ3NFJVWWlaZnJJZUx0Zm1CY3pxMmJxRlVWbzloaF85a1pIRlBTeGNwSjVLZTBHdzVXbnRZT0d4NHpfT09DX0NZNkp4WGJFSVR5eUdpYjJHbG52Q3Z0bFRF?oc=5",
       "source": "Blog Gran Cursos Online",
-      "contest": "SEFAZ-DF",
+      "contest": "SEFAZ-BA",
       "published_at": "2026-07-14T07:00:00+00:00",
       "official": false
     },
