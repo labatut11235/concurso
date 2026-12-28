@@ -1,7 +1,18 @@
 {
-  "updated_at": "2026-12-27T23:57:05.298515+00:00",
-  "errors": [],
+  "updated_at": "2026-12-28T06:41:04.157649+00:00",
+  "errors": [
+    "SEFAZ-BA: HTTP Error 429: Too Many Requests",
+    "ISS Sorocaba: HTTP Error 429: Too Many Requests"
+  ],
   "items": [
+    {
+      "title": "Receita Federal abre inscrições para concurso com 146 vagas e salários de até R$ 22,9 mil; veja as vagas - GZH",
+      "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOejl0dGRuYVRvd0ZjMS1oblFBRFRRb09PV1ZjSlk3eFhTbUNoY0xuX2lKTVRUa3hSNGpuMm0yMzFyMm5IQUJzdjVaMkFNTFc1aDYzXzBFTngxeEplUFVSaDBKanhZZ3JVRGtrY2NZdmcyaF9rNkh1dnVWcVktX1h3bExacXdLS0RwaXQySjBDelRGVmpsZ1dCZmYwbm5NeW9SYWR1MkdFdER2d3hTeFk0NkNrb0ZxVXNobUN6U1dXSVJ2aE5MQjRXVHVGUWxsR0dHbjVxbkMxWWczbG9FTEhNdzlWenpCLVprRjgzNWY4V3gzQ3JoRzRKcHF6aDV5dml0eE5tMFhleHF5ZDhFN0lUWVdfUlhULW5YNHlMYV83Zm02eGlZSmVnTU9QNjg?oc=5",
+      "source": "GZH",
+      "contest": "AFRFB",
+      "published_at": "2026-12-28T02:02:13+00:00",
+      "official": false
+    },
     {
       "title": "Receita Federal e Marinha: concursos abrem mais de 5 mil vagas - Folha Vitória",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNampTN1NoWjFjMHR1dTVxd3o0ZUk5ZF83MkVlcEk0SVZXVTRId3VyVVB1SHNCRm1CN3dXMENqNUJsNnVZN3Mya1liRV96aHplTmZjWFdCaWJyWW50bHU1MXVXWHZJZXhrT0hzSFZTbTZJMmpiNzVFUW8zdVY2bUdGdEpybVpHX29FY0lnRlpIX0I3UjJ0Wmhsb2Y5Zld2bVEwVjhwdm9tR2dnQjBnNnF2OWI5LWJGMXFa?oc=5",
@@ -24,14 +35,6 @@
       "source": "Coluna do Meio",
       "contest": "AFRFB",
       "published_at": "2026-12-27T12:19:15+00:00",
-      "official": false
-    },
-    {
-      "title": "Receita Federal abre inscrições para concurso com 146 vagas e salários de até R$ 22,9 mil; veja as vagas - GZH",
-      "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOejl0dGRuYVRvd0ZjMS1oblFBRFRRb09PV1ZjSlk3eFhTbUNoY0xuX2lKTVRUa3hSNGpuMm0yMzFyMm5IQUJzdjVaMkFNTFc1aDYzXzBFTngxeEplUFVSaDBKanhZZ3JVRGtrY2NZdmcyaF9rNkh1dnVWcVktX1h3bExacXdLS0RwaXQySjBDelRGVmpsZ1dCZmYwbm5NeW9SYWR1MkdFdER2d3hTeFk0NkNrb0ZxVXNobUN6U1dXSVJ2aE5MQjRXVHVGUWxsR0dHbjVxbkMxWWczbG9FTEhNdzlWenpCLVprRjgzNWY4V3gzQ3JoRzRKcHF6aDV5dml0eE5tMFhleHF5ZDhFN0lUWVdfUlhULW5YNHlMYV83Zm02eGlZSmVnTU9QNjg?oc=5",
-      "source": "GZH",
-      "contest": "AFRFB",
-      "published_at": "2026-12-26T23:25:06+00:00",
       "official": false
     },
     {
@@ -102,7 +105,7 @@
       "title": "Receita Federal confirma concurso para 2027 com vagas e salários acima de R$ 22 mil - Portal Alegrete Tudo",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORVZ2Zl96VHN2VjVpbl9QdlhvdVVPdzFyVmZHQV9aaXV1cmtKY1QxX3VMU2pBdnh2bkRTMmhXeE5WOWZHaEJqRjlqVjJuMGhxM1NVLWgxVkVnM2tWbGxWZjBXMEhGQkd1UVlrWTB2eG9ScHF1QjNnbjVJcVhXdGJMY09QaGlZQWhjX2lxakVCMGZiT3hxblBzTmV5c2dCTkV5Q1hEU3cyMmhRUy1uNUhXSVRCM2lvUQ?oc=5",
       "source": "Portal Alegrete Tudo",
-      "contest": "RFB",
+      "contest": "AFRFB",
       "published_at": "2026-12-26T09:31:19+00:00",
       "official": false
     },
@@ -371,6 +374,14 @@
       "official": false
     },
     {
+      "title": "Concursos 2027: mais de 50 mil vagas previstas! - Estratégia Concursos",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE45bTZKREpqaHRteDBOQXJUS202OWN2YjVkaGxGeXprWDVFcFdrNHNoTWJRc2FVVGx3eTFjM1VJREwxSTY5bXhPOHUwNkVjTHhwem14RXo0UnBuNTVweEJld0dJc3Y4QdIBfkFVX3lxTE5wQm95Ql9JSnAzUUF6WVVKMVhkN05USkYxN253VmFPVWM5OGJ2d2VtWGhPTnVZcTBWVWRqd1hBa2s3aWhNam9FVXBIOTlpUE5MWHlGNXVYVnI3YUU4R2syRG5Ta2JJbE9sVlFtcjlMbkRxSC0yazk1bTUtYUFUdw?oc=5",
+      "source": "Estratégia Concursos",
+      "contest": "ISS Itajaí",
+      "published_at": "2026-12-23T08:47:00+00:00",
+      "official": false
+    },
+    {
       "title": "Concurso SEFAZ-BA 2026: Prepare-se com Cursos do Qconcursos - Qconcursos",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaW9URnNmQ3Awc0x2Y2tCcUNWbWRqYXpqQ2FzOTZKQ1FDcG5EUVg3cGpXODE2MlZMcVJ6aDgxR1U1ZDkwdlJxOERNMF9RTUVENkR3c3lWcG8wdnhnQ2hpTVBkbjBDTjZqTnFuTzRkT3l4aFhFY2VLb1dkczJXU0gzQ3VCRQ?oc=5",
       "source": "Qconcursos",
@@ -470,7 +481,7 @@
       "title": "E-Books Estratégia: Materiais gratuitos para sua preparação! - Estratégia Concursos",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9RN0dhYUlHVndKMXVOb1ZXT1BBMUo5aXp3R0pndDBIeG9KM2NBYl9WdWxCcUNPOFk3eDlxb3RoQy1KVUpTVm5KV0REMmZPa2xpM2lLUmtDU2tub1lKamZsc0RpSUxYWkNveXg40gFwQVVfeXFMT052MVhzQjFfYkF3V0F5MmxzSnJTM2gxU2g2a3NZX2pKcDQtVW1KTVFsM0ZSeFA2eGhKS0JtRkRmZTlTRXNtU2VKdmZDOTJBN1JVdjZtZ1BjeGw1dmdpN0hhbERtd3FHUXRyWU5GeDBxLQ?oc=5",
       "source": "Estratégia Concursos",
-      "contest": "SEFAZ-BA",
+      "contest": "SEFAZ-RS",
       "published_at": "2026-12-22T14:47:00+00:00",
       "official": false
     },
@@ -1110,7 +1121,7 @@
       "title": "Receita Federal abre concurso com 146 vagas e salários de até R$ 22,9 mil - Notícias ao Minuto Brasil",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQ3VUOV82MVBRUk41dVp3MldsbDZISndTRVlBNXRUQUZuTG5yUlhHX1BsM2hNT2VzeEFwc1lqUHY0ejdUTFUzTTJObzR4U3VsSjlkb3AtTXEyajVwa1VxV2pCOEFYRFpGUHZJdmZzeGJQY2M4R0ktSkRHWnA0RVV3OVFnVGxOZENCeG56UVZUVV9LZHNQenE3RVN6UFR5QnZtWHo1dmlqT1FsbXh6bmF5R3BEMm1Nbi1jM0hQRDExVFkzTm8?oc=5",
       "source": "Notícias ao Minuto Brasil",
-      "contest": "AFRFB",
+      "contest": "RFB",
       "published_at": "2026-12-21T12:00:00+00:00",
       "official": false
     },
@@ -1350,7 +1361,7 @@
       "title": "Receita Federal abre concurso com 146 vagas e salários de R$ 22 mil - Metrópoles",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZUV4ZXFEMXJ0WDBSZjNaU0JiaHNhdWtDTlNxcTFpTFFJUUN3MGEtcnZOZjBOaFFTcktObHAwNlJEeER2dDBfTU9JTnlTUFJ4N3pkSU5KLTdRVHRtNWw1ZExZT2xBNERBVGNZM3NBNzFJSUM5RlZmVGlyVnEzWFVsTTM5VkFsYXVPWHRqT1NTNGFob0hnaXNzUVpQVXRQcFBwbEpvX3hpTFpST3VWdldn?oc=5",
       "source": "Metrópoles",
-      "contest": "AFRFB",
+      "contest": "RFB",
       "published_at": "2026-12-21T08:00:00+00:00",
       "official": false
     },
@@ -2222,7 +2233,7 @@
       "title": "Receita Federal publica edital com 146 vagas e salários de até R$ 22,9 mil - Transmissão Política",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaGZmQk9uT0JpVzhWTWdvdWJHREdfZkU0SGxwYlJwemVmNjY4QzQ3VzM0am5HSkV3M1Ayb2R1ZllhTW5GZjQza1M2TUUwUTBHcEJUMmlYcjNtdTdfZjF2YW80OV9FNkk1TG5OaGVBU3FzaTF2MWRHMVh0ZElHRlRyM19KbUVPRldtakQ0cW96ZTVtNzhSbjhvb3hpSy1GSFFqcUxsWGdJTGhtTEVOeElGSWR0U2RkZFk?oc=5",
       "source": "Transmissão Política",
-      "contest": "AFRFB",
+      "contest": "RFB",
       "published_at": "2026-12-18T21:10:50+00:00",
       "official": false
     },
@@ -3203,14 +3214,6 @@
       "official": false
     },
     {
-      "title": "Concurso Receita Federal 2027: quando sai o edital? - Estratégia Concursos",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVlVlMmg0WjluSXgwNW5fMnlKdjdmZGtGS256YTM4dzltWkVKbW40N3ZTbExzc0ppYU1mOGRIaTBvQU5xNy10ZndkeWkzVWZiaXAycHZUSnNydEk3YmFsTUpTNGtkVXhQanAzel9FVF9DUHQzVFhpQXd0REx2R0QxLWczNGRWYXd2cG5XRl90eTE0TmVn0gGaAUFVX3lxTE1aMUxRVVExaXVpZFo4NVB5V2ZrVjNrRm4tTnBSZnFtM09HTHVmSkRsYTN1cXVaVUl1ZGRic09yN0xKd09LRzRhN0FpVndGaS14Vm1vVkhuU21sNWFHT2NUQVJic0t1Y0tPcGt5eVg1dHI0cl9nS0JJN0ctNUY1Sng2WlR1dmRpYWtCYTlDOFVkNFg5b1UtdjZNSEE?oc=5",
-      "source": "Estratégia Concursos",
-      "contest": "AFRFB",
-      "published_at": "2026-12-17T16:25:28+00:00",
-      "official": false
-    },
-    {
       "title": "Receita Federal: edital até 23 de dezembro - Monster Concursos",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOGRYY2Q3YzhxNV9KMzNmNXlXZHh4MVhla2RSWllHbzYyQzdRVXkyT21DWkJFcmhQT3h4am9sY3FPaG9VdmVrSUlER0hHNW80bUoycFh2M0NJTVBCejNHN2w0WGRwU19KZ1V6YkhXYnRNLXY2dURfdEtOMTFqbHZOWFBmNA?oc=5",
       "source": "Monster Concursos",
@@ -3243,6 +3246,14 @@
       "official": false
     },
     {
+      "title": "Concurso Receita Federal 2027: quando sai o edital? - Estratégia Concursos",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVlVlMmg0WjluSXgwNW5fMnlKdjdmZGtGS256YTM4dzltWkVKbW40N3ZTbExzc0ppYU1mOGRIaTBvQU5xNy10ZndkeWkzVWZiaXAycHZUSnNydEk3YmFsTUpTNGtkVXhQanAzel9FVF9DUHQzVFhpQXd0REx2R0QxLWczNGRWYXd2cG5XRl90eTE0TmVn0gGaAUFVX3lxTE1aMUxRVVExaXVpZFo4NVB5V2ZrVjNrRm4tTnBSZnFtM09HTHVmSkRsYTN1cXVaVUl1ZGRic09yN0xKd09LRzRhN0FpVndGaS14Vm1vVkhuU21sNWFHT2NUQVJic0t1Y0tPcGt5eVg1dHI0cl9nS0JJN0ctNUY1Sng2WlR1dmRpYWtCYTlDOFVkNFg5b1UtdjZNSEE?oc=5",
+      "source": "Estratégia Concursos",
+      "contest": "AFRFB",
+      "published_at": "2026-12-17T08:00:00+00:00",
+      "official": false
+    },
+    {
       "title": "Concurso da Receita Federal com 146 vagas pode ter edital nesta sexta, 18 - Ache Concursos",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcWhDRWlkYnAwNDliUlBiaWdVTnFsRm9SdFpMa3Nhc0FReHNVeXVTdHNtZW9sRWFKaTQ3YllXME45U1VsdEVCbmxFY2dReVRDYXBjbVZ6dFhmb0lyX244WmFHZkZmRW93bTV3aV9NbWxqNGRkbmYzQklqcF9LRUZJZk5ncEh3WGRnSmFkQUFMQVRrbWhLNDdvLUpNdk1xUXN0NlBTazhKVTA?oc=5",
       "source": "Ache Concursos",
@@ -3254,7 +3265,7 @@
       "title": "Concurso Receita Federal: edital até dia 23, contagem regressiva! - Blog Gran Cursos Online",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSW5HamU0X09XTExsN0NBNUdfaThKYXNxT0llRFB5eEZ2dlFXWW5CZFNhUmg4MDlXa1VQS3NubUFOWTlKUFFuTkZxWDUxajZsaUFzbzd5cnV4cFUzVERmM0I0a29Xa1dnUndVMm12eVhWRHowYVlucGZjbnRUaTlSWHgzSXhHcllzVFE?oc=5",
       "source": "Blog Gran Cursos Online",
-      "contest": "RFB",
+      "contest": "AFRFB",
       "published_at": "2026-12-17T08:00:00+00:00",
       "official": false
     },
@@ -3671,7 +3682,7 @@
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxON05MVktDZjRYVWF0UktSOGEyUmxWMk5GRHRwRnJLdDBhOUdKdm83ZWtQYXJLMDdLbTBJOGlWZXVJTzJvQm4zc29pUENTSHdPMFp1RDlQd25DRnFBcXF5SjJHdnZCVjhmUjVVZjJISXVVcHhGMTBpMjAtbWVUdVUtamUzbV93UFpTUnRPZTQyNUtSTDcxNnhlZzJUaWR2My1kcmZkQXVTeDYxdW5WY2lRQ3FfVkU0emQ3X1E?oc=5",
       "source": "Folha BV",
       "contest": "RFB",
-      "published_at": "2026-12-11T14:00:00+00:00",
+      "published_at": "2026-12-11T08:00:00+00:00",
       "official": false
     },
     {
@@ -3950,7 +3961,7 @@
       "title": "Receita Federal e FGV assinam contrato e edital do concurso com 146 vagas já pode sair - Ache Concursos",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRzhIbmJsbmxDZlVOcmdhdHpDZGNpYm9CWHA2b09QaXNNVjZqclZ3NDEyUHlmU1lPSnZVX3dvUXdkOVVtdUJIRl93bFlLODI4NTV2RGZsREx4ME5fb3VSUnIzczFmMV9lUFJBanZqeVR3RXh0UUJxNGxWX3dlMEp3d3ZBeXFhckpEcnhfQmRxeUdkTnl4V3R3Y28yWHVtOGFnSWhhV2tmMVFESTZsbnEyZ0hUVVZ5TE9fZnBGZGVwZw?oc=5",
       "source": "Ache Concursos",
-      "contest": "RFB",
+      "contest": "AFRFB",
       "published_at": "2026-12-08T08:00:00+00:00",
       "official": false
     },
@@ -4158,7 +4169,7 @@
       "title": "Concursos SEFAZ: veja os 10 maiores salários; iniciais ultrapassam R$ 40 mil! - Magistrar",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQmoycDhKWEp1aW81bEVYTzJ3NmprSmd5UWhjNU5JaC1aajUzVGg5ejljRWFqRno2eFUtcXhiQy1Gbk1UYnY2OEllSHFMTFBncWVLWEtDeGNDMm80eGhBTldyVW5xc0E0MnJwRmJTbnEyN0NjRXNKOWNpdjE4Z1lmN01jSjNzVDQ?oc=5",
       "source": "Magistrar",
-      "contest": "SEFAZ-BA",
+      "contest": "SEFAZ-RS",
       "published_at": "2026-12-05T08:00:00+00:00",
       "official": false
     },
@@ -4934,7 +4945,7 @@
       "title": "Concursos Fiscais: 7 seleções que aceitam nível superior em qualquer área - Magistrar",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWURQMTZrNlJ4dXp2NFNKZUJzaGE2S1NLZVFyQ0VDTWZIUWhvcnZVRkNZSXd4cGdfRE5jZVliZDBEbW9PRERBMzI3Y2p4V1o0bzM3Q1VQN0FwVFdxMEZVeVVHTWI2bFZ4MkN1NHNTdnBrWFc0TTJvbUlMUUVBYzJVN25sQTBqUkRpRUZNcWowV1Ruc3UtbmxmYzBYMHdtMy1oR0xpdzV4Rndhd1BRa3c?oc=5",
       "source": "Magistrar",
-      "contest": "SEFAZ-BA",
+      "contest": "SEFAZ-DF",
       "published_at": "2026-11-28T08:00:00+00:00",
       "official": false
     },
@@ -6038,7 +6049,7 @@
       "title": "Concursos Fiscais: melhores editais previstos para novembro; salários de até R$ 34,4 mil! - Magistrar",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1fTWdiVkVPZ3NYeVJzYWRLNkpkWGxsQUdtb1dBa09kRW1pRV9hTW5lalZtX2ZMY3k0V0tYdnRuTzJISTJRZDJWSExqOEdLbjRTRGYwcHlNNkN4MDZQVFctOGpoNHhDR0VqcFNtQkdrdjM?oc=5",
       "source": "Magistrar",
-      "contest": "SEFAZ-BA",
+      "contest": "SEFAZ-RS",
       "published_at": "2026-11-04T08:00:00+00:00",
       "official": false
     },
@@ -6118,7 +6129,7 @@
       "title": "Concursos públicos em 2027: confira oportunidades por carreiras! - Blog Gran Cursos Online",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQLXVERWNXLXEtNU9sTWIyeTlxVnZPUlVhLXR1bUhkZ0VtWHhMVE9nbzNrdWxLa2VoUlFMZ3JyUWpPSng2MDFvSllvTFR4MzdoM3ctSEpoa2VMSzRkLUtQRmxIdElGOGR3VUxnVGRxdExTNmRFWlBFVWNJdy03RFZnOURrMXNyT0pubUZLNEdGVHZJOGFnMmZmNTVzd09Zc18tS3VR?oc=5",
       "source": "Blog Gran Cursos Online",
-      "contest": "SEFAZ-BA",
+      "contest": "SEFAZ-DF",
       "published_at": "2026-10-30T07:00:00+00:00",
       "official": false
     },
@@ -6182,7 +6193,7 @@
       "title": "Concursos Fiscais: melhores editais previstos para outubro; iniciais de até R$ 25,3 mil! - Magistrar",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE91OVkxN2Y1anFJVVY0TTlIRVZVX2ZDNlBjUEg0eDM5c1RHRGxJdExyQWxsbl9fU3FjRmVmVmRmaGpjTFIxUTk1cWw2OWZIMkZnRmUxaXIwRkR0ckQwV2JWNDh4UTVzM21mYjZnQUdOZw?oc=5",
       "source": "Magistrar",
-      "contest": "SEFAZ-BA",
+      "contest": "SEFAZ-RS",
       "published_at": "2026-10-27T07:00:00+00:00",
       "official": false
     },
@@ -6310,7 +6321,7 @@
       "title": "Concurso público: mais de 500 vagas na área fiscal em outubro; até R$ 33,8 mil! - Direção Concursos",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMGhjREM5emN5ZHRBc3dyUm9jTVk0cGxCZ2xva2IycVVSY1haNUIweEZIYzJnMzl2Rlh4MkFJcmVfR3g2Wmt2OWFwaW5BSTRUYUsyMWtfVDFZTEd5eEgwRDdWd1pOWm54ZUtKWUw4Yzd4a000LVlKY1o3eEs5T1lDZjBkWTZvWjQ1?oc=5",
       "source": "Direção Concursos",
-      "contest": "SEFAZ-BA",
+      "contest": "SEFAZ-RS",
       "published_at": "2026-10-09T07:00:00+00:00",
       "official": false
     },
@@ -7590,7 +7601,7 @@
       "title": "Concursos 2026: confira as vagas previstas; ganhos até R$37 mil - Qconcursos Folha Dirigida",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBEeVlYXzlhY2h1UXJ3QWZ2Wml0QmV2aUxNV1BINkdCRTVDUFE5R1NSOV9TbjZRZWRSUDNsQmF5THVyQ19SbVdqWVBsdXBnRkNVVXgyTTMtRHA?oc=5",
       "source": "Qconcursos Folha Dirigida",
-      "contest": "SEFAZ-BA",
+      "contest": "SEFAZ-DF",
       "published_at": "2026-08-14T07:00:00+00:00",
       "official": false
     },
@@ -7934,7 +7945,7 @@
       "title": "Concurso Sefaz BA previsto para setembro e provas ainda em 2026 - Blog Gran Cursos Online",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQa2VGc2gtb25OYXBNNkV1akpOMmJ0YUZWZjlnMzFYSy14WW9wNjdjb3JPYnQ3NFJVWWlaZnJJZUx0Zm1CY3pxMmJxRlVWbzloaF85a1pIRlBTeGNwSjVLZTBHdzVXbnRZT0d4NHpfT09DX0NZNkp4WGJFSVR5eUdpYjJHbG52Q3Z0bFRF?oc=5",
       "source": "Blog Gran Cursos Online",
-      "contest": "SEFAZ-BA",
+      "contest": "SEFAZ-DF",
       "published_at": "2026-07-14T07:00:00+00:00",
       "official": false
     },
@@ -8999,6 +9010,14 @@
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVEY4ZkR0SXpPSlctWWZzV1BxbS1DaGZVRWRxVzJaQ1d4Qkk3c2ZVS1cyemFLY3FFeThGUVJKSzRsX05ZZEUxWVl4ejJlaXN6UEdNR1J6QlpRU0hqMDZ4TnY0MFR2OTM5dHpMSHhnV2R3YTB5TUtqdVllNjN5dlRmaC1QZTZkSXVNSzBHWkl3Yw?oc=5",
       "source": "Ache Concursos",
       "contest": "ISS Sorocaba",
+      "published_at": "2026-03-02T08:00:00+00:00",
+      "official": false
+    },
+    {
+      "title": "Concursos Fiscais e de Controle: veja quais editais podem sair em março - Magistrar",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdktaaHYxUWNYeG5VQWtQcXM5RkU0aVJ6MnJ0QkhJc19iSkExRWdKOW9nQ0FaZzUwcG5aUnRTVnBDM1FMbXpGTTRnNUZtNUxEajVTZzI4WllwNnpUYVFkdmdHUnMzYkJXbXB1aGdoa2Fkdk5QUWk1T1NuMVRLWVpmcGRQU1FrRWRfNjRrZFNTUmdTUWw4VG9sRG5fS19wWTdxdFFrV3UyTHR2d2c?oc=5",
+      "source": "Magistrar",
+      "contest": "ISS Itajaí",
       "published_at": "2026-03-02T08:00:00+00:00",
       "official": false
     },
@@ -10384,22 +10403,6 @@
       "source": "Estratégia Concursos",
       "contest": "SEFAZ-RS",
       "published_at": "2023-03-17T07:00:00+00:00",
-      "official": false
-    },
-    {
-      "title": "Edital Receita Federal: iniciais até R$ 21 mil. Provas 19/03 - Blog Gran Cursos Online",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORDBLVGNtcEZOcklyTS1qdHJMYTJIdEJIcHlLMjBITktYLUs0THFqUUVZUlRtNWloOUxIWWl1V3FBV1Vobmk0cmd3dk91eFpnOWhMTzZwSnY0V3ltWVc0RUdxWjBkZF9CdWNqX01DWEp4Y3N4Q2pOMVExZXFtOThfb0R2c3pNQQ?oc=5",
-      "source": "Blog Gran Cursos Online",
-      "contest": "RFB",
-      "published_at": "2023-03-07T08:00:00+00:00",
-      "official": false
-    },
-    {
-      "title": "Concurso Receita Federal: veja a demanda de inscritos! - Estratégia Concursos",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWDhfSTdNejZ2SFdYQ0pyeTdMN1NWYnNralpLLVlzY3V6WXdJR3VOVVV2NG9TY21VbGhqVk9td2sxR2FvSXpyRGlvTk5SYmJEZ3g0Sm85dWpjMGFOUXBDRGpNVXprVkZQaHN4UjRkSkRFd3lQWG51TFJZTWVrUF91a1AyX1NST2drUTlVYnlYTktpSHpKQmfSAZsBQVVfeXFMUF8yRjcxS3FVMk90NFllY0QwVDNCQjV1TGsyRWFDdk50bzZ4cTQ0MjBxSmZLOHNnUE1PenRkYkJxMkdXcjJQdEJjSENmdmhyVUxqMURNcHpROFRsVTNFMDVYX09mZHRzdzZKcVhIRTB4akRITV85RFF1TUpzRHd0ZkthZlpuYW04Y0ZSekxUM1BxRjV2Sm1PVUhBNWc?oc=5",
-      "source": "Estratégia Concursos",
-      "contest": "RFB",
-      "published_at": "2023-02-24T08:00:00+00:00",
       "official": false
     }
   ]
