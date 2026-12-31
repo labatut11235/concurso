@@ -1,6 +1,8 @@
 {
-  "updated_at": "2026-12-30T23:38:13.859690+00:00",
-  "errors": [],
+  "updated_at": "2026-12-31T01:04:23.180993+00:00",
+  "errors": [
+    "SEFAZ-DF: HTTP Error 429: Too Many Requests"
+  ],
   "items": [
     {
       "title": "Concurso da Receita tem 146 vagas e salário de até R$ 22,9 mil - Consultor Jurídico",
@@ -158,7 +160,7 @@
       "title": "Inscrição Concurso Receita Federal: passo a passo e isenção - Nova Concursos",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcWdqMjljc1NEWndoajZWajZvNWZzOEhsWThnQW8xRTlkZzVydGRuTFJoUTVwcVFGb1dDdVp2WVJXT08xTjFjTUlmU0oyZVVaQ2hSZ2VDOFZxQzhaRUxKYVdHWjFEUm81Si16V21VRkdTNWpxUVRBc3BaVmp0VGIwNEY2dExCU1RRbE5BdUxFZVVxMjlZXzRrNm5NbXcxb1k?oc=5",
       "source": "Nova Concursos",
-      "contest": "RFB",
+      "contest": "AFRFB",
       "published_at": "2026-12-28T19:56:13+00:00",
       "official": false
     },
