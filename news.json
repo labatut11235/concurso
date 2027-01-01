@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T23:38:49.724201+00:00",
+  "updated_at": "2027-01-01T06:57:59.959016+00:00",
   "errors": [],
   "items": [
     {
@@ -158,7 +158,7 @@
       "title": "Concursos 2027: veja as vagas previstas em todo o Brasil - Qconcursos Folha Dirigida",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5sLWt4Rm5nRUF3TTRNUkNqcUgyZ01aX3NRdEVFa2tCX2hob1dVclp3d3JRYU8xMjBaY3h6SzBOOVREV3lmX1U2ZldpM0ItTDBCdU5QdkxyUTU?oc=5",
       "source": "Qconcursos Folha Dirigida",
-      "contest": "AFRFB",
+      "contest": "SEFAZ-DF",
       "published_at": "2026-12-29T10:05:00+00:00",
       "official": false
     },
@@ -446,7 +446,7 @@
       "title": "Receita Federal abre concurso com 146 vagas para 2027 - Gazeta de Vargem Grande",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQb1oxX3AzemQzTnQ4N3BHNGJtWmV5RF9wc0IyaE1xS2FxNnBzVWFuZkpzb3BwNHBPbzZKVDNKOE1JOXI2TC1mVnF1OW9Yam9Wc1NjZnZmazJfTVEtbGwzVXViaEVfaXowd3V3eWR3aGVkNnZEWkc2QmRYZDhoYnFKUHVDV0xFTlN1aVlJRnQ0RVVidHpkOGxCWg?oc=5",
       "source": "Gazeta de Vargem Grande",
-      "contest": "AFRFB",
+      "contest": "RFB",
       "published_at": "2026-12-26T10:39:26+00:00",
       "official": false
     },
@@ -1459,14 +1459,6 @@
       "official": false
     },
     {
-      "title": "Concurso Receita Federal 2027: inscrições começam hoje (21) - Estratégia Concursos",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVy04OHg3S3J6aTg4ajhfM0p6TURQYnYtTXRQRUQwaEJMbGh5WmRGQlphWnNJWXJfcUtNOVlqT3BJWklmdFlZUm1XSU1rOWhtcV9qTHktUVNGVWNvUmlISlg1LTB4ZFlfOXZqZVRfSHhYN3cyZV9aek9PTVpmOGlqbGNxcXV6blVOZzFMNmM2Rkszb2ZfSl9WVG9n0gGfAUFVX3lxTE9DTEVHRUk4TkpIYWNBaVI1cl9INUx4aW9xcDNyaEl0U3BnaEFyMWU5NkJJbDg0ZDJmTno5X2huYU5CR2VOWHZ2QndFN0ZRT0hJZ19RYUx5RHEwRGJKLUFTWlZENDI0VDlvYXkxYTFvVG1aU0xRNzU5Vk9mQjNnZmdwT1lBcnRYSXpqOE1USUVxTG1zVHpmSUNrOFhhQ1VMSQ?oc=5",
-      "source": "Estratégia Concursos",
-      "contest": "AFRFB",
-      "published_at": "2026-12-21T11:01:53+00:00",
-      "official": false
-    },
-    {
       "title": "Concursos abertos: Receita Federal e mais 20 começam a inscrever antes do Natal - Ache Concursos",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWWJxbVVsQk84OVlFa0xnMm9zWEhUTkFuaTl6UlMzUGZjWGQ0cENXYXRNSHVRVlFiRjJIclJPR3dFRGZkQXBLU3FxN0lVZ2Q4NDBEOE50UE1NT1RtejB1U3V1aXZUeXdnQW5fYXF6RjRQdTRjZDdnV2V1aENKUlU1Q0xrc2J6eHVsbUJaWXNPbkJ2cVJ6ZjNYTjFPbjVWWE1DYmZfQ2xfMHRvWG9wbHVtRTE3eE94VlYydk9QenNIdG5VWGNQ?oc=5",
       "source": "Ache Concursos",
@@ -1552,6 +1544,14 @@
       "source": "TV Guararapes",
       "contest": "RFB",
       "published_at": "2026-12-21T09:00:00+00:00",
+      "official": false
+    },
+    {
+      "title": "Concurso Receita Federal 2027: inscrições começam hoje (21) - Estratégia Concursos",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVy04OHg3S3J6aTg4ajhfM0p6TURQYnYtTXRQRUQwaEJMbGh5WmRGQlphWnNJWXJfcUtNOVlqT3BJWklmdFlZUm1XSU1rOWhtcV9qTHktUVNGVWNvUmlISlg1LTB4ZFlfOXZqZVRfSHhYN3cyZV9aek9PTVpmOGlqbGNxcXV6blVOZzFMNmM2Rkszb2ZfSl9WVG9n0gGfAUFVX3lxTE9DTEVHRUk4TkpIYWNBaVI1cl9INUx4aW9xcDNyaEl0U3BnaEFyMWU5NkJJbDg0ZDJmTno5X2huYU5CR2VOWHZ2QndFN0ZRT0hJZ19RYUx5RHEwRGJKLUFTWlZENDI0VDlvYXkxYTFvVG1aU0xRNzU5Vk9mQjNnZmdwT1lBcnRYSXpqOE1USUVxTG1zVHpmSUNrOFhhQ1VMSQ?oc=5",
+      "source": "Estratégia Concursos",
+      "contest": "RFB",
+      "published_at": "2026-12-21T08:00:00+00:00",
       "official": false
     },
     {
@@ -2159,7 +2159,7 @@
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQM3JCNWZOLTNCUzZ5c0dfMUlNeS1OeGwwNkJfVjllYkh4MnV6ZXRNTVk3X0dmY2FFRThjNTMtekFNNURGSVp6VndoT0VSZ2VYcHVkd0dLWVV6OEg2MEFlRS1PS2dtWVNFdTFzTnBGUmtUVDhNekl3ZTAydXZBaE5vR3l4YXRjVkF6b3Ayb2Y5bXZ0a2NVVkpScTdFcTRYVWc4Wnd5MDFMQ3BIMzA?oc=5",
       "source": "Agência Sertão",
       "contest": "ISS Sorocaba",
-      "published_at": "2026-12-19T09:09:22+00:00",
+      "published_at": "2026-12-19T08:00:00+00:00",
       "official": false
     },
     {
@@ -3302,7 +3302,7 @@
       "title": "Concurso Receita Federal tem edital publicado: 146 vagas. Até R$24.113! - Central de Concursos",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOLUMyUGhxa084S0J1anVIX1NQUUFzaWtxV1JBX0tvMldKUWNFTS01V0dETFM1WG5Zd1l0N1ZHSDFRdXNSNUVDZldYNHZlNmFvd0pHVkxmTWhqR3d4Ti1lYVoxNTcyT1FIQkRLVG9JTXlMd1F3Znh3bnNKRHhfQjBiWlFITTFGeWRXOWRiOWRyX2Y?oc=5",
       "source": "Central de Concursos",
-      "contest": "RFB",
+      "contest": "AFRFB",
       "published_at": "2026-12-18T08:00:00+00:00",
       "official": false
     },
@@ -3587,14 +3587,6 @@
       "official": false
     },
     {
-      "title": "Concurso Receita Federal: o que estudar para Auditor-Fiscal? - Magistrar",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQOW15elA4RXcxdlNVbDR4VkFPQ2JWTW55SmFpSVlFMkhaakNlMG1OeWRFV1FMOGZWaE9xSVJLYXl4bHc2OGwtd3VTaWNJNWxCekdmcF9EdkI3QmxKWVZmeU1sYTc4MFJjZVpjMEo2eklLRFZMdEFnbk5pRXdmQzdGZjBjellWN2FuRnF3bEZDUklRMXktYUY2UnZiNA?oc=5",
-      "source": "Magistrar",
-      "contest": "AFRFB",
-      "published_at": "2026-12-16T15:34:39+00:00",
-      "official": false
-    },
-    {
       "title": "Concurso Receita Federal: edital para 146 vagas deve sair até a próxima semana - JC Concursos",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUW9qQVVhR2lBU2RrWG9jTDhWODhYMndveGlUX2pxOHpnSzBHOE41amJ1ZXh5N2ZXVng4QTdjODZHME5YYVk0YjZGTEsyYnNvdzVocXJxcUZnZ3M5Y3RDTkJEQm9qM1RCd3BLZTM0QWE0bnJxaExTamgzSXlXYkdPNVo2MklvWGVBTDdzbGtrdDJGN1dJcm9kQlE0Ym1XV2g0QzQwWDl3MUFzQTBHbDh0aWoxdTRZVTJFcXFzSWJvZmxmZlA3bFlGTtIBzgFBVV95cUxOWHRzS1M5ZkdGN0IyR1FlblRyQWJyU01uZzVfcDdZMEI1bmtRRWcwOUpCV2tjYkxLVlE1N2FsbUF1UEJUdmZSOFVxNE1iYUF5SDdoZVlGcjdqUng4aTgyZ1ZZelFXNk5vak1PTkRQbnduajk3MDcydVk5cml6OFFGTHBkTzlHRWZFTkc3YVA4RE1UYXA4QUtZVFhpdm1ISmR3aEREb0h2bC1mWDdUOVZfWHVJYWRickJDZU9PTjVSTl8ybFJnYnhqTGduY3RsZw?oc=5",
       "source": "JC Concursos",
@@ -3611,19 +3603,27 @@
       "official": false
     },
     {
-      "title": "Concursos Fiscais: 10 certames que estão há mais tempo sem edital - Magistrar",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOS0c1Sl9ibUk1SEd2Z05WTTRVLVpEdWlZZ0tlcXBqejZQVndQR2llb00yOXIxd1lET2hyZ1VIaXdTZF92WEVON2Q4aGJBQjg0MUliR1duaGxUY0lnOUFJV21QYjdtWE9NSDJvMl9WMzBpVF9IOFYtUWFMbGNjZWJaMWNOY2VVdE01MDUxVjN1ME9sRVZ6eG1WLXlTU0I2Q2ZIWXc0?oc=5",
-      "source": "Magistrar",
-      "contest": "SEFAZ-TO",
-      "published_at": "2026-12-16T14:22:50+00:00",
-      "official": false
-    },
-    {
       "title": "Provas para Download - PCI Concursos",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcFlIMTctczBMUlRDY0hzTk4yZVdFR1A3Q0o0RFY2S3JGU3p2U0JtcExrSExVUFN3WlpXQjRFYTE4T19PSVJ5OGRRTWtqTEVTaWxZVnFDaXUwZmpiODZpTW9nQTU5MHlEM2t6UzVkTkgzS0xvRlA0aURVNy15amtQUWRrOGFQR1RKRVdJWGRGdnB2Q2F1N2JtbHMtMDc4cWZweHE3eDhpOWE?oc=5",
       "source": "PCI Concursos",
       "contest": "ISS Blumenau",
       "published_at": "2026-12-16T10:12:13+00:00",
+      "official": false
+    },
+    {
+      "title": "Concurso Receita Federal: o que estudar para Auditor-Fiscal? - Magistrar",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQOW15elA4RXcxdlNVbDR4VkFPQ2JWTW55SmFpSVlFMkhaakNlMG1OeWRFV1FMOGZWaE9xSVJLYXl4bHc2OGwtd3VTaWNJNWxCekdmcF9EdkI3QmxKWVZmeU1sYTc4MFJjZVpjMEo2eklLRFZMdEFnbk5pRXdmQzdGZjBjellWN2FuRnF3bEZDUklRMXktYUY2UnZiNA?oc=5",
+      "source": "Magistrar",
+      "contest": "AFRFB",
+      "published_at": "2026-12-16T08:00:00+00:00",
+      "official": false
+    },
+    {
+      "title": "Concursos Fiscais: 10 certames que estão há mais tempo sem edital - Magistrar",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOS0c1Sl9ibUk1SEd2Z05WTTRVLVpEdWlZZ0tlcXBqejZQVndQR2llb00yOXIxd1lET2hyZ1VIaXdTZF92WEVON2Q4aGJBQjg0MUliR1duaGxUY0lnOUFJV21QYjdtWE9NSDJvMl9WMzBpVF9IOFYtUWFMbGNjZWJaMWNOY2VVdE01MDUxVjN1ME9sRVZ6eG1WLXlTU0I2Q2ZIWXc0?oc=5",
+      "source": "Magistrar",
+      "contest": "SEFAZ-TO",
+      "published_at": "2026-12-16T08:00:00+00:00",
       "official": false
     },
     {
@@ -3670,8 +3670,8 @@
       "title": "Concurso Receita Federal: veja o que mudou desde o último edital - Magistrar",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSFktN2tzcE4xTEtTRmZnekVOR0hjVkxIN2Y1VDV2VFFlR0w2aFZkOGVET1lwaURNVzkwZFN0eUl6ZjhFRHo5bDM2MDNiMFZpYXUzZXAtZmgxVUxzaVZTT2JiQ1NSeE1sdUxoSmtjRlBybWUwcnFhRUFhZndwelY5ZVplRHpQYkx2Z0VfN0VqVjdTYlN3WWtrX2hhc1ZrdkVxQVE?oc=5",
       "source": "Magistrar",
-      "contest": "RFB",
-      "published_at": "2026-12-15T19:28:09+00:00",
+      "contest": "AFRFB",
+      "published_at": "2026-12-15T08:00:00+00:00",
       "official": false
     },
     {
@@ -4526,7 +4526,7 @@
       "title": "Concurso Receita Federal: FGV definida para 146 vagas - Focus Concursos",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZWc5NnNieFJ4UHhWMF9aWEsxWnd0YkNkSFBnN1lSMUQxZHNlQmRJZXhJalRJclgzTThFeUtlak5hVXFjRmNXa0hsYnh2ZjBEcUFNSC1kWE56SUdseGtqZFRhTE45SC10V0xvclQyVGpIbVA5V2pTR2g1OUt6VlNvMnRSV2plSjVFdElKOGRXa2RXMHVNc1dDZEVsZFZwWmY5cjRiaUJyanZFR0dFanVVN085V1YwMDBRQ2Rfc3JR?oc=5",
       "source": "Focus Concursos",
-      "contest": "AFRFB",
+      "contest": "RFB",
       "published_at": "2026-12-04T08:00:00+00:00",
       "official": false
     },
@@ -5182,7 +5182,7 @@
       "title": "Concursos Fiscais: 7 seleções que aceitam nível superior em qualquer área - Magistrar",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWURQMTZrNlJ4dXp2NFNKZUJzaGE2S1NLZVFyQ0VDTWZIUWhvcnZVRkNZSXd4cGdfRE5jZVliZDBEbW9PRERBMzI3Y2p4V1o0bzM3Q1VQN0FwVFdxMEZVeVVHTWI2bFZ4MkN1NHNTdnBrWFc0TTJvbUlMUUVBYzJVN25sQTBqUkRpRUZNcWowV1Ruc3UtbmxmYzBYMHdtMy1oR0xpdzV4Rndhd1BRa3c?oc=5",
       "source": "Magistrar",
-      "contest": "SEFAZ-DF",
+      "contest": "SEFAZ-BA",
       "published_at": "2026-11-28T08:00:00+00:00",
       "official": false
     },
@@ -6278,7 +6278,7 @@
       "title": "Concursos Fiscais: melhores editais previstos para novembro; salários de até R$ 34,4 mil! - Magistrar",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1fTWdiVkVPZ3NYeVJzYWRLNkpkWGxsQUdtb1dBa09kRW1pRV9hTW5lalZtX2ZMY3k0V0tYdnRuTzJISTJRZDJWSExqOEdLbjRTRGYwcHlNNkN4MDZQVFctOGpoNHhDR0VqcFNtQkdrdjM?oc=5",
       "source": "Magistrar",
-      "contest": "SEFAZ-RS",
+      "contest": "SEFAZ-BA",
       "published_at": "2026-11-04T08:00:00+00:00",
       "official": false
     },
